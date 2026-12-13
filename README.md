@@ -9,10 +9,18 @@ Web ôn tập học kì I gồm 354 câu trắc nghiệm lấy từ hai chủ đ
 
 [Mở trang ôn tập](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/) hoặc mở tập tin `index.html` trên máy. Tiến độ và **Sổ câu sai** được lưu trong trình duyệt đang dùng.
 
+## Làm bài trên điện thoại và máy tính
+
+- Chọn một phương án rồi bấm **Kiểm tra**. Bật **Chấm ngay** nếu bạn muốn xem kết quả ngay khi chọn. Bấm **Làm lại** để đổi đáp án.
+- Dùng **Trước**, **Bỏ qua** và **Câu tiếp** ở cuối màn hình. Trong **Sổ câu sai**, bạn có thể chuyển thẳng sang câu sai tiếp theo.
+- Trên điện thoại, chạm biểu tượng lưới trên thanh đầu trang để chọn nhóm hoặc nhảy tới một câu khác. Trên màn hình rộng, danh sách nằm bên phải.
+- Chạm **Aa** để chọn cỡ chữ hoặc bật toàn màn hình nếu trình duyệt hỗ trợ. Chế độ **Tự động** điều chỉnh theo độ dài của câu. Khi chữ quá lớn so với màn hình, dùng nút mũi tên lên hoặc xuống để đọc tiếp. Các nút thao tác luôn có vùng riêng.
+- Trên máy tính, dùng A–D hoặc 1–4 để chọn. Nhấn Enter để kiểm tra, rồi nhấn Enter để sang câu tiếp.
+- Mở **Từ khóa** để xem gợi ý. Sau khi chấm, chọn **Xem lời giải** để xem lại từ khóa, kiến thức cần nhớ, giải thích và ghi chú đề gốc. Với câu đọc hiểu, bấm **Đọc tư liệu** để mở văn bản.
+- Trình duyệt lưu cỡ chữ, chế độ chấm và tiến độ của bạn trên thiết bị này.
+
 ## Ôn theo từng câu
 
-- Mở **Từ khóa & kiến thức cần nhớ** để xem gợi ý khi cần. Mỗi câu có từ hai đến bốn từ khóa và một đoạn ghi nhớ ngắn.
-- Chọn phương án rồi bấm **Kiểm tra đáp án**. Kết quả đi cùng phần ghi nhớ. Mở lời giải để đọc thêm lập luận và ghi chú về đề gốc.
 - [Sổ từ khóa](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#tu-khoa) hỗ trợ tìm không dấu, lọc theo chủ đề, nhóm, số câu và khoảng số. Ví dụ, [ASEAN 78–127](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#tu-khoa/2?q=78-127) hiển thị 47 câu theo thứ tự đề. Chọn **Mở câu** để chuyển sang luyện tập.
 - Các câu trùng số được phân biệt theo nhóm và vị trí. Dấu * ở danh sách đánh dấu số câu được in lần thứ hai trong cùng nhóm.
 

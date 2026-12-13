@@ -5,8 +5,6 @@ const main = document.getElementById('main');
 const storageKey = 'su-ky-12-hki-v1';
 const letters = 'ABCD';
 let progress = readProgress();
-let selection = null;
-let tryingAgain = false;
 let page = 0;
 const pageSize = 20;
 let canSave = true;
@@ -34,6 +32,10 @@ function esc(value) {
 
 function icon(name) {
   const paths = {
+    bulb:'<path d="M9 18h6M10 21h4M8 15c0-2-3-3-3-7a7 7 0 1 1 14 0c0 4-3 5-3 7z"/>',
+    grid:'<rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/>',
+    expand:'<path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/>',
+    checkCircle:'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
     book:'<path d="M3 5.5c3-1.2 6-.8 9 1 3-1.8 6-2.2 9-1v13c-3-1.2-6-.8-9 1-3-1.8-6-2.2-9-1zM12 6.5v13"/>',
     stack:'<path d="m3 7 9-4 9 4-9 4zM3 12l9 4 9-4M3 17l9 4 9-4"/>',
     check:'<path d="m5 12 4 4L19 6"/>', cross:'<path d="m6 6 12 12M18 6 6 18"/>',
@@ -134,16 +136,6 @@ function getRoute() {
   return {view,topic,index,review:view==='on-lai'};
 }
 
-function renderChoices(q, picked, locked) {
-  const accepted = correctOptions(q);
-  return q.options.map((option,i)=>{
-    const isCorrect = locked && !q.ungraded && accepted.includes(i);
-    const isWrong = locked && !q.ungraded && picked===i && !isCorrect;
-    return `<label class="choice ${isCorrect ? 'is-correct' : isWrong ? 'is-wrong' : ''}"><input type="radio" name="choice" value="${i}" ${picked===i ? 'checked' : ''} ${locked ? 'disabled' : ''}>
-      <span class="letter">${letters[i]}</span><span class="answer-text">${esc(option)}</span>${isCorrect || isWrong ? icon(isCorrect ? 'check' : 'cross') : ''}</label>`;
-  }).join('');
-}
-
 // Dùng cùng dữ liệu ở màn làm bài và trang tra cứu. Giữ vị trí gốc vì sách có số câu lặp.
 function cueTags(q) {
   return `<ul class="cue-tags" aria-label="Từ khóa chính">${q.keywords.map(word=>`<li>${esc(word)}</li>`).join('')}</ul>`;
@@ -153,27 +145,9 @@ function memoryBox(q) {
   return `<div class="memory-box">${cueTags(q)}<p><b>Cần nhớ</b> ${esc(q.recap)}</p></div>`;
 }
 
-function questionGuide(q) {
-  return `<details class="question-guide"><summary>${icon('book')} Từ khóa &amp; kiến thức cần nhớ</summary>
-    ${memoryBox(q)}</details>`;
-}
-
 function markedPrompt(q) {
   return esc(q.prompt).replace(/không (?:phải|đúng|phản ánh|thuộc|tham gia|bao gồm|gặp trở ngại|thông qua)|ngoại trừ/giu,
     piece=>`<mark class="qualifier">${piece}</mark>`);
-}
-
-function feedback(q,picked) {
-  const accepted = correctOptions(q);
-  const correct = accepted.includes(picked);
-  const verdict = q.ungraded ? 'Câu tham khảo' : correct ? 'Chính xác' : 'Chưa chính xác';
-  const label = accepted.map(i=>letters[i]).join(' hoặc ');
-  return `<div class="feedback ${correct || q.ungraded ? 'ok' : 'miss'}" tabindex="-1">
-    <strong role="status">${icon(q.ungraded ? 'book' : correct ? 'check' : 'cross')} ${verdict}${q.ungraded ? '' : ' · Đáp án ' + label}</strong>
-    ${memoryBox(q)}
-    <details class="solution"><summary>${accepted.length>1?'Vì sao có hai đáp án?':'Xem lời giải chi tiết'}${q.note && accepted.length===1?' và ghi chú đề gốc':''}</summary>
-      <p>${esc(q.explanation)}</p>${q.note ? `<p class="note"><b>Đề gốc</b> ${esc(q.note)}</p>` : ''}</details>
-    </div>`;
 }
 
 // Bỏ dấu, chuẩn hóa cách viết Ba-li/Bali và I-an-ta/Ianta khi tra cứu.
@@ -262,95 +236,375 @@ function showKeywords(chosenTopic) {
   update();
 }
 
+// Một màn hình làm bài. Hai vùng cố định luôn nằm ngoài phần đọc.
+const preferencesKey = 'su-ky-12-hki-practice';
+const preferences = { size:'auto', instant:false };
+try {
+  const saved = JSON.parse(localStorage.getItem(preferencesKey));
+  if (['compact','auto','large','xl'].includes(saved?.size)) preferences.size = saved.size;
+  preferences.instant = saved?.instant === true;
+} catch { /* Vẫn làm bài được khi trình duyệt chặn bộ nhớ. */ }
 
-function indexPanel(topic,index) {
-  const section = topic.questions[index].section;
-  const group = topic.questions.map((q,i)=>q.section===section ? i : -1).filter(i=>i>=0);
-  const sections = [...new Set(topic.questions.map(q=>q.section))];
-  const maxPage = Math.ceil(group.length/pageSize);
-  const start = page*pageSize;
-  const visible = group.slice(start,start+pageSize);
-  const options = sections.map(s => `<option value="${topic.questions.findIndex(q=>q.section===s)}" ${s===section ? 'selected' : ''}>${esc(s)}</option>`).join('');
-  const names = {new:'Chưa làm',correct:'Đúng',wrong:'Sai',read:'Đã xem'};
-  const jumps = visible.map(i=>{
-    const status = statusAt(topic,i);
-    const num = topic.questions[i].number;
-    const repeated = group.some(j=>j<i && topic.questions[j].number===num);
-    return `<a class="jump ${status} ${i===index ? 'current' : ''}" ${i===index ? 'aria-current="step"' : ''} href="${quizLink(topic,i)}" aria-label="Câu gốc ${num}, vị trí ${i+1}, ${names[status]}" title="Câu ${num} · Vị trí ${i+1}">${num}${repeated?'*':''}</a>`;
+const sheet = document.getElementById('study-sheet');
+const wideRoom = matchMedia('(min-width: 1040px) and (min-height: 650px)');
+let practice = null;
+let readerObserver;
+function rememberPreferences() {
+  try { localStorage.setItem(preferencesKey, JSON.stringify(preferences)); } catch {}
+}
+function panel(name, title, body) {
+  sheet.className = 'study-sheet ' + name;
+  sheet.innerHTML = `<section class="sheet-inner">
+    <header class="sheet-heading"><h2 id="sheet-title">${esc(title)}</h2>
+      <button class="tool-button" id="close-sheet" aria-label="Đóng">${icon('cross')}</button></header>
+    <div class="sheet-content">${body}</div></section>`;
+  sheet.querySelector('#close-sheet').onclick = ()=>sheet.close();
+  sheet.showModal();
+}
+sheet.addEventListener('click',e=>{if(e.target===sheet) sheet.close();});
+sheet.addEventListener('close',()=>{if(!sheet.open) sheet.replaceChildren();});
+
+function sizePanel() {
+  const sizes=[['compact','Gọn'],['auto','Tự động'],['large','Lớn'],['xl','Rất lớn']];
+  const prompt=practice.q.prompt;
+  const sample=prompt.length>72?prompt.slice(0,72).replace(/\s+\S*$/, '')+'…':prompt;
+  const canExpand=document.fullscreenEnabled && document.documentElement.requestFullscreen;
+  panel('preferences','Hiển thị',`
+    <h3>Cỡ chữ khi làm bài</h3>
+    <div class="size-picker">${sizes.map(([id,name])=>`<button data-size="${id}" aria-pressed="${id===preferences.size}">${name}</button>`).join('')}</div>
+    <p class="size-sample">${esc(sample)}</p>
+    <p class="size-help">Chế độ tự động ưu tiên chữ lớn và thu gọn khoảng cách cho câu dài.</p>
+    ${canExpand ? `<button class="expand-button" id="full-view">${icon('expand')} <span>${document.fullscreenElement?'Thoát toàn màn hình':'Toàn màn hình'}</span></button>`:''}
+    <button class="study-primary" id="finish-size">Xong</button>`);
+  sheet.querySelectorAll('[data-size]').forEach(b=>b.onclick=()=>{
+    preferences.size=b.dataset.size;
+    rememberPreferences();
+    sheet.querySelectorAll('[data-size]').forEach(other=>other.setAttribute('aria-pressed',String(other===b)));
+    document.body.dataset.readsize=preferences.size;
+    fitReadingArea();
+  });
+  sheet.querySelector('#finish-size').onclick=()=>sheet.close();
+  const expand=sheet.querySelector('#full-view');
+  if (expand) expand.onclick=async()=>{
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await document.documentElement.requestFullscreen();
+      sheet.close();
+    } catch {
+      expand.querySelector('span').textContent='Trình duyệt chưa hỗ trợ toàn màn hình';
+      expand.disabled=true;
+    }
+  };
+}
+function helpPanel() {
+  const {q, locked, picked}=practice;
+  const correct=correctOptions(q);
+  const verdict=correct.map(i=>`<p class="answer-line"><b>${letters[i]}</b><span>${esc(q.options[i])}</span></p>`).join('');
+  const detail=locked ? `<section class="answer-key"><h3>${correct.length>1?'Các đáp án được tính đúng':'Đáp án đúng'}${!correct.includes(picked)?' · Bạn chọn '+letters[picked]:''}</h3>${verdict}</section>`:'';
+  const solution=locked ? `<section class="solution"><h3>${correct.length>1?'Vì sao có hai đáp án?':'Giải thích'}</h3>
+      <p>${esc(q.explanation)}</p>${q.note?`<p class="note"><b>Đề gốc</b> ${esc(q.note)}</p>`:''}</section>`:'';
+  panel('study-help', (locked?'Lời giải':'Từ khóa')+' · Câu '+q.number, `${detail}${memoryBox(q)}${solution}`);
+}
+function sourcePanel() {
+  const {q}=practice;
+  panel('study-source','Tư liệu · Câu '+q.number,`<p class="passage-text">${esc(q.passage)}</p><p class="source-prompt">${markedPrompt(q)}</p>`);
+}
+function positionButton(topic,index) {
+  return `<button id="open-index" class="position-button" aria-haspopup="dialog" aria-label="Danh sách câu hỏi, vị trí ${index+1} trên ${topic.questions.length}">${icon('grid')} <span>${index+1} / ${topic.questions.length}</span></button>`;
+}
+function practiceHeader(topic,index,review,repeat) {
+  const q=topic.questions[index];
+  const title=review?'Sổ câu sai':topic.id===1?'Thế giới':'ASEAN';
+  const total=topic.questions.length;
+  return `<header class="study-header"><div class="study-toolbar">
+      <a class="study-return" href="${review?'#cau-sai':'#chu-de'}" aria-label="${review?'Về sổ câu sai':'Về trang chủ đề'}">${icon('left')}<span class="mark" aria-hidden="true">✦</span><span class="practice-brand">Sử ký</span></a>
+      <h1><span class="short-title">${title}</span><span class="full-title">${review?'Ôn câu sai · ':''}${esc(topic.title)}</span><span class="compact-title">Câu ${q.number}${repeat?'*':''}</span></h1>
+      ${q.passage?`<button class="compact-source" aria-haspopup="dialog" aria-label="Đọc tư liệu">${icon('book')} Tư liệu</button>`:''}
+      <a class="study-nav" href="#tu-khoa/${topic.id}">Sổ từ khóa</a>
+      <a class="study-nav" href="#cau-sai">Sổ câu sai</a>
+      <button class="type-control" id="open-size" aria-haspopup="dialog" aria-label="Cỡ chữ và hiển thị"><span aria-hidden="true">Aa</span><span class="type-caption">Cỡ chữ</span></button>
+      ${positionButton(topic,index)}
+    </div><div class="location-track" aria-hidden="true"><span style="width:${100*(index+1)/total}%"></span></div></header>`;
+}
+function drawChoices(q,picked,locked) {
+  const accepted=correctOptions(q);
+  return q.options.map((option,i)=>{
+    const good=locked&&!q.ungraded&&accepted.includes(i);
+    const bad=locked&&!q.ungraded&&picked===i&&!good;
+    const state=good?'is-correct':bad?'is-wrong':'';
+    return `<label class="choice ${state}"><input type="radio" name="choice" value="${i}" ${picked===i?'checked':''} ${locked?'disabled':''}>
+      <span class="letter">${letters[i]}${good||bad?icon(good?'check':'cross'):''}</span><span class="answer-text">${esc(option)}</span>
+      ${good||bad?`<span class="sr-text">${good?'Đáp án đúng':'Đáp án sai'}${picked===i?', đã chọn':''}</span>`:''}</label>`;
   }).join('');
-  return `<aside class="index-panel"><h2>Danh sách câu hỏi</h2><label class="select-label" for="section">Nhóm câu</label><select id="section">${options}</select>
-    <div class="pager"><span>Trang ${page+1} / ${maxPage}</span><div><button id="prev-page" class="iconbtn" aria-label="Trang câu trước" ${page===0?'disabled':''}>${icon('left')}</button>
-    <button id="next-page" class="iconbtn" aria-label="Trang câu sau" ${page+1===maxPage?'disabled':''}>${icon('right')}</button></div></div>
-    <div class="jump-grid">${jumps}</div><div class="legend"><span><i></i>Chưa làm</span><span><i class="correct"></i>Đúng</span><span><i class="wrong"></i>Sai</span></div>
-    <a class="cue-link" href="#tu-khoa/${topic.id}">${icon('book')} Tra từ khóa chủ đề này</a>\n    <a class="progress-link" href="#ket-qua/${topic.id}">Xem kết quả chủ đề</a></aside>`;
+}
+function resultBadge(q,picked) {
+  const choices=correctOptions(q);
+  const ok=choices.includes(picked);
+  return `<strong class="feedback ${ok||q.ungraded?'ok':'miss'}" role="status">${icon(ok?'check':'cross')}
+    <span>${q.ungraded?'Câu tham khảo':(ok?'Đúng · ':'Sai · Đáp án ')+choices.map(i=>letters[i]).join('/')}</span></strong>`;
+}
+// Đi tiếp trong sổ theo đúng thứ tự các câu sai, kể cả khi vừa sửa đúng.
+function reviewNeighbors(topic,index) {
+  let prev=null, next=null, passed=false;
+  for(const t of topics) {
+    for(const [i] of t.questions.entries()) {
+      if(topic.id===t.id && i===index) { passed=true; continue; }
+      if(statusAt(t,i)!=='wrong') continue;
+      if(passed) { next=quizLink(t,i,true); return {prev,next}; }
+      prev=quizLink(t,i,true);
+    }
+  }
+  return {prev,next};
+}
+function footerControls(state) {
+  const {topic,index,review,locked,picked,q}=state;
+  const last=index+1===topic.questions.length;
+  const neighbors=review?reviewNeighbors(topic,index):null;
+  const dest=review?(neighbors.next||'#cau-sai'):last?'#ket-qua/'+topic.id:quizLink(topic,index+1);
+  const action=review?(neighbors.next?'Câu tiếp':'Về sổ sai'):last?'Kết quả':'Câu tiếp';
+  const prev=review?neighbors.prev:index>0?quizLink(topic,index-1):null;
+  const left=prev?`<a class="step-link" id="prev-question" href="${prev}" aria-label="Câu trước">${icon('left')}<span>Trước</span></a>`:
+    `<button class="step-link" disabled aria-label="Câu trước">${icon('left')}<span>Trước</span></button>`;
+  const go=`<a class="study-primary" id="continue" href="${dest}">${action} ${icon('right')}</a>`;
+  const check=`<button class="study-primary" id="grade" aria-label="Kiểm tra đáp án" ${picked===null?'disabled':''}>${icon('checkCircle')} Kiểm tra</button>`;
+  const skip=`<a class="step-link" id="skip-question" href="${dest}">${review&&!neighbors.next?'Về sổ':!review&&last?'Kết quả':'Bỏ qua'} ${icon('right')}</a>`;
+  const redo=`<button class="step-link" id="redo">${icon('retry')} Làm lại</button>`;
+  return `<footer class="study-footer">
+    <div class="study-extras">
+      ${locked?resultBadge(q,picked):`<button id="quick" role="switch" aria-checked="${preferences.instant}" aria-label="Chấm ngay khi chọn đáp án"><span class="switch-track"></span>Chấm ngay</button>`}
+      <button id="read-more" class="step-reader" hidden>${icon('right')}</button>
+      <button id="open-help" aria-haspopup="dialog" aria-label="${locked?'Xem lời giải và từ khóa':'Từ khóa và kiến thức cần nhớ'}">${icon(locked?'book':'bulb')} ${locked?'Xem lời giải':'Từ khóa'}</button>
+    </div>
+    <div class="study-actions">${left}${locked?go:check}${locked?redo:skip}</div>
+  </footer>`;
 }
 
-function showQuestion(route,resetPage) {
-  const {topic,index,review} = route;
-  const q = topic.questions[index];
-  if (resetPage) {
-    const preceding = topic.questions.slice(0,index).filter(item => item.section===q.section).length;
-    page = Math.floor(preceding/pageSize);
-    if (!review) { progress.last[topic.id] = index; saveProgress(); }
-  }
-  const stored = answerAt(topic,index);
-  const locked = !tryingAgain && stored!==null;
-  const picked = locked ? stored : selection;
-  const next = index+1<topic.questions.length ? quizLink(topic,index+1) : '#ket-qua/'+topic.id;
-  const nextLabel = review ? 'Về sổ câu sai' : index+1===topic.questions.length ? 'Xem kết quả' : locked ? 'Câu tiếp theo' : 'Bỏ qua';
-  main.innerHTML = `<a class="back" href="${review?'#cau-sai':'#chu-de'}">${icon('left')} ${review?'Sổ câu sai':'Tất cả chủ đề'}</a>
-    <header class="quiz-header"><p class="kicker">Chủ đề ${String(topic.id).padStart(2,'0')} · ${review?'Ôn câu sai':'Luyện tập'}</p><h1>${esc(topic.title)}</h1></header>
-    <div class="quiz-layout"><article class="question">
-    <div class="q-meta"><span>${esc(q.section)}</span><span>${index+1} / ${topic.questions.length}</span></div>
-    <p class="qnum">Câu ${q.number}${topic.questions.slice(0,index).some(x=>x.section===q.section && x.number===q.number) ? " · Lần 2 trong nhóm" : ""}</p>
-    ${q.passage ? `<section class="passage"><h2>Tư liệu</h2><p>${esc(q.passage)}</p></section>` : ''}
-    <h2 class="prompt" id="prompt">${markedPrompt(q)}</h2>
-    ${locked ? '' : questionGuide(q)}
-    <fieldset class="choices" aria-labelledby="prompt">${renderChoices(q,picked,locked)}</fieldset>
-    ${locked ? feedback(q,picked) : ''}
-    <div class="actions">${locked ? `<a class="btn" href="${review?'#cau-sai':next}">${nextLabel}</a><button id="redo" class="text-btn">Trả lời lại</button>` : `<button class="btn" id="grade" ${picked===null?'disabled':''}>Kiểm tra đáp án</button><a class="text-btn" href="${review?'#cau-sai':next}">${nextLabel}</a>`}</div>
-    </article>${review ? '' : indexPanel(topic,index)}</div>`;
-  main.querySelector('.choices').addEventListener('change',event=>{
-    selection = Number(event.target.value);
-    document.getElementById('grade').disabled = false;
-  });
-  document.getElementById('grade')?.addEventListener('click',()=>{
-    if (selection===null) return;
-    progress.answers[key(topic,index)] = selection;
-    saveProgress(); tryingAgain = false;
-    refreshNav(review);
-    showQuestion(route,false);
-    const output=main.querySelector('.feedback');
-    output.focus({preventScroll:true});
-    if(output.getBoundingClientRect().bottom>innerHeight-12 || output.getBoundingClientRect().top<0)
-      output.scrollIntoView({block:'center'});
-  });
-  document.getElementById('redo')?.addEventListener('click',()=>{
-    selection = null; tryingAgain = true; showQuestion(route,false);
-    main.querySelector('input[name="choice"]').focus({preventScroll:true});
-  });
-  document.getElementById('section')?.addEventListener('change',e=>{location.hash=quizLink(topic,Number(e.target.value));});
-  function turnPage(delta) {
-    page+=delta; showQuestion(route,false);
-    main.querySelector('.jump').focus({preventScroll:true});
-  }
-  document.getElementById('prev-page')?.addEventListener('click',()=>turnPage(-1));
-  document.getElementById('next-page')?.addEventListener('click',()=>turnPage(1));
+function listContents() {
+  const {topic,index}=practice;
+  const current=topic.questions[index].section;
+  const groups=[...new Set(topic.questions.map(q=>q.section))];
+  const group=topic.questions.map((q,i)=>q.section===current?i:-1).filter(i=>i>=0);
+  const total=Math.ceil(group.length/pageSize);
+  const visible=group.slice(page*pageSize,(page+1)*pageSize);
+  const statuses={new:'Chưa làm',correct:'Đúng',wrong:'Sai',read:'Đã xem'};
+  const cells=visible.map(i=>{
+    const num=topic.questions[i].number, status=statusAt(topic,i);
+    const repeated=group.some(j=>j<i&&topic.questions[j].number===num);
+    return `<a class="jump ${status} ${i===index?'current':''}" ${i===index?'aria-current="step"':''} href="${quizLink(topic,i)}" aria-label="Câu gốc ${num}, vị trí ${i+1}, ${statuses[status]}" title="Câu ${num} · Vị trí ${i+1}">${num}${repeated?'*':''}</a>`;
+  }).join('');
+  const options=groups.map(s=>`<option value="${topic.questions.findIndex(q=>q.section===s)}" ${s===current?'selected':''}>${esc(s)}</option>`).join('');
+  const count=stats(topic);
+  return `<div class="list-controls">
+    <select id="section" aria-label="Nhóm câu">${options}</select>
+    <div class="list-paging">
+      <button class="tool-button" id="prev-page" aria-label="Trang trước" ${page===0?'disabled':''}>${icon('left')}</button>
+      <select aria-label="Trang câu hỏi" id="jump-page">${Array.from({length:total},(_,n)=>`<option value="${n}" ${page===n?'selected':''}>Trang ${n+1} / ${total}</option>`).join('')}</select>
+      <button class="tool-button" id="next-page" aria-label="Trang sau" ${page+1===total?'disabled':''}>${icon('right')}</button>
+    </div>
+    <div class="jump-grid">${cells}</div></div>
+    <div class="list-stats">
+      <span><b>${count.correct}</b> Đúng</span><span><b>${count.wrong}</b> Sai</span><span><b>${count.new}</b> Chưa làm</span>
+    </div>
+    <div class="list-tools">
+      <a href="#tu-khoa/${topic.id}">${icon('book')} Sổ từ khóa</a>
+      <a href="#cau-sai">${icon('retry')} Sổ câu sai</a>
+      <a class="list-summary" href="#ket-qua/${topic.id}">Kết quả chủ đề ${icon('right')}</a>
+    </div>`;
 }
+function fillList(el) {
+  const {topic}=practice;
+  el.innerHTML=listContents();
+  el.querySelector('#section').onchange=e=>{location.hash=quizLink(topic,Number(e.target.value));};
+  function turnPage(n,id){
+    page=n;
+    fillList(el);
+    const focus=el.querySelector(id+':enabled')||el.querySelector('#jump-page');
+    focus.focus({preventScroll:true});
+  }
+  el.querySelector('#prev-page').onclick=()=>turnPage(page-1,'#prev-page');
+  el.querySelector('#next-page').onclick=()=>turnPage(page+1,'#next-page');
+  el.querySelector('#jump-page').onchange=e=>turnPage(Number(e.target.value),'#jump-page');
+  const same=el.querySelector('.jump.current');
+  if(same && !practice.review) same.onclick=e=>{
+    if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey){
+      e.preventDefault();
+      if(sheet.open) sheet.close();
+      document.getElementById('reader').scrollTop=0;
+    }
+  };
+}
+function mountIndex() {
+  if(!practice) return;
+  const aside=main.querySelector('.practice-index');
+  if(sheet.open && sheet.classList.contains('study-list')) sheet.close();
+  aside.replaceChildren();
+  if(wideRoom.matches){
+    aside.innerHTML=`<header><h2>Danh sách câu</h2><span>${practice.index+1} / ${practice.topic.questions.length}</span></header><div class="index-body"></div>`;
+    fillList(aside.querySelector('.index-body'));
+  }
+}
+wideRoom.addEventListener('change',mountIndex);
+
+// Đo phần chữ thực tế sau khi phông tải xong hoặc khi xoay màn hình.
+// Thử thu khoảng cách trước. Cỡ do người dùng chọn luôn được giữ nguyên.
+function fitReadingArea() {
+  if (!practice) return;
+  const {reader, block}=practice;
+  const height=reader.clientHeight;
+  if(!height) return;
+  const levels=preferences.size==='auto'?['roomy','normal','snug','dense','fit','slim','short','micro']:['roomy','normal','snug','dense'];
+  for(const level of levels) {
+    block.dataset.space=level;
+    if(block.offsetHeight<=height) break;
+  }
+  const overflow=reader.scrollHeight>height+1;
+  reader.tabIndex=overflow?0:-1;
+  updatePaging();
+}
+function updatePaging() {
+  const {reader}=practice;
+  const more=main.querySelector('#read-more');
+  const up=reader.scrollTop>1;
+  const down=reader.scrollHeight-reader.clientHeight-reader.scrollTop>1;
+  more.hidden=!up&&!down;
+  more.dataset.direction=down?'down':'up';
+  more.setAttribute('aria-label',down?'Xem tiếp phần câu hỏi':'Trở về đầu câu hỏi');
+  more.title=more.getAttribute('aria-label');
+}
+function recordAnswer() {
+  const state=practice;
+  if(state.locked || state.picked===null) return;
+  const {topic,index,review,picked}=state;
+  progress.answers[key(topic,index)]=picked;
+  saveProgress();
+  refreshNav(review);
+  state.locked=true;
+  fillAnswerArea();
+  main.querySelector('#continue').focus({preventScroll:true});
+}
+function fillAnswerArea() {
+  const state=practice;
+  const {q,locked,picked}=state;
+  const field=main.querySelector('.choices');
+  field.innerHTML=drawChoices(q,picked,locked);
+  const actions=main.querySelector('.action-slot');
+  actions.innerHTML=footerControls(state);
+  if(!locked){
+    const grade=actions.querySelector('#grade');
+    const quick=actions.querySelector('#quick');
+    const syncButton=()=>{
+      grade.disabled=state.picked===null;
+      grade.innerHTML=preferences.instant&&grade.disabled?'Chọn đáp án':icon('checkCircle')+' Kiểm tra';
+    };
+    syncButton();
+    quick.onclick=()=>{
+      preferences.instant=!preferences.instant;
+      rememberPreferences();
+      quick.setAttribute('aria-checked',String(preferences.instant));
+      syncButton();
+    };
+    field.onchange=e=>{
+      if (state.locked) return;
+      state.picked=Number(e.target.value);
+      if(preferences.instant) recordAnswer();
+      else syncButton();
+    };
+    grade.onclick=recordAnswer;
+  } else {
+    field.onchange=null;
+    actions.querySelector('#redo').onclick=()=>{
+      state.picked=null; state.locked=false;
+      fillAnswerArea();
+      state.reader.scrollTop=0;
+      field.querySelector('input').focus({preventScroll:true});
+    };
+  }
+  main.querySelector('#read-more').onclick=e=>{
+    const goDown=e.currentTarget.dataset.direction==='down';
+    state.reader.scrollTop=goDown?state.reader.scrollTop+Math.max(48,state.reader.clientHeight-48):0;
+    updatePaging();
+  };
+  actions.querySelector('#open-help').onclick=helpPanel;
+  mountIndex();
+  updatePaging();
+}
+function showQuestion(route) {
+  const {topic,index,review}=route;
+  const q=topic.questions[index];
+  const earlier=topic.questions.slice(0,index).filter(item=>item.section===q.section);
+  page=Math.floor(earlier.length/pageSize);
+  const repeat=earlier.some(x=>x.number===q.number);
+  if(!review){ progress.last[topic.id]=index; saveProgress(); }
+  document.body.classList.add('in-practice');
+  document.body.dataset.readsize=preferences.size;
+  const picked=review?null:answerAt(topic,index);
+  main.innerHTML=`${practiceHeader(topic,index,review,repeat)}
+    <div class="practice-layout">
+      <article class="practice-card" aria-labelledby="prompt">
+        <div class="reading-area" id="reader" role="region" aria-label="Đề và các lựa chọn">
+          <div class="question-block">
+            <div class="question-top">
+              <span class="serial">Câu ${q.number}${repeat?'*':''}</span>
+              <span class="group-label">${repeat?'Lần 2 trong nhóm':esc(q.section)}</span>
+              ${q.passage?`<button id="read-source" aria-haspopup="dialog">${icon('book')} Đọc tư liệu</button>`:''}
+            </div>
+            <h2 class="prompt" id="prompt">${markedPrompt(q)}</h2>
+            <fieldset class="choices${q.options.every(a=>a.length<=24)?' brief':''}" aria-labelledby="prompt"></fieldset>
+          </div>
+        </div>
+        <div class="action-slot"></div>
+      </article>
+      <aside class="practice-index" aria-label="Danh sách câu"></aside>
+    </div>`;
+  const reader=document.getElementById('reader');
+  practice={topic,index,review,q,picked,locked:picked!==null,reader,block:reader.firstElementChild};
+  main.querySelector('#open-index').onclick=()=>{
+    panel('study-list','Danh sách câu','');
+    fillList(sheet.querySelector('.sheet-content'));
+  };
+  main.querySelector('#open-size').onclick=sizePanel;
+  main.querySelectorAll('#read-source,.compact-source').forEach(b=>b.onclick=sourcePanel);
+  reader.onscroll=()=>{if(practice?.reader===reader) updatePaging();};
+  fillAnswerArea();
+  fitReadingArea();
+  if ('ResizeObserver' in window) {
+    readerObserver=new ResizeObserver(fitReadingArea);
+    readerObserver.observe(reader);
+  }
+}
+document.fonts?.addEventListener('loadingdone',fitReadingArea);
+window.addEventListener('resize',fitReadingArea);
+document.addEventListener('keydown',event=>{
+  if(!practice||sheet.open||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey||event.isComposing||event.defaultPrevented) return;
+  if(event.target.closest('select,textarea,[contenteditable]')) return;
+  const key=event.key.toUpperCase();
+  if(/^[A-D1-4]$/.test(key)&&!practice.locked){
+    const i=Number(key)?Number(key)-1:letters.indexOf(key);
+    const input=main.querySelectorAll('.choice input')[i];
+    if(!event.repeat&&input){ input.focus({preventScroll:true}); input.closest('label').scrollIntoView({block:'nearest'}); input.click(); }
+    event.preventDefault();
+  } else if (event.key==='Enter'&&!event.target.closest('a,button,summary')) {
+    event.preventDefault();
+    if(!event.repeat) main.querySelector(practice.locked?'#continue':'#grade')?.click();
+  } else if(event.key==='Enter'&&event.repeat) event.preventDefault();
+});
 
 function render() {
   progress = readProgressSafely();
   const route = getRoute();
   const {topic,index,view,review} = route;
-  selection=null;
-  tryingAgain=review;
+  if (sheet.open) sheet.close();
+  readerObserver?.disconnect();
+  practice=null;
+  document.body.classList.remove('in-practice');
+  document.body.removeAttribute('data-readsize');
   refreshNav(view==='cau-sai'||review);
   if (view==='tu-khoa') showKeywords(topic);
   else if (view==='cau-sai') showReview();
   else if (view==='ket-qua' && topic) showResult(topic);
-  else if ((view==='luyen'||review) && topic?.questions[index]) showQuestion(route,true);
+  else if ((view==='luyen'||review) && topic?.questions[index]) showQuestion(route);
   else showHome();
-  document.title = (main.querySelector('h1')?.textContent || 'Ôn tập Lịch sử 12')+' · Sử ký';
+  document.title = (practice ? 'Câu '+practice.q.number+' · '+practice.topic.title : main.querySelector('h1')?.textContent || 'Ôn tập Lịch sử 12')+' · Sử ký';
   window.scrollTo(0,0);
 }
 
