@@ -71,7 +71,9 @@ function lastIndex(topic) {
 }
 
 function refreshNav(isReview) {
-  document.getElementById('topics-nav').toggleAttribute('data-active',!isReview);
+  const inCues=location.hash.split(/[/?]/)[0]==='#tu-khoa';
+  document.getElementById('keywords-nav').toggleAttribute('data-active',inCues);
+  document.getElementById('topics-nav').toggleAttribute('data-active',!isReview && !inCues);
   document.getElementById('review-nav').toggleAttribute('data-active',isReview);
   const wrong = topics.reduce((n,t) => n + stats(t).wrong,0);
   document.getElementById('wrong-count').textContent = wrong ? String(wrong) : '';
@@ -97,7 +99,7 @@ function showHome() {
     <h1>Trắc nghiệm <em>Lịch sử 12</em></h1>
     <p class="intro">Từ trật tự hai cực I-an-ta đến những chặng đường lịch sử của ASEAN.</p>
     <div class="hero-meta"><span>${icon('book')} 2 chủ đề</span><i></i><span>${icon('stack')} ${total} câu hỏi</span></div></div></section>
-    <section class="library"><div class="section-title"><div><p class="kicker">Thư viện ôn tập</p><h2>Chọn chủ đề</h2></div></div>
+    <section class="library"><div class="section-title"><div><p class="kicker">Thư viện ôn tập</p><h2>Chọn chủ đề</h2></div><a class="cue-link" href="#tu-khoa">${icon('book')} Sổ từ khóa</a></div>
     <div class="cards">${topics.map(topicCard).join('')}</div></section>`;
 }
 
@@ -126,7 +128,7 @@ function showResult(topic) {
 }
 
 function getRoute() {
-  const [view,id,pos] = location.hash.slice(1).split('/');
+  const [view,id,pos] = location.hash.slice(1).split('?')[0].split('/');
   const topic = topics.find(t => String(t.id)===id);
   const index = Number(pos)-1;
   return {view,topic,index,review:view==='on-lai'};
@@ -142,13 +144,124 @@ function renderChoices(q, picked, locked) {
   }).join('');
 }
 
+// Dùng cùng dữ liệu ở màn làm bài và trang tra cứu. Giữ vị trí gốc vì sách có số câu lặp.
+function cueTags(q) {
+  return `<ul class="cue-tags" aria-label="Từ khóa chính">${q.keywords.map(word=>`<li>${esc(word)}</li>`).join('')}</ul>`;
+}
+
+function memoryBox(q) {
+  return `<div class="memory-box">${cueTags(q)}<p><b>Cần nhớ</b> ${esc(q.recap)}</p></div>`;
+}
+
+function questionGuide(q) {
+  return `<details class="question-guide"><summary>${icon('book')} Từ khóa &amp; kiến thức cần nhớ</summary>
+    ${memoryBox(q)}</details>`;
+}
+
+function markedPrompt(q) {
+  return esc(q.prompt).replace(/không (?:phải|đúng|phản ánh|thuộc|tham gia|bao gồm|gặp trở ngại|thông qua)|ngoại trừ/giu,
+    piece=>`<mark class="qualifier">${piece}</mark>`);
+}
+
 function feedback(q,picked) {
   const accepted = correctOptions(q);
   const correct = accepted.includes(picked);
   const verdict = q.ungraded ? 'Câu tham khảo' : correct ? 'Chính xác' : 'Chưa chính xác';
   const label = accepted.map(i=>letters[i]).join(' hoặc ');
-  return `<div class="feedback ${correct || q.ungraded ? 'ok' : 'miss'}" role="status" tabindex="-1"><strong>${icon(q.ungraded ? 'book' : correct ? 'check' : 'cross')} ${verdict}${q.ungraded ? '' : ' · Đáp án ' + label}</strong><p>${esc(q.explanation)}</p>${q.note ? `<p class="note"><b>Ghi chú đề gốc.</b> ${esc(q.note)}</p>` : ''}</div>`;
+  return `<div class="feedback ${correct || q.ungraded ? 'ok' : 'miss'}" tabindex="-1">
+    <strong role="status">${icon(q.ungraded ? 'book' : correct ? 'check' : 'cross')} ${verdict}${q.ungraded ? '' : ' · Đáp án ' + label}</strong>
+    ${memoryBox(q)}
+    <details class="solution"><summary>${accepted.length>1?'Vì sao có hai đáp án?':'Xem lời giải chi tiết'}${q.note && accepted.length===1?' và ghi chú đề gốc':''}</summary>
+      <p>${esc(q.explanation)}</p>${q.note ? `<p class="note"><b>Đề gốc</b> ${esc(q.note)}</p>` : ''}</details>
+    </div>`;
 }
+
+// Bỏ dấu, chuẩn hóa cách viết Ba-li/Bali và I-an-ta/Ianta khi tra cứu.
+function foldText(value) {
+  return value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d')
+    .replace(/([a-z])[-‐‑](?=[a-z])/g,'$1').replace(/[^a-z0-9]+/g,' ').trim();
+}
+
+function showKeywords(chosenTopic) {
+  const rows=topics.flatMap(t=>t.questions.map((q,index)=>({
+    t,q,index, text:foldText([t.title,q.section,q.prompt,q.keywords.join(' '),q.recap,q.passage||''].join(' '))
+  })));
+  const scope=Array.from(new Set(rows.map(({t,q})=>t.id+'-'+q.section)));
+  const query=new URLSearchParams(location.hash.split('?')[1] || '');
+  const division=scope[Number(query.get('s'))-1];
+  let statePage=Math.max(1,parseInt(query.get('p'),10)||1);
+  const limit=12;
+  const allChoices=[['','Tất cả câu hỏi'],['1','Thế giới · Tất cả'],['2','ASEAN · Tất cả'],
+    ...scope.map((id,i)=>['s'+(i+1), (id.startsWith('1-')?'Thế giới · ':'ASEAN · ')+id.slice(2)])];
+  main.innerHTML=`<section class="page-title keywords-head">
+      <p class="kicker">Ôn nhanh theo câu</p><h1>Sổ từ khóa</h1>
+      <p>Tra theo từ khóa, số câu hoặc khoảng số trên đề. Chọn “Mở câu” để luyện ngay.</p>
+    </section>
+    <div class="finder" role="search">
+      <label>Từ khóa hoặc số câu<input type="search" id="terms" maxlength="100" autocomplete="off" placeholder="Thử “ASEAN 78–127”, “I-an-ta”…"></label>
+      <label>Phạm vi<select id="group">${allChoices.map(([k,label])=>`<option value="${k}">${esc(label)}</option>`).join('')}</select></label>
+      <button class="btn ghost" id="clear-search">Xóa lọc</button>
+    </div>
+    <div class="cue-results" id="cue-results">
+      <div class="cue-status"><span id="cue-count" role="status"></span><div id="cue-pages"></div></div>
+      <div class="cue-grid"></div>
+    </div>`;
+  const terms=document.getElementById('terms');
+  const filter=document.getElementById('group');
+  const status=document.getElementById('cue-count');
+  const buttons=document.getElementById('cue-pages');
+  const grid=main.querySelector('.cue-grid');
+  terms.value=(query.get('q')||'').slice(0,100);
+  filter.value=division?'s'+query.get('s'):chosenTopic?String(chosenTopic.id):'';
+  function update(reset=false) {
+    const group=filter.value;
+    const selected=group.startsWith('s')?scope[Number(group.slice(1))-1]:null;
+    const normalized=foldText(terms.value.replace(/(\d)\s*[-–—]\s*(?=\d)/g,'$1 den '));
+    const match=normalized.match(/^(?:(asean|the gioi) )?(?:cau )?(\d{1,3})(?: den (\d{1,3}))?$/);
+    const tokens=normalized.split(' ').filter(Boolean);
+    const result=rows.filter(({t,q,text})=>{
+      if (selected ? selected!==t.id+'-'+q.section : group && group!==String(t.id)) return false;
+      if(match) return (!match[1] || t.id===(match[1]==='asean'?2:1)) && q.number>=Number(match[2]) && q.number<=Number(match[3]||match[2]);
+      return tokens.every(term=>text.includes(term));
+    });
+    const nPages=Math.max(1,Math.ceil(result.length/limit));
+    statePage=reset?1:Math.min(nPages,statePage);
+    const start=(statePage-1)*limit;
+    const visible=result.slice(start,start+limit);
+    status.textContent=result.length===1?'Tìm thấy 1 câu':result.length?`${start+1}–${start+visible.length} trong ${result.length} câu`:'Không tìm thấy câu phù hợp';
+    buttons.innerHTML=nPages===1?'':`<button aria-label="Trang trước" data-step="-1" class="iconbtn" ${statePage===1?'disabled':''}>${icon('left')}</button><span>${statePage} / ${nPages}</span><button aria-label="Trang sau" data-step="1" class="iconbtn" ${statePage===nPages?'disabled':''}>${icon('right')}</button>`;
+    grid.innerHTML=visible.length ? visible.map(({t,q,index})=>
+      `<article class="cue-card"><header><small>${t.id===1?'Thế giới':'ASEAN'} · ${esc(q.section)} · Vị trí ${index+1}</small>
+         <a href="${quizLink(t,index)}" aria-label="Mở câu ${q.number}, chủ đề ${t.id}, vị trí ${index+1}">Mở câu ${icon('right')}</a></header>
+         <h2><span>Câu ${q.number}</span> ${markedPrompt(q)}</h2>
+         ${memoryBox(q)}</article>`
+    ).join(''):'<p>Thử một từ khóa ngắn hơn hoặc chọn tất cả câu hỏi. Đề gốc có những chỗ nhảy số.</p>';
+    const params=new URLSearchParams();
+    if (selected) params.set('s',group.slice(1));
+    if (terms.value.trim()) params.set('q',terms.value.trim());
+    if (statePage>1) params.set('p',String(statePage));
+    const root='#tu-khoa'+(selected||!group?'':'/'+group);
+    const hash=root+(params.toString()?'?'+params:'');
+    if (hash!==location.hash) {
+      try { history.replaceState(null,'',hash); } catch { /* Vẫn lọc được trong trình duyệt giới hạn lịch sử. */ }
+    }
+  }
+  terms.oninput=filter.onchange=()=>update(true);
+  document.getElementById('clear-search').onclick=()=>{
+    filter.value=''; terms.value=''; update(true); terms.focus();
+  };
+  buttons.onclick=e=>{
+    const button=e.target.closest('[data-step]');
+    if (!button || button.disabled) return;
+    statePage+=Number(button.dataset.step);
+    update();
+    document.getElementById('cue-results').scrollIntoView({block:'start'});
+    const next=buttons.querySelector(`[data-step="${button.dataset.step}"]:enabled`)||buttons.querySelector('button:enabled');
+    next?.focus({preventScroll:true});
+  };
+  update();
+}
+
 
 function indexPanel(topic,index) {
   const section = topic.questions[index].section;
@@ -162,13 +275,14 @@ function indexPanel(topic,index) {
   const jumps = visible.map(i=>{
     const status = statusAt(topic,i);
     const num = topic.questions[i].number;
-    return `<a class="jump ${status} ${i===index ? 'current' : ''}" ${i===index ? 'aria-current="step"' : ''} href="${quizLink(topic,i)}" aria-label="Câu gốc ${num}, vị trí ${i+1}, ${names[status]}">${num}</a>`;
+    const repeated = group.some(j=>j<i && topic.questions[j].number===num);
+    return `<a class="jump ${status} ${i===index ? 'current' : ''}" ${i===index ? 'aria-current="step"' : ''} href="${quizLink(topic,i)}" aria-label="Câu gốc ${num}, vị trí ${i+1}, ${names[status]}" title="Câu ${num} · Vị trí ${i+1}">${num}${repeated?'*':''}</a>`;
   }).join('');
   return `<aside class="index-panel"><h2>Danh sách câu hỏi</h2><label class="select-label" for="section">Nhóm câu</label><select id="section">${options}</select>
     <div class="pager"><span>Trang ${page+1} / ${maxPage}</span><div><button id="prev-page" class="iconbtn" aria-label="Trang câu trước" ${page===0?'disabled':''}>${icon('left')}</button>
     <button id="next-page" class="iconbtn" aria-label="Trang câu sau" ${page+1===maxPage?'disabled':''}>${icon('right')}</button></div></div>
     <div class="jump-grid">${jumps}</div><div class="legend"><span><i></i>Chưa làm</span><span><i class="correct"></i>Đúng</span><span><i class="wrong"></i>Sai</span></div>
-    <a class="progress-link" href="#ket-qua/${topic.id}">Xem kết quả chủ đề</a></aside>`;
+    <a class="cue-link" href="#tu-khoa/${topic.id}">${icon('book')} Tra từ khóa chủ đề này</a>\n    <a class="progress-link" href="#ket-qua/${topic.id}">Xem kết quả chủ đề</a></aside>`;
 }
 
 function showQuestion(route,resetPage) {
@@ -188,9 +302,11 @@ function showQuestion(route,resetPage) {
     <header class="quiz-header"><p class="kicker">Chủ đề ${String(topic.id).padStart(2,'0')} · ${review?'Ôn câu sai':'Luyện tập'}</p><h1>${esc(topic.title)}</h1></header>
     <div class="quiz-layout"><article class="question">
     <div class="q-meta"><span>${esc(q.section)}</span><span>${index+1} / ${topic.questions.length}</span></div>
-    <p class="qnum">Câu ${q.number}</p>
+    <p class="qnum">Câu ${q.number}${topic.questions.slice(0,index).some(x=>x.section===q.section && x.number===q.number) ? " · Lần 2 trong nhóm" : ""}</p>
     ${q.passage ? `<section class="passage"><h2>Tư liệu</h2><p>${esc(q.passage)}</p></section>` : ''}
-    <h2 class="prompt" id="prompt">${esc(q.prompt)}</h2><fieldset class="choices" aria-labelledby="prompt">${renderChoices(q,picked,locked)}</fieldset>
+    <h2 class="prompt" id="prompt">${markedPrompt(q)}</h2>
+    ${locked ? '' : questionGuide(q)}
+    <fieldset class="choices" aria-labelledby="prompt">${renderChoices(q,picked,locked)}</fieldset>
     ${locked ? feedback(q,picked) : ''}
     <div class="actions">${locked ? `<a class="btn" href="${review?'#cau-sai':next}">${nextLabel}</a><button id="redo" class="text-btn">Trả lời lại</button>` : `<button class="btn" id="grade" ${picked===null?'disabled':''}>Kiểm tra đáp án</button><a class="text-btn" href="${review?'#cau-sai':next}">${nextLabel}</a>`}</div>
     </article>${review ? '' : indexPanel(topic,index)}</div>`;
@@ -204,7 +320,10 @@ function showQuestion(route,resetPage) {
     saveProgress(); tryingAgain = false;
     refreshNav(review);
     showQuestion(route,false);
-    main.querySelector('.feedback').focus({preventScroll:true});
+    const output=main.querySelector('.feedback');
+    output.focus({preventScroll:true});
+    if(output.getBoundingClientRect().bottom>innerHeight-12 || output.getBoundingClientRect().top<0)
+      output.scrollIntoView({block:'center'});
   });
   document.getElementById('redo')?.addEventListener('click',()=>{
     selection = null; tryingAgain = true; showQuestion(route,false);
@@ -226,7 +345,8 @@ function render() {
   selection=null;
   tryingAgain=review;
   refreshNav(view==='cau-sai'||review);
-  if (view==='cau-sai') showReview();
+  if (view==='tu-khoa') showKeywords(topic);
+  else if (view==='cau-sai') showReview();
   else if (view==='ket-qua' && topic) showResult(topic);
   else if ((view==='luyen'||review) && topic?.questions[index]) showQuestion(route,true);
   else showHome();

@@ -15,6 +15,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy sự tăng trưởng kinh tế."
       ],
       "answer": 3,
+      "keywords": ["1967", "mục đích thành lập"],
+      "recap": "Tuyên bố Băng Cốc đề ra hợp tác để tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hóa trong khu vực.",
       "explanation": "Tuyên bố Băng Cốc xác định các nước hợp tác để tăng trưởng kinh tế, thúc đẩy tiến bộ xã hội và phát triển văn hóa."
     },
     {
@@ -29,6 +31,8 @@ window.QUIZ_TOPICS.push({
         "Ấn Độ."
       ],
       "answer": 2,
+      "keywords": ["1967", "nước sáng lập"],
+      "recap": "Năm nước sáng lập là Indonesia, Malaysia, Philippines, Singapore và Thái Lan. Hãy đối chiếu từng phương án với danh sách này.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -43,6 +47,8 @@ window.QUIZ_TOPICS.push({
         "Mông Cổ."
       ],
       "answer": 0,
+      "keywords": ["1967", "thành viên ban đầu"],
+      "recap": "Năm nước sáng lập là Indonesia, Malaysia, Philippines, Singapore và Thái Lan. Hãy đối chiếu từng phương án với danh sách này.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -57,6 +63,8 @@ window.QUIZ_TOPICS.push({
         "Brunây."
       ],
       "answer": 0,
+      "keywords": ["Sáng lập ASEAN", "năm 1967"],
+      "recap": "Thái Lan vừa là một trong năm nước sáng lập, vừa là nước chủ nhà của lễ ký Tuyên bố Băng Cốc.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN.",
       "note": "Đề gốc chỉ còn cụm “năm 1967 là”. Câu dẫn đã được bổ sung dựa trên các phương án và chủ điểm của nhóm câu."
     },
@@ -72,6 +80,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy hòa bình, ổn định khu vực."
       ],
       "answer": 3,
+      "keywords": ["ASEAN", "mục tiêu khu vực"],
+      "recap": "Giữ gìn hòa bình và ổn định khu vực tạo điều kiện để các thành viên hợp tác phát triển.",
       "explanation": "Tuyên bố Băng Cốc đặt mục tiêu duy trì hòa bình, ổn định ở Đông Nam Á thông qua tôn trọng công lý và pháp luật trong quan hệ giữa các nước."
     },
     {
@@ -86,6 +96,8 @@ window.QUIZ_TOPICS.push({
         "Mianma."
       ],
       "answer": 1,
+      "keywords": ["Thành viên thứ 10", "mở rộng"],
+      "recap": "Campuchia gia nhập ngày 30-4-1999, hoàn tất quá trình mở rộng lên ASEAN 10.",
       "explanation": "Ngày 30-4-1999, Cam-pu-chia trở thành thành viên thứ mười. Đây là mốc ASEAN 10 trong lịch sử mở rộng của Hiệp hội."
     },
     {
@@ -100,6 +112,8 @@ window.QUIZ_TOPICS.push({
         "ASEAN phát triển số lượng thành viên từ 5 lên 10 nước."
       ],
       "answer": 2,
+      "keywords": ["Từ năm 2015", "thành tựu"],
+      "recap": "Cộng đồng ASEAN chính thức hình thành ngày 31-12-2015, gồm ba trụ cột chính trị – an ninh, kinh tế và văn hóa – xã hội.",
       "explanation": "Cộng đồng ASEAN chính thức hình thành ngày 31-12-2015, gồm ba trụ cột hợp tác về chính trị – an ninh, kinh tế và văn hóa – xã hội."
     },
     {
@@ -114,6 +128,8 @@ window.QUIZ_TOPICS.push({
         "Phi-líp-pin, Thái Lan, Việt Nam."
       ],
       "answer": 2,
+      "keywords": ["MAPHILINDO", "1963", "ba nước"],
+      "recap": "Tách tên thành MA – PHIL – INDO để nhớ Malaysia, Philippines và Indonesia. ASA năm 1961 có Thái Lan thay cho Indonesia.",
       "explanation": "Nhóm MAPHILINDO năm 1963 quy tụ Mã Lai (nay là Ma-lai-xi-a), Phi-líp-pin và In-đô-nê-xi-a."
     },
     {
@@ -128,6 +144,8 @@ window.QUIZ_TOPICS.push({
         "Thái Lan."
       ],
       "answer": 3,
+      "keywords": ["8-8-1967", "nước chủ nhà"],
+      "recap": "Tuyên bố thành lập ASEAN được ký tại Băng Cốc, thủ đô Thái Lan, ngày 8-8-1967.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -142,6 +160,8 @@ window.QUIZ_TOPICS.push({
         "Cu-ba tiến lên chủ nghĩa xã hội."
       ],
       "answer": 1,
+      "keywords": ["Đông Nam Á", "1967", "tên tổ chức"],
+      "recap": "ASEAN ra đời năm 1967. Cộng đồng ASEAN chính thức hình thành năm 2015, muộn hơn 48 năm.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -156,6 +176,8 @@ window.QUIZ_TOPICS.push({
         "Bru-nây và Việt Nam."
       ],
       "answer": 2,
+      "keywords": ["Năm 1997", "kết nạp cùng đợt"],
+      "recap": "Lào và Myanmar gia nhập cùng ngày 23-7-1997, sau Việt Nam và trước Campuchia.",
       "explanation": "Mi-an-ma và Lào cùng gia nhập ASEAN ngày 23-7-1997."
     },
     {
@@ -170,6 +192,8 @@ window.QUIZ_TOPICS.push({
         "Đoàn kết các nước trong khu vực để giành độc lập và tự do."
       ],
       "answer": 1,
+      "keywords": ["Mục đích", "khu vực Đông Nam Á"],
+      "recap": "Tuyên bố Băng Cốc hướng tới một khu vực hòa bình, tự do và thịnh vượng thông qua hợp tác giữa các quốc gia.",
       "explanation": "Tuyên bố năm 1967 hướng tới một Đông Nam Á hòa bình, tự do và thịnh vượng. Các thành viên cam kết hợp tác kinh tế, xã hội và văn hóa để đạt mục tiêu đó."
     },
     {
@@ -184,6 +208,8 @@ window.QUIZ_TOPICS.push({
         "Lễ kết nạp Việt Nam làm thành viên."
       ],
       "answer": 0,
+      "keywords": ["Băng Cốc", "8-8-1967", "văn kiện"],
+      "recap": "Năm nước ký Tuyên bố Băng Cốc để thành lập ASEAN. Hiệp ước Bali được ký sau đó, năm 1976.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -198,6 +224,8 @@ window.QUIZ_TOPICS.push({
         "Việt Nam."
       ],
       "answer": 0,
+      "keywords": ["Địa điểm", "1967"],
+      "recap": "Tuyên bố thành lập ASEAN được ký tại Băng Cốc, thủ đô Thái Lan, ngày 8-8-1967.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -212,6 +240,8 @@ window.QUIZ_TOPICS.push({
         "Ma-lai-xi-a."
       ],
       "answer": 3,
+      "keywords": ["Quốc gia thành viên", "Đông Nam Á"],
+      "recap": "Malaysia thuộc nhóm năm nước sáng lập. Hàn Quốc, Ấn Độ và Mông Cổ nằm ngoài khu vực Đông Nam Á.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -226,6 +256,8 @@ window.QUIZ_TOPICS.push({
         "Giải quyết vấn đề xung đột Cam-pu-chia."
       ],
       "answer": 1,
+      "keywords": ["Mục tiêu sáng lập", "tăng trưởng"],
+      "recap": "Tuyên bố Băng Cốc đề ra hợp tác để tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hóa trong khu vực.",
       "explanation": "Tuyên bố Băng Cốc xác định các nước hợp tác để tăng trưởng kinh tế, thúc đẩy tiến bộ xã hội và phát triển văn hóa."
     },
     {
@@ -240,6 +272,8 @@ window.QUIZ_TOPICS.push({
         "Trung Quốc."
       ],
       "answer": 0,
+      "keywords": ["Sáng lập", "1967", "nước chủ nhà"],
+      "recap": "Thái Lan vừa là một trong năm nước sáng lập, vừa là nước chủ nhà của lễ ký Tuyên bố Băng Cốc.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -254,6 +288,8 @@ window.QUIZ_TOPICS.push({
         "Xây dựng khối quân sự phát triển hùng mạnh."
       ],
       "answer": 1,
+      "keywords": ["Mục tiêu", "ổn định khu vực"],
+      "recap": "Giữ gìn hòa bình và ổn định khu vực tạo điều kiện để các thành viên hợp tác phát triển.",
       "explanation": "Tuyên bố Băng Cốc đặt mục tiêu duy trì hòa bình, ổn định ở Đông Nam Á thông qua tôn trọng công lý và pháp luật trong quan hệ giữa các nước."
     },
     {
@@ -268,6 +304,8 @@ window.QUIZ_TOPICS.push({
         "Côlômbia."
       ],
       "answer": 0,
+      "keywords": ["Năm 1966", "dự thảo"],
+      "recap": "Ngoại trưởng Thái Lan gửi dự thảo cho bốn nước còn lại năm 1966. Lễ ký tuyên bố thành lập diễn ra năm sau.",
       "explanation": "Ngoại trưởng Thái Lan gửi dự thảo về một tổ chức hợp tác khu vực cho các nước hữu quan năm 1966, trước khi năm nước ký Tuyên bố Băng Cốc."
     },
     {
@@ -282,6 +320,8 @@ window.QUIZ_TOPICS.push({
         "Ma-lai-xi-a."
       ],
       "answer": 3,
+      "keywords": ["ASA", "năm 1961", "thành viên"],
+      "recap": "ASA quy tụ Thái Lan, Philippines và Liên bang Malaya, tiền thân của Malaysia. Đề dùng tên Malaysia.",
       "explanation": "Năm 1961, Liên bang Mã Lai (tiền thân của Ma-lai-xi-a), Phi-líp-pin và Thái Lan thành lập ASA."
     },
     {
@@ -296,6 +336,8 @@ window.QUIZ_TOPICS.push({
         "Mi-an-ma."
       ],
       "answer": 0,
+      "keywords": ["Năm nước đầu tiên", "1967"],
+      "recap": "Thái Lan vừa là một trong năm nước sáng lập, vừa là nước chủ nhà của lễ ký Tuyên bố Băng Cốc.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -310,6 +352,8 @@ window.QUIZ_TOPICS.push({
         "Lào."
       ],
       "answer": 1,
+      "keywords": ["Gia nhập năm 1984", "thành viên mới"],
+      "recap": "Brunei gia nhập ngày 7-1-1984, là thành viên thứ sáu và là nước đầu tiên gia nhập sau nhóm sáng lập.",
       "explanation": "Ngày 7-1-1984, Bru-nây gia nhập ASEAN, đưa số thành viên từ năm lên sáu."
     },
     {
@@ -324,6 +368,8 @@ window.QUIZ_TOPICS.push({
         "Lào."
       ],
       "answer": 0,
+      "keywords": ["1967", "thành viên sáng lập"],
+      "recap": "Năm nước sáng lập là Indonesia, Malaysia, Philippines, Singapore và Thái Lan. Hãy đối chiếu từng phương án với danh sách này.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -338,6 +384,8 @@ window.QUIZ_TOPICS.push({
         "Cam-pu-chia."
       ],
       "answer": 1,
+      "keywords": ["Thành viên sáng lập", "Băng Cốc"],
+      "recap": "Singapore tham gia từ năm 1967. Việt Nam vào năm 1995, Myanmar năm 1997 và Campuchia năm 1999.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -352,6 +400,8 @@ window.QUIZ_TOPICS.push({
         "Lào."
       ],
       "answer": 2,
+      "keywords": ["Thành viên thứ bảy", "ASEAN mở rộng"],
+      "recap": "Việt Nam gia nhập ngày 28-7-1995, sau Brunei và trước Lào, Myanmar.",
       "explanation": "Việt Nam gia nhập ASEAN ngày 28-7-1995 và là thành viên thứ bảy, sau năm nước sáng lập và Bru-nây."
     },
     {
@@ -366,6 +416,8 @@ window.QUIZ_TOPICS.push({
         "Cuộc kháng chiến chống Mỹ, cứu nước của Việt Nam đã kết thúc thắng lợi."
       ],
       "answer": 2,
+      "keywords": ["Bối cảnh ra đời", "độc lập dân tộc"],
+      "recap": "Đến năm 1967, nhiều nước Đông Nam Á đã độc lập và cần hợp tác phát triển. Một số nước vẫn đang đấu tranh.",
       "explanation": "Đến năm 1967, nhiều nước Đông Nam Á đã giành độc lập và cần hợp tác để xây dựng đất nước. Khi ấy Chiến tranh lạnh vẫn diễn ra."
     },
     {
@@ -380,6 +432,8 @@ window.QUIZ_TOPICS.push({
         "Việt Nam."
       ],
       "answer": 1,
+      "keywords": ["Thành viên thứ mười", "ASEAN 10"],
+      "recap": "Campuchia gia nhập ngày 30-4-1999, hoàn tất quá trình mở rộng lên ASEAN 10.",
       "explanation": "Ngày 30-4-1999, Cam-pu-chia trở thành thành viên thứ mười. Đây là mốc ASEAN 10 trong lịch sử mở rộng của Hiệp hội."
     },
     {
@@ -394,6 +448,8 @@ window.QUIZ_TOPICS.push({
         "củng cố quan hệ chính trị, giúp đỡ Đông Dương giành lại độc lập."
       ],
       "answer": 1,
+      "keywords": ["Mục tiêu", "nỗ lực chung"],
+      "recap": "ASEAN chủ trương các thành viên cùng hợp tác phát triển kinh tế, xã hội và văn hóa. Chú ý phạm vi toàn khu vực.",
       "explanation": "Tuyên bố Băng Cốc nêu đích danh hợp tác để phát triển kinh tế, xã hội và văn hóa. Cụm “mọi mặt” ở C rộng hơn mục tiêu nêu trong văn kiện."
     },
     {
@@ -408,6 +464,8 @@ window.QUIZ_TOPICS.push({
         "Liên Xô lâm vào khủng hoảng trầm trọng."
       ],
       "answer": 1,
+      "keywords": ["Bối cảnh quốc tế", "liên kết khu vực"],
+      "recap": "Liên kết khu vực phát triển ở nhiều nơi. Cộng đồng Kinh tế châu Âu hình thành trước ASEAN là một ví dụ.",
       "explanation": "Các quốc gia cùng một khu vực liên kết để hợp tác và phát triển. Sự ra đời của ASEAN năm 1967 thể hiện xu hướng khu vực hóa đó."
     },
     {
@@ -422,6 +480,8 @@ window.QUIZ_TOPICS.push({
         "ứng phó với những thay đổi của tình hình khu vực và thế giới."
       ],
       "answer": 0,
+      "keywords": ["Tháng 8-1967", "mục đích", "hợp tác"],
+      "recap": "Tuyên bố Băng Cốc nhấn mạnh hợp tác kinh tế, văn hóa và xã hội. Cần tách mục đích với bối cảnh dẫn tới sự ra đời.",
       "explanation": "Tuyên bố Băng Cốc xác định các nước hợp tác để tăng trưởng kinh tế, thúc đẩy tiến bộ xã hội và phát triển văn hóa."
     },
     {
@@ -436,6 +496,8 @@ window.QUIZ_TOPICS.push({
         "Xan Phran-xi-xcô (Mỹ)."
       ],
       "answer": 2,
+      "keywords": ["8-8-1967", "thành phố"],
+      "recap": "Tuyên bố thành lập ASEAN được ký tại Băng Cốc, thủ đô Thái Lan, ngày 8-8-1967.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -450,6 +512,8 @@ window.QUIZ_TOPICS.push({
         "Phi-líp-pin."
       ],
       "answer": 2,
+      "keywords": ["Không ký tuyên bố", "nhóm sáng lập"],
+      "recap": "Brunei tham gia năm 1984, muộn hơn 17 năm so với lễ ký Tuyên bố Băng Cốc.",
       "explanation": "Ngày 7-1-1984, Bru-nây gia nhập ASEAN, đưa số thành viên từ năm lên sáu."
     },
     {
@@ -464,6 +528,8 @@ window.QUIZ_TOPICS.push({
         "Thông qua Hiến chương ASEAN"
       ],
       "answer": 2,
+      "keywords": ["1967 – 1976", "hoạt động", "đối chiếu mốc"],
+      "recap": "ASEAN ra Tuyên bố về Khu vực Hòa bình, Tự do và Trung lập (ZOPFAN) năm 1971. Hai mốc dễ nhầm đều muộn hơn, gồm ký Hiến chương năm 2007 và thành lập Cộng đồng năm 2015.",
       "explanation": "Các ngoại trưởng ASEAN thông qua Tuyên bố về Khu vực Hòa bình, Tự do và Trung lập (ZOPFAN) tại Kuala Lumpur ngày 27-11-1971."
     },
     {
@@ -478,6 +544,8 @@ window.QUIZ_TOPICS.push({
         "Mỹ chấm dứt cuộc chiến tranh xâm lược Việt Nam."
       ],
       "answer": 2,
+      "keywords": ["Bối cảnh", "độc lập ở Đông Nam Á"],
+      "recap": "Đến năm 1967, nhiều nước Đông Nam Á đã độc lập và cần hợp tác phát triển. Một số nước vẫn đang đấu tranh.",
       "explanation": "Đến năm 1967, nhiều nước Đông Nam Á đã giành độc lập và cần hợp tác để xây dựng đất nước. Khi ấy Chiến tranh lạnh vẫn diễn ra."
     },
     {
@@ -492,6 +560,8 @@ window.QUIZ_TOPICS.push({
         "In-đô-nê-xi-a, Bru-nây, Phi-líp-pin, Xin-ga-po, Thái Lan."
       ],
       "answer": 0,
+      "keywords": ["Năm nước", "nhóm sáng lập"],
+      "recap": "Năm nước sáng lập là Indonesia, Malaysia, Philippines, Singapore và Thái Lan. Hãy đối chiếu từng phương án với danh sách này.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -506,6 +576,8 @@ window.QUIZ_TOPICS.push({
         "bước đầu mở rộng quan hệ hợp tác."
       ],
       "answer": 2,
+      "keywords": ["1999 – 2015", "cơ cấu tổ chức"],
+      "recap": "Sau khi đủ 10 thành viên, ASEAN hoàn thiện thể chế qua Hiến chương năm 2007 và chuẩn bị thành lập Cộng đồng.",
       "explanation": "Các nhà lãnh đạo ASEAN ký Hiến chương năm 2007. Văn kiện có hiệu lực năm 2008, xác lập tư cách pháp nhân và quy định cơ cấu tổ chức của ASEAN."
     },
     {
@@ -520,6 +592,8 @@ window.QUIZ_TOPICS.push({
         "Lào gia nhập ASEAN (1997)."
       ],
       "answer": 1,
+      "keywords": ["Từ ASEAN 5 đến ASEAN 7", "mở rộng"],
+      "recap": "Brunei là thành viên thứ sáu năm 1984. Việt Nam là thành viên thứ bảy năm 1995.",
       "explanation": "Việt Nam gia nhập ASEAN ngày 28-7-1995 và là thành viên thứ bảy, sau năm nước sáng lập và Bru-nây."
     },
     {
@@ -534,6 +608,8 @@ window.QUIZ_TOPICS.push({
         "Liên Xô và Mỹ chấm dứt Chiến tranh lạnh."
       ],
       "answer": 0,
+      "keywords": ["Bối cảnh năm 1967", "điều kiện khu vực"],
+      "recap": "Đến năm 1967, nhiều nước Đông Nam Á đã độc lập và cần hợp tác phát triển. Một số nước vẫn đang đấu tranh.",
       "explanation": "Đến năm 1967, nhiều nước Đông Nam Á đã giành độc lập và cần hợp tác để xây dựng đất nước. Khi ấy Chiến tranh lạnh vẫn diễn ra."
     },
     {
@@ -548,6 +624,8 @@ window.QUIZ_TOPICS.push({
         "Phát triển số lượng thành viên của tổ chức."
       ],
       "answer": 0,
+      "keywords": ["1999 – 2015", "thành tựu thể chế"],
+      "recap": "Hiến chương ASEAN được ký ngày 20-11-2007, có hiệu lực ngày 15-12-2008, tạo cơ sở pháp lí cho hoạt động của Hiệp hội.",
       "explanation": "Các nhà lãnh đạo ASEAN ký Hiến chương năm 2007. Văn kiện có hiệu lực năm 2008, xác lập tư cách pháp nhân và quy định cơ cấu tổ chức của ASEAN."
     },
     {
@@ -562,6 +640,8 @@ window.QUIZ_TOPICS.push({
         "Phát triển số lượng thành viên của tổ chức."
       ],
       "answer": 3,
+      "keywords": ["1976 – 1999", "thành tựu", "mở rộng"],
+      "recap": "ASEAN tăng từ 5 lên 10 nước qua bốn đợt kết nạp năm 1984, 1995, 1997 và 1999.",
       "explanation": "Từ năm 1984 đến 1999, ASEAN lần lượt kết nạp Bru-nây, Việt Nam, Lào, Mi-an-ma và Cam-pu-chia, nâng số thành viên từ năm lên mười."
     },
     {
@@ -576,6 +656,8 @@ window.QUIZ_TOPICS.push({
         "Ban hành đồng tiền chung cho toàn khu vực."
       ],
       "answer": 1,
+      "keywords": ["1967 – 1976", "giai đoạn đầu"],
+      "recap": "Giai đoạn đầu ASEAN hình thành bộ máy và đặt nền móng hợp tác. Việc hoàn thiện thể chế bằng Hiến chương diễn ra sau.",
       "explanation": "Trong giai đoạn 1967–1976, ASEAN hình thành bộ máy ban đầu và xác lập các nguyên tắc hợp tác. Ban Thư ký được thành lập năm 1976."
     },
     {
@@ -590,6 +672,8 @@ window.QUIZ_TOPICS.push({
         "Xu thế liên kết khu vực đang phát triển."
       ],
       "answer": 3,
+      "keywords": ["Bối cảnh thế giới", "liên kết"],
+      "recap": "Liên kết khu vực phát triển ở nhiều nơi. Cộng đồng Kinh tế châu Âu hình thành trước ASEAN là một ví dụ.",
       "explanation": "Các quốc gia cùng một khu vực liên kết để hợp tác và phát triển. Sự ra đời của ASEAN năm 1967 thể hiện xu hướng khu vực hóa đó."
     },
     {
@@ -604,6 +688,8 @@ window.QUIZ_TOPICS.push({
         "Đa cực, nhiều trung tâm."
       ],
       "answer": 2,
+      "keywords": ["ASEAN ra đời", "xu thế quốc tế"],
+      "recap": "Các quốc gia cùng một khu vực lập tổ chức hợp tác chung là biểu hiện của xu thế khu vực hóa.",
       "explanation": "Các quốc gia cùng một khu vực liên kết để hợp tác và phát triển. Sự ra đời của ASEAN năm 1967 thể hiện xu hướng khu vực hóa đó."
     },
     {
@@ -618,6 +704,8 @@ window.QUIZ_TOPICS.push({
         "Hiến chương ASEAN được thông qua."
       ],
       "answer": 2,
+      "keywords": ["Bước ngoặt", "1967 – 1976"],
+      "recap": "Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á ký tại Bali tháng 2-1976 đặt các nguyên tắc quan hệ giữa các nước, mở ra giai đoạn khởi sắc.",
       "explanation": "Tại Bali tháng 2-1976, các nước ký Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á, xác lập các nguyên tắc quan hệ giữa các nước và mở ra giai đoạn hợp tác chặt chẽ hơn."
     },
     {
@@ -632,6 +720,8 @@ window.QUIZ_TOPICS.push({
         "Đông Ti-mo."
       ],
       "answer": 0,
+      "keywords": ["Sáng lập ASEAN", "quốc gia"],
+      "recap": "Singapore tham gia từ năm 1967. Việt Nam vào năm 1995, Myanmar năm 1997 và Campuchia năm 1999.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -646,6 +736,8 @@ window.QUIZ_TOPICS.push({
         "Hàn Quốc."
       ],
       "answer": 2,
+      "keywords": ["Thành viên", "địa lí"],
+      "recap": "Myanmar là nước Đông Nam Á, gia nhập ASEAN năm 1997 cùng Lào. Xét cả địa lí và thời điểm kết nạp.",
       "explanation": "Mi-an-ma và Lào cùng gia nhập ASEAN ngày 23-7-1997."
     },
     {
@@ -660,6 +752,8 @@ window.QUIZ_TOPICS.push({
         "Xin-ga-po."
       ],
       "answer": 2,
+      "keywords": ["Gia nhập năm 1997", "mốc kết nạp"],
+      "recap": "Năm 1997, Myanmar và Lào trở thành thành viên mới. Phân biệt thời điểm gia nhập với việc đã có mặt trong tổ chức từ trước.",
       "explanation": "Mi-an-ma và Lào cùng gia nhập ASEAN ngày 23-7-1997.",
       "note": "Đã sửa “là thành viên” thành “gia nhập”. Cả bốn nước trong các phương án đều đã là thành viên vào cuối năm 1997."
     },
@@ -675,6 +769,8 @@ window.QUIZ_TOPICS.push({
         "Xây dựng một thị trường với đồng tiền chung."
       ],
       "answer": 2,
+      "keywords": ["Mục đích", "hòa bình khu vực"],
+      "recap": "Giữ gìn hòa bình và ổn định khu vực tạo điều kiện để các thành viên hợp tác phát triển.",
       "explanation": "Tuyên bố Băng Cốc đặt mục tiêu duy trì hòa bình, ổn định ở Đông Nam Á thông qua tôn trọng công lý và pháp luật trong quan hệ giữa các nước."
     },
     {
@@ -689,6 +785,8 @@ window.QUIZ_TOPICS.push({
         "đẩy mạnh hợp tác ra bên ngoài khu vực."
       ],
       "answer": 0,
+      "keywords": ["Năm 1999", "hoàn thành mở rộng"],
+      "recap": "Campuchia gia nhập ngày 30-4-1999, hoàn tất quá trình mở rộng lên ASEAN 10.",
       "explanation": "Ngày 30-4-1999, Cam-pu-chia trở thành thành viên thứ mười. Đây là mốc ASEAN 10 trong lịch sử mở rộng của Hiệp hội."
     },
     {
@@ -703,6 +801,8 @@ window.QUIZ_TOPICS.push({
         "các tổ chức liên kết khu vực đã ra đời, hoạt động hiệu quả."
       ],
       "answer": 3,
+      "keywords": ["Bối cảnh", "tổ chức khu vực"],
+      "recap": "Liên kết khu vực phát triển ở nhiều nơi. Cộng đồng Kinh tế châu Âu hình thành trước ASEAN là một ví dụ.",
       "explanation": "Trước ASEAN, quá trình liên kết ở Tây Âu, tiêu biểu là Cộng đồng Kinh tế châu Âu, cho thấy các lợi ích của hợp tác khu vực."
     },
     {
@@ -717,6 +817,8 @@ window.QUIZ_TOPICS.push({
         "Hiệp ước Bali được ký kết."
       ],
       "answer": 3,
+      "keywords": ["Năm 1976", "bước ngoặt"],
+      "recap": "Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á ký tại Bali tháng 2-1976 đặt các nguyên tắc quan hệ giữa các nước, mở ra giai đoạn khởi sắc.",
       "explanation": "Tại Bali tháng 2-1976, các nước ký Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á, xác lập các nguyên tắc quan hệ giữa các nước và mở ra giai đoạn hợp tác chặt chẽ hơn."
     },
     {
@@ -731,6 +833,8 @@ window.QUIZ_TOPICS.push({
         "Tham gia giải quyết vấn đề hòa bình ở In-đô-nê-xi-a."
       ],
       "answer": 2,
+      "keywords": ["1999 – 2015", "văn kiện"],
+      "recap": "Hiến chương ASEAN được ký ngày 20-11-2007, có hiệu lực ngày 15-12-2008, tạo cơ sở pháp lí cho hoạt động của Hiệp hội.",
       "explanation": "Các nhà lãnh đạo ASEAN ký Hiến chương năm 2007. Văn kiện có hiệu lực năm 2008, xác lập tư cách pháp nhân và quy định cơ cấu tổ chức của ASEAN."
     },
     {
@@ -745,6 +849,8 @@ window.QUIZ_TOPICS.push({
         "Việt Nam."
       ],
       "answer": 3,
+      "keywords": ["Gia nhập năm 1995", "vị trí thành viên"],
+      "recap": "Việt Nam gia nhập ngày 28-7-1995, sau Brunei và trước Lào, Myanmar.",
       "explanation": "Việt Nam gia nhập ASEAN ngày 28-7-1995 và là thành viên thứ bảy, sau năm nước sáng lập và Bru-nây."
     },
     {
@@ -759,6 +865,8 @@ window.QUIZ_TOPICS.push({
         "In-đô-nê-xi-a."
       ],
       "answer": 3,
+      "keywords": ["Thành viên ASEAN", "Đông Nam Á"],
+      "recap": "Indonesia là nước Đông Nam Á ký Tuyên bố Băng Cốc năm 1967. Trong đề, tên nước được phiên âm là In-đô-nê-xi-a.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -773,6 +881,8 @@ window.QUIZ_TOPICS.push({
         "Tuyên bố Cua-la Lăm-pơ."
       ],
       "answer": 1,
+      "keywords": ["Năm 2007", "văn kiện"],
+      "recap": "Hiến chương ASEAN được ký ngày 20-11-2007, có hiệu lực ngày 15-12-2008, tạo cơ sở pháp lí cho hoạt động của Hiệp hội.",
       "explanation": "Các nhà lãnh đạo ASEAN ký Hiến chương năm 2007. Văn kiện có hiệu lực năm 2008, xác lập tư cách pháp nhân và quy định cơ cấu tổ chức của ASEAN."
     },
     {
@@ -787,6 +897,8 @@ window.QUIZ_TOPICS.push({
         "Cam-pu-chia."
       ],
       "answer": 1,
+      "keywords": ["ASEAN 6", "1984"],
+      "recap": "Brunei gia nhập ngày 7-1-1984, là thành viên thứ sáu và là nước đầu tiên gia nhập sau nhóm sáng lập.",
       "explanation": "Ngày 7-1-1984, Bru-nây gia nhập ASEAN, đưa số thành viên từ năm lên sáu."
     },
     {
@@ -801,6 +913,8 @@ window.QUIZ_TOPICS.push({
         "Mĩ và Liên Xô cùng đi lên chủ nghĩa xã hội."
       ],
       "answer": 0,
+      "keywords": ["Bối cảnh", "khu vực hóa"],
+      "recap": "Liên kết khu vực phát triển ở nhiều nơi. Cộng đồng Kinh tế châu Âu hình thành trước ASEAN là một ví dụ.",
       "explanation": "Các quốc gia cùng một khu vực liên kết để hợp tác và phát triển. Sự ra đời của ASEAN năm 1967 thể hiện xu hướng khu vực hóa đó."
     },
     {
@@ -815,6 +929,8 @@ window.QUIZ_TOPICS.push({
         "liên tiếp kết nạp các thành viên mới."
       ],
       "answer": 1,
+      "keywords": ["1967 – 1976", "cơ cấu tổ chức"],
+      "recap": "Giai đoạn đầu ASEAN hình thành bộ máy và đặt nền móng hợp tác. Việc hoàn thiện thể chế bằng Hiến chương diễn ra sau.",
       "explanation": "Trong giai đoạn 1967–1976, ASEAN hình thành bộ máy ban đầu và xác lập các nguyên tắc hợp tác. Ban Thư ký được thành lập năm 1976."
     },
     {
@@ -829,6 +945,8 @@ window.QUIZ_TOPICS.push({
         "thúc đẩy bình đẳng giới"
       ],
       "answer": 1,
+      "keywords": ["Thành lập ASEAN", "mục đích"],
+      "recap": "Giữ gìn hòa bình và ổn định khu vực tạo điều kiện để các thành viên hợp tác phát triển.",
       "explanation": "Tuyên bố Băng Cốc đặt mục tiêu duy trì hòa bình, ổn định ở Đông Nam Á thông qua tôn trọng công lý và pháp luật trong quan hệ giữa các nước."
     },
     {
@@ -843,6 +961,8 @@ window.QUIZ_TOPICS.push({
         "Xin-ga-po."
       ],
       "answer": 2,
+      "keywords": ["Gia nhập năm 1999", "thành viên mới"],
+      "recap": "Campuchia gia nhập ngày 30-4-1999, hoàn tất quá trình mở rộng lên ASEAN 10.",
       "explanation": "Ngày 30-4-1999, Cam-pu-chia trở thành thành viên thứ mười. Đây là mốc ASEAN 10 trong lịch sử mở rộng của Hiệp hội."
     },
     {
@@ -857,6 +977,8 @@ window.QUIZ_TOPICS.push({
         "Việt Nam."
       ],
       "answer": 2,
+      "keywords": ["Từ ASEAN 5 lên 10", "mốc hoàn tất"],
+      "recap": "Việt Nam là thành viên thứ bảy. Campuchia gia nhập sau cùng trong đợt mở rộng lên 10 nước năm 1999.",
       "explanation": "Ngày 30-4-1999, Cam-pu-chia trở thành thành viên thứ mười. Đây là mốc ASEAN 10 trong lịch sử mở rộng của Hiệp hội."
     },
     {
@@ -871,6 +993,8 @@ window.QUIZ_TOPICS.push({
         "Bru-nây."
       ],
       "answer": 1,
+      "keywords": ["MAPHILINDO", "1963", "thành viên"],
+      "recap": "Tách tên thành MA – PHIL – INDO để nhớ Malaysia, Philippines và Indonesia. ASA năm 1961 có Thái Lan thay cho Indonesia.",
       "explanation": "Nhóm MAPHILINDO năm 1963 quy tụ Mã Lai (nay là Ma-lai-xi-a), Phi-líp-pin và In-đô-nê-xi-a."
     },
     {
@@ -885,6 +1009,8 @@ window.QUIZ_TOPICS.push({
         "Campuchia."
       ],
       "answer": 1,
+      "keywords": ["Gia nhập", "trong Chiến tranh lạnh"],
+      "recap": "Brunei gia nhập năm 1984, trước mốc 1989. Việt Nam, Lào, Myanmar và Campuchia đều vào ASEAN trong thập niên 1990.",
       "explanation": "Bru-nây vào ASEAN năm 1984 khi Chiến tranh lạnh còn diễn ra. Ba nước còn lại gia nhập trong thập niên 1990."
     },
     {
@@ -899,6 +1025,8 @@ window.QUIZ_TOPICS.push({
         "Hiệp hội các quốc gia Đông Nam Á (ASEAN)."
       ],
       "answer": 3,
+      "keywords": ["Tuyên bố Băng Cốc", "tổ chức ra đời"],
+      "recap": "ASEAN ra đời năm 1967. Cộng đồng ASEAN chính thức hình thành năm 2015, muộn hơn 48 năm.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -913,6 +1041,8 @@ window.QUIZ_TOPICS.push({
         "ổn định chính trị trong khu vực và mở rộng thành viên."
       ],
       "answer": 2,
+      "keywords": ["1967 – 1976", "xác định giai đoạn"],
+      "recap": "Giai đoạn đầu ASEAN hình thành bộ máy và đặt nền móng hợp tác. Việc hoàn thiện thể chế bằng Hiến chương diễn ra sau.",
       "explanation": "Trong giai đoạn 1967–1976, ASEAN hình thành bộ máy ban đầu và xác lập các nguyên tắc hợp tác. Ban Thư ký được thành lập năm 1976."
     },
     {
@@ -927,6 +1057,8 @@ window.QUIZ_TOPICS.push({
         "Quỹ Tiền tệ Quốc tế (IMF)."
       ],
       "answer": 2,
+      "keywords": ["Đông Nam Á", "năm 1963", "tổ chức"],
+      "recap": "Đặt ba mốc theo thứ tự thời gian. ASA ra đời năm 1961, MAPHILINDO năm 1963 và ASEAN năm 1967.",
       "explanation": "Nhóm MAPHILINDO năm 1963 quy tụ Mã Lai (nay là Ma-lai-xi-a), Phi-líp-pin và In-đô-nê-xi-a."
     },
     {
@@ -941,6 +1073,8 @@ window.QUIZ_TOPICS.push({
         "Phi-líp-pin."
       ],
       "answer": 0,
+      "keywords": ["Gia nhập năm 1997", "nước thành viên"],
+      "recap": "Lào và Myanmar gia nhập cùng ngày 23-7-1997, sau Việt Nam và trước Campuchia.",
       "explanation": "Mi-an-ma và Lào cùng gia nhập ASEAN ngày 23-7-1997."
     },
     {
@@ -955,6 +1089,8 @@ window.QUIZ_TOPICS.push({
         "phát triển Cộng đồng ASEAN với ba trụ cột."
       ],
       "answer": 0,
+      "keywords": ["1999 – 2015", "chuẩn bị liên kết sâu"],
+      "recap": "Từ ASEAN 10 đến năm 2015, Hiệp hội chuẩn bị cơ sở pháp lí và kế hoạch hành động cho Cộng đồng ba trụ cột.",
       "explanation": "Tại Hội nghị cấp cao ASEAN lần thứ 14 ở Thái Lan năm 2009, các nước thông qua Lộ trình xây dựng Cộng đồng ASEAN giai đoạn 2009–2015."
     },
     {
@@ -969,6 +1105,8 @@ window.QUIZ_TOPICS.push({
         "Cam-pu-chia."
       ],
       "answer": 1,
+      "keywords": ["Thành viên sáng lập", "1967"],
+      "recap": "Năm nước sáng lập là Indonesia, Malaysia, Philippines, Singapore và Thái Lan. Hãy đối chiếu từng phương án với danh sách này.",
       "explanation": "Ngày 8-8-1967, In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po và Thái Lan cùng ký Tuyên bố Băng Cốc thành lập ASEAN."
     },
     {
@@ -983,6 +1121,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy tăng trưởng kinh tế và tiến bộ xã hội."
       ],
       "answer": 3,
+      "keywords": ["Mục đích ASEAN", "kinh tế và xã hội"],
+      "recap": "Tuyên bố Băng Cốc đề ra hợp tác để tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hóa trong khu vực.",
       "explanation": "Tuyên bố Băng Cốc xác định các nước hợp tác để tăng trưởng kinh tế, thúc đẩy tiến bộ xã hội và phát triển văn hóa."
     },
     {
@@ -997,6 +1137,8 @@ window.QUIZ_TOPICS.push({
         "Xu thế hòa hoãn Đông - Tây trở thành chủ đạo trên thế giới."
       ],
       "answer": 1,
+      "keywords": ["Bối cảnh năm 1967", "thế giới và khu vực"],
+      "recap": "Chiến tranh lạnh tác động mạnh, nhiều nước mới giành độc lập và xu thế liên kết khu vực phát triển. Cần xét cả hai cấp độ.",
       "explanation": "Quá trình phi thực dân hóa, sự cạnh tranh giữa các cường quốc và nhu cầu liên kết khu vực cùng tác động đến Đông Nam Á trong thập niên 1960."
     },
     {
@@ -1011,6 +1153,8 @@ window.QUIZ_TOPICS.push({
         "Xin-ga-po."
       ],
       "answer": 1,
+      "keywords": ["1984 – 1999", "mở rộng thành viên"],
+      "recap": "Ghi nhớ Brunei năm 1984, Việt Nam năm 1995, Lào và Myanmar năm 1997, Campuchia năm 1999.",
       "explanation": "Mi-an-ma và Lào cùng gia nhập ASEAN ngày 23-7-1997."
     },
     {
@@ -1025,6 +1169,8 @@ window.QUIZ_TOPICS.push({
         "kí kết Hiệp ước Bali."
       ],
       "answer": 2,
+      "keywords": ["Ngay khi thành lập", "ý tưởng năm 1967"],
+      "recap": "Tuyên bố Băng Cốc nêu ý tưởng về một cộng đồng hòa bình, thịnh vượng. Cộng đồng ASEAN chính thức ra đời cuối năm 2015.",
       "explanation": "Tuyên bố Băng Cốc năm 1967 đã nêu ý tưởng về một cộng đồng các nước Đông Nam Á hòa bình và thịnh vượng. Khuôn khổ ba trụ cột được xác định sau đó."
     },
     {
@@ -1039,6 +1185,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy sự phát triển của quá trình liên kết khu vực."
       ],
       "answer": 3,
+      "keywords": ["Việt Nam", "1995", "ý nghĩa khu vực"],
+      "recap": "Việt Nam tham gia đưa ASEAN lên bảy thành viên, thúc đẩy liên kết và mở đường cho các nước Đông Dương còn lại.",
       "explanation": "Việt Nam là nước Đông Dương đầu tiên gia nhập ASEAN. Sự kiện năm 1995 tạo điều kiện để quá trình liên kết mở rộng ra toàn khu vực."
     },
     {
@@ -1053,6 +1201,8 @@ window.QUIZ_TOPICS.push({
         "Cuộc chiến tranh xâm lược Việt Nam của Mỹ đã kết thúc."
       ],
       "answer": 1,
+      "keywords": ["1967", "bối cảnh quốc tế"],
+      "recap": "Chiến tranh lạnh đang diễn ra và tác động sâu sắc đến Đông Nam Á. Các nước cần hợp tác để ổn định khu vực.",
       "explanation": "Đến năm 1967, nhiều nước Đông Nam Á đã giành độc lập và cần hợp tác để xây dựng đất nước. Khi ấy Chiến tranh lạnh vẫn diễn ra."
     },
     {
@@ -1067,6 +1217,8 @@ window.QUIZ_TOPICS.push({
         "ASEAN phát triển số lượng thành viên từ 5 lên 10 nước."
       ],
       "answer": 2,
+      "keywords": ["Không thuộc", "1976 – 1999", "hoạt động"],
+      "recap": "Tuyên bố ZOPFAN có từ năm 1971, sớm hơn mốc 1976. Luôn so năm của từng văn kiện với hai đầu khoảng thời gian.",
       "explanation": "Các ngoại trưởng ASEAN thông qua Tuyên bố về Khu vực Hòa bình, Tự do và Trung lập (ZOPFAN) tại Kuala Lumpur ngày 27-11-1971."
     },
     {
@@ -1081,6 +1233,8 @@ window.QUIZ_TOPICS.push({
         "Tổ chức ASEAN có đủ 10 nước thành viên."
       ],
       "answer": 2,
+      "keywords": ["Khởi sắc", "bước ngoặt", "văn kiện"],
+      "recap": "Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á ký tại Bali tháng 2-1976 đặt các nguyên tắc quan hệ giữa các nước, mở ra giai đoạn khởi sắc.",
       "explanation": "Tại Bali tháng 2-1976, các nước ký Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á, xác lập các nguyên tắc quan hệ giữa các nước và mở ra giai đoạn hợp tác chặt chẽ hơn."
     },
     {
@@ -1095,6 +1249,8 @@ window.QUIZ_TOPICS.push({
         "đề cao công tác nghiên cứu khoa học - kĩ thuật ở các nước thuộc khu vực Đông Nam Á."
       ],
       "answer": 0,
+      "keywords": ["Hòa bình khu vực", "cách thực hiện"],
+      "recap": "Cụm “thông qua việc” hỏi về biện pháp. Tuyên bố Băng Cốc nhấn mạnh tôn trọng công lí và luật pháp trong quan hệ giữa các nước.",
       "explanation": "Tuyên bố Băng Cốc đặt mục tiêu duy trì hòa bình, ổn định ở Đông Nam Á thông qua tôn trọng công lý và pháp luật trong quan hệ giữa các nước."
     },
     {
@@ -1109,6 +1265,8 @@ window.QUIZ_TOPICS.push({
         "Nền kinh tế của các nước có nhiều cách biệt."
       ],
       "answer": 1,
+      "keywords": ["Mở rộng kéo dài", "hoàn cảnh từng nước"],
+      "recap": "Các nước giành độc lập vào những thời điểm khác nhau nên điều kiện và thời điểm gia nhập cũng khác nhau.",
       "explanation": "Các nước giành độc lập ở những thời điểm khác nhau. Chẳng hạn, Bru-nây chỉ có thể gia nhập với tư cách quốc gia độc lập từ năm 1984."
     },
     {
@@ -1123,6 +1281,8 @@ window.QUIZ_TOPICS.push({
         "Xây dựng một cộng đồng các nước Đông Nam Á hòa bình và thịnh vượng."
       ],
       "answer": 3,
+      "keywords": ["Tuyên bố Băng Cốc", "ý tưởng ban đầu"],
+      "recap": "Tuyên bố Băng Cốc nêu ý tưởng về một cộng đồng hòa bình, thịnh vượng. Cộng đồng ASEAN chính thức ra đời cuối năm 2015.",
       "explanation": "Tuyên bố Băng Cốc đặt mục tiêu tạo cơ sở cho một cộng đồng các quốc gia Đông Nam Á hòa bình và thịnh vượng."
     },
     {
@@ -1137,6 +1297,8 @@ window.QUIZ_TOPICS.push({
         "Góp phần duy trì hoà bình, ổn định của khu vực Đông Nam Á."
       ],
       "answer": 3,
+      "keywords": ["Mở rộng thành viên", "ý nghĩa khu vực"],
+      "recap": "Đối thoại trong một tổ chức chung giúp xây dựng lòng tin và góp phần giữ gìn hòa bình, ổn định ở Đông Nam Á.",
       "explanation": "Mở rộng thành viên giúp các nước đối thoại, xây dựng lòng tin và cùng giải quyết vấn đề chung, góp phần duy trì hòa bình, ổn định."
     },
     {
@@ -1151,6 +1313,8 @@ window.QUIZ_TOPICS.push({
         "Tránh đối đầu quân sự."
       ],
       "answer": 1,
+      "keywords": ["1967 – 1976", "đặc điểm phát triển"],
+      "recap": "Giai đoạn đầu ASEAN hình thành bộ máy và đặt nền móng hợp tác. Việc hoàn thiện thể chế bằng Hiến chương diễn ra sau.",
       "explanation": "Trong giai đoạn 1967–1976, ASEAN hình thành bộ máy ban đầu và xác lập các nguyên tắc hợp tác. Ban Thư ký được thành lập năm 1976."
     },
     {
@@ -1165,6 +1329,8 @@ window.QUIZ_TOPICS.push({
         "Xu thế toàn cầu hoá đang diễn ra mạnh mẽ."
       ],
       "answer": 3,
+      "keywords": ["Ba nước Đông Dương", "bối cảnh gia nhập"],
+      "recap": "Việt Nam gia nhập năm 1995, Lào năm 1997, Campuchia năm 1999. Cả ba mốc đều thuộc thời kì toàn cầu hóa mạnh sau Chiến tranh lạnh.",
       "explanation": "Việt Nam, Lào và Cam-pu-chia gia nhập lần lượt trong các năm 1995, 1997 và 1999. Đây là thời kỳ sau Chiến tranh lạnh, khi toàn cầu hóa phát triển mạnh."
     },
     {
@@ -1179,6 +1345,8 @@ window.QUIZ_TOPICS.push({
         "Các nước lớn đang tìm cách biến Đông Nam Á thành khu vực ảnh hưởng."
       ],
       "answer": 2,
+      "keywords": ["Không phải bối cảnh", "đặc điểm khu vực"],
+      "recap": "Đông Nam Á đa dạng về tôn giáo và tín ngưỡng. Nhu cầu hợp tác giữa những nước khác biệt là điều cần chú ý.",
       "explanation": "Đông Nam Á có nhiều tôn giáo và tín ngưỡng khác nhau. Sự đa dạng đó loại trừ nhận định về một tôn giáo chung."
     },
     {
@@ -1193,6 +1361,8 @@ window.QUIZ_TOPICS.push({
         "Trật tự thế giới hai cực I-an-ta đã sụp đổ hoàn toàn."
       ],
       "answer": 1,
+      "keywords": ["Ra đời", "nhu cầu trong khu vực"],
+      "recap": "Sau khi giành độc lập, các nước cần phối hợp nguồn lực để phát triển và hạn chế sự lệ thuộc vào bên ngoài.",
       "explanation": "Nhiều nước Đông Nam Á cần cùng phát triển kinh tế, củng cố nền độc lập và tăng tiếng nói của khu vực. Hợp tác trong ASEAN phục vụ các nhu cầu này."
     },
     {
@@ -1207,6 +1377,8 @@ window.QUIZ_TOPICS.push({
         "Trật tự thế giới đơn cực được xác lập."
       ],
       "answer": 2,
+      "keywords": ["Ra đời", "yếu tố bên ngoài"],
+      "recap": "Liên kết khu vực phát triển ở nhiều nơi. Cộng đồng Kinh tế châu Âu hình thành trước ASEAN là một ví dụ.",
       "explanation": "Các quốc gia cùng một khu vực liên kết để hợp tác và phát triển. Sự ra đời của ASEAN năm 1967 thể hiện xu hướng khu vực hóa đó."
     },
     {
@@ -1221,6 +1393,8 @@ window.QUIZ_TOPICS.push({
         "Hiến chương ASEAN được thông qua."
       ],
       "answer": 3,
+      "keywords": ["1999 – 2015", "văn kiện quan trọng"],
+      "recap": "Hiến chương ASEAN được ký ngày 20-11-2007, có hiệu lực ngày 15-12-2008, tạo cơ sở pháp lí cho hoạt động của Hiệp hội.",
       "explanation": "Các nhà lãnh đạo ASEAN ký Hiến chương năm 2007. Văn kiện có hiệu lực năm 2008, xác lập tư cách pháp nhân và quy định cơ cấu tổ chức của ASEAN."
     },
     {
@@ -1235,6 +1409,8 @@ window.QUIZ_TOPICS.push({
         "Khủng hoảng năng lượng."
       ],
       "answer": 0,
+      "keywords": ["1979 – 1991", "Việt Nam và ASEAN"],
+      "recap": "Bất đồng về vấn đề Campuchia gây căng thẳng. Việc giải quyết vấn đề này năm 1991 mở đường cho cải thiện quan hệ.",
       "explanation": "Sự khác biệt lập trường về vấn đề Cam-pu-chia làm quan hệ Việt Nam – ASEAN căng thẳng. Hiệp định hòa bình Paris về Cam-pu-chia năm 1991 góp phần tháo gỡ trở ngại này."
     },
     {
@@ -1249,6 +1425,8 @@ window.QUIZ_TOPICS.push({
         "Chiến tranh lạnh kết thúc."
       ],
       "answer": 1,
+      "keywords": ["Không phải", "thập niên 1990", "mở rộng"],
+      "recap": "Hòa hoãn Đông – Tây xuất hiện từ đầu thập niên 1970. Bối cảnh trực tiếp của thập niên 1990 là kết thúc Chiến tranh lạnh và giải quyết vấn đề Campuchia.",
       "explanation": "Hòa hoãn Đông – Tây xuất hiện từ đầu thập niên 1970. Bối cảnh thuận lợi trực tiếp của thập niên 1990 là Chiến tranh lạnh chấm dứt và vấn đề Cam-pu-chia được giải quyết."
     },
     {
@@ -1263,6 +1441,8 @@ window.QUIZ_TOPICS.push({
         "Tranh chấp lãnh thổ diễn ra thường xuyên ở Đông Nam Á."
       ],
       "answer": 2,
+      "keywords": ["Hạn chế", "nội khối và bên ngoài"],
+      "recap": "Chênh lệch trình độ phát triển là hạn chế nội khối. Đề không giới hạn phạm vi nên tác động từ các cường quốc bên ngoài cũng phù hợp.",
       "explanation": "Chênh lệch về thu nhập và năng lực sản xuất là hạn chế nội khối. Tác động của cường quốc bên ngoài cũng có thể hạn chế khả năng hành động chung.",
       "accepted": [
         1,
@@ -1282,6 +1462,8 @@ window.QUIZ_TOPICS.push({
         "đoàn kết để giải phóng dân tộc."
       ],
       "answer": 1,
+      "keywords": ["1967", "nhu cầu thành lập"],
+      "recap": "Sau khi giành độc lập, các nước cần phối hợp nguồn lực để phát triển và hạn chế sự lệ thuộc vào bên ngoài.",
       "explanation": "Nhiều nước Đông Nam Á cần cùng phát triển kinh tế, củng cố nền độc lập và tăng tiếng nói của khu vực. Hợp tác trong ASEAN phục vụ các nhu cầu này."
     },
     {
@@ -1296,6 +1478,8 @@ window.QUIZ_TOPICS.push({
         "Việc lập lại hòa bình ở Cam-pu-chia trở thành tâm điểm của khu vực."
       ],
       "answer": 1,
+      "keywords": ["1967 – 1976", "chính trị và an ninh"],
+      "recap": "Đông Nam Á chịu sức ép cạnh tranh giữa các nước lớn trong Chiến tranh lạnh, khiến các thành viên chú trọng ổn định chính trị và an ninh.",
       "explanation": "Đông Nam Á là một địa bàn cạnh tranh trong Chiến tranh lạnh. Ảnh hưởng của sự đối đầu này khiến các nước coi trọng ổn định chính trị và an ninh."
     },
     {
@@ -1310,6 +1494,8 @@ window.QUIZ_TOPICS.push({
         "Hợp tác an ninh, chính trị, kinh tế, xã hội đều mở rộng."
       ],
       "answer": 2,
+      "keywords": ["1967 – 1975", "mức độ hợp tác"],
+      "recap": "Trước bước ngoặt Bali, hợp tác còn lỏng lẻo và ảnh hưởng quốc tế hạn chế. Năm 1975 là mốc cuối của khoảng đề hỏi.",
       "explanation": "Trước Hội nghị cấp cao Bali năm 1976, hợp tác còn lỏng lẻo, bộ máy đang hình thành và ảnh hưởng quốc tế của ASEAN còn hạn chế."
     },
     {
@@ -1324,6 +1510,8 @@ window.QUIZ_TOPICS.push({
         "muốn tạo sức mạnh đẩy lùi ảnh hưởng của EU."
       ],
       "answer": 0,
+      "keywords": ["Nguyên nhân ra đời", "nhu cầu nội tại"],
+      "recap": "Sau khi giành độc lập, các nước cần phối hợp nguồn lực để phát triển và hạn chế sự lệ thuộc vào bên ngoài.",
       "explanation": "Nhiều nước Đông Nam Á cần cùng phát triển kinh tế, củng cố nền độc lập và tăng tiếng nói của khu vực. Hợp tác trong ASEAN phục vụ các nhu cầu này."
     },
     {
@@ -1338,6 +1526,8 @@ window.QUIZ_TOPICS.push({
         "Mỹ đã gây áp lực lớn đối với các nước ở đây."
       ],
       "answer": 2,
+      "keywords": ["Thập niên 1980", "trở ngại mở rộng"],
+      "recap": "Đối đầu trong Chiến tranh lạnh và bất đồng về vấn đề Campuchia cản trở quá trình mở rộng ASEAN trong thập niên 1980.",
       "explanation": "Trong Chiến tranh lạnh, đối đầu giữa hai phe và vấn đề Cam-pu-chia làm sâu sắc sự chia rẽ giữa ASEAN và các nước Đông Dương."
     },
     {
@@ -1352,6 +1542,8 @@ window.QUIZ_TOPICS.push({
         "ASEAN được tăng cường sức mạnh bảo vệ an ninh trên Biển Đông."
       ],
       "answer": 0,
+      "keywords": ["Việt Nam", "1995", "ý nghĩa với Việt Nam"],
+      "recap": "Chủ thể hưởng lợi ở đây là Việt Nam. Tư cách thành viên mở thêm cơ hội tham gia thảo luận và giải quyết vấn đề khu vực.",
       "explanation": "Tư cách thành viên cho Việt Nam cơ hội trực tiếp trao đổi, tham gia quyết định và giải quyết các vấn đề chung của Đông Nam Á."
     },
     {
@@ -1366,6 +1558,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy cải thiện mối quan hệ giữa hai nhóm nước ở Đông Nam Á."
       ],
       "answer": 2,
+      "keywords": ["Năm 1995", "ý nghĩa với ASEAN"],
+      "recap": "ASEAN kết nạp một nước có chế độ chính trị khác các thành viên cũ. Sự kiện cũng thúc đẩy cải thiện quan hệ giữa hai nhóm nước ở Đông Nam Á.",
       "explanation": "Sự tham gia của Việt Nam cho thấy ASEAN mở rộng qua khác biệt về chế độ chính trị, đồng thời góp phần cải thiện quan hệ giữa các nước Đông Dương và các thành viên ASEAN trước đó.",
       "accepted": [
         2,
@@ -1385,6 +1579,8 @@ window.QUIZ_TOPICS.push({
         "Nhật Bản."
       ],
       "answer": 3,
+      "keywords": ["Không sáng lập", "năm 1967"],
+      "recap": "Nhật Bản ở Đông Á và là đối tác của ASEAN. Chỉ năm nước Đông Nam Á ký tuyên bố thành lập.",
       "explanation": "Nhật Bản nằm ở Đông Á và là đối tác của ASEAN. Thái Lan, Ma-lai-xi-a và Xin-ga-po đều có tên trong Tuyên bố Băng Cốc năm 1967."
     },
     {
@@ -1399,6 +1595,8 @@ window.QUIZ_TOPICS.push({
         "Tăng cường cạnh tranh với các nước lớn."
       ],
       "answer": 0,
+      "keywords": ["Nguyên nhân", "hợp tác phát triển"],
+      "recap": "Sau khi giành độc lập, các nước cần phối hợp nguồn lực để phát triển và hạn chế sự lệ thuộc vào bên ngoài.",
       "explanation": "Nhiều nước Đông Nam Á cần cùng phát triển kinh tế, củng cố nền độc lập và tăng tiếng nói của khu vực. Hợp tác trong ASEAN phục vụ các nhu cầu này."
     },
     {
@@ -1413,6 +1611,8 @@ window.QUIZ_TOPICS.push({
         "Ma-lai-xi-a."
       ],
       "answer": 2,
+      "keywords": ["Không sáng lập", "thời điểm tham gia"],
+      "recap": "Việt Nam là thành viên thứ bảy từ năm 1995, sau khi tổ chức đã hoạt động 28 năm.",
       "explanation": "Việt Nam gia nhập ASEAN ngày 28-7-1995 và là thành viên thứ bảy, sau năm nước sáng lập và Bru-nây."
     },
     {
@@ -1427,6 +1627,8 @@ window.QUIZ_TOPICS.push({
         "Nhu cầu liên kết, hợp tác giữa các nước để cùng nhau phát triển."
       ],
       "answer": 1,
+      "keywords": ["Không đúng", "nhân tố thành lập"],
+      "recap": "Nhu cầu phát triển, tự chủ và xu thế liên kết khu vực thúc đẩy ASEAN ra đời. Cả việc quy trực tiếp cho tranh chấp Biển Đông lẫn coi liên minh quân sự là hình mẫu đều thiếu căn cứ.",
       "explanation": "Những nhân tố được nêu trong bài học gồm nhu cầu hợp tác, mong muốn hạn chế tác động của cường quốc và ảnh hưởng của mô hình liên kết khu vực như EEC. Cả việc quy nguyên nhân trực tiếp cho tranh chấp ở Biển Đông và việc lấy các tổ chức chính trị – quân sự làm hình mẫu đều thiếu căn cứ.",
       "accepted": [
         1,
@@ -1446,6 +1648,8 @@ window.QUIZ_TOPICS.push({
         "muốn hạn chế ảnh hưởng của các cường quốc bên ngoài vào khu vực."
       ],
       "answer": 3,
+      "keywords": ["Mục đích", "tác động bên ngoài"],
+      "recap": "Hợp tác giúp các nước Đông Nam Á củng cố khả năng tự chủ và hạn chế sự chi phối từ các cường quốc bên ngoài.",
       "explanation": "Hợp tác khu vực giúp các nước vừa tăng khả năng tự chủ vừa hạn chế sự chi phối của các cường quốc trong bối cảnh Chiến tranh lạnh."
     },
     {
@@ -1460,6 +1664,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy nhanh quá trình phi thực dân hóa."
       ],
       "answer": 2,
+      "keywords": ["Việt Nam gia nhập", "tác động tới ASEAN"],
+      "recap": "Việt Nam tham gia thúc đẩy tiến trình mở rộng và hợp tác của ASEAN. Mốc hoàn thành ASEAN 10 là năm 1999.",
       "explanation": "Việc Việt Nam gia nhập năm 1995 mở rộng phạm vi hợp tác và tạo thuận lợi cho Lào, Mi-an-ma và Cam-pu-chia gia nhập sau đó."
     },
     {
@@ -1474,6 +1680,8 @@ window.QUIZ_TOPICS.push({
         "Đánh dấu sự ra đời của cộng đồng ASEAN."
       ],
       "answer": 2,
+      "keywords": ["Bali", "tháng 2-1976", "ý nghĩa"],
+      "recap": "Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á ký tại Bali tháng 2-1976 đặt các nguyên tắc quan hệ giữa các nước, mở ra giai đoạn khởi sắc.",
       "explanation": "Tại Bali tháng 2-1976, các nước ký Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á, xác lập các nguyên tắc quan hệ giữa các nước và mở ra giai đoạn hợp tác chặt chẽ hơn."
     },
     {
@@ -1488,6 +1696,8 @@ window.QUIZ_TOPICS.push({
         "Đảm bảo hoà bình, ổn định lâu dài và cùng phát triển thịnh vượng trong khu vực."
       ],
       "answer": 2,
+      "keywords": ["Không đúng", "Cộng đồng ASEAN", "đối ngoại"],
+      "recap": "Cộng đồng ASEAN vừa tăng hợp tác nội khối vừa mở rộng quan hệ đối tác bên ngoài. Đọc kĩ vế sau của phương án.",
       "explanation": "Xây dựng Cộng đồng ASEAN bao gồm hợp tác sâu hơn trong khu vực và mở rộng quan hệ với bên ngoài. Chủ trương hạn chế giao lưu trái với mục tiêu đó."
     },
     {
@@ -1502,6 +1712,8 @@ window.QUIZ_TOPICS.push({
         "Phi-líp-pin."
       ],
       "answer": 2,
+      "keywords": ["Không sáng lập", "1967", "địa lí"],
+      "recap": "Pháp là quốc gia châu Âu. Cả năm nước sáng lập ASEAN đều thuộc Đông Nam Á.",
       "explanation": "Pháp là một nước châu Âu. Thái Lan, Xin-ga-po và Phi-líp-pin đều tham gia sáng lập ASEAN."
     },
     {
@@ -1516,6 +1728,8 @@ window.QUIZ_TOPICS.push({
         "Các nước Đông Nam Á đều giành được độc lập."
       ],
       "answer": 1,
+      "keywords": ["Bối cảnh quốc tế", "xu hướng liên kết"],
+      "recap": "Liên kết khu vực phát triển ở nhiều nơi. Cộng đồng Kinh tế châu Âu hình thành trước ASEAN là một ví dụ.",
       "explanation": "Các quốc gia cùng một khu vực liên kết để hợp tác và phát triển. Sự ra đời của ASEAN năm 1967 thể hiện xu hướng khu vực hóa đó."
     },
     {
@@ -1530,6 +1744,8 @@ window.QUIZ_TOPICS.push({
         "Khả năng quốc phòng của các nước yếu kém."
       ],
       "answer": 1,
+      "keywords": ["Mở rộng thành viên", "trở ngại lịch sử"],
+      "recap": "Các nước giành độc lập vào những thời điểm khác nhau nên điều kiện và thời điểm gia nhập cũng khác nhau.",
       "explanation": "Thời điểm giành độc lập không đồng đều ảnh hưởng đến khả năng gia nhập của từng nước. Bru-nây là ví dụ khi giành độc lập và gia nhập ASEAN cùng năm 1984."
     },
     {
@@ -1544,6 +1760,8 @@ window.QUIZ_TOPICS.push({
         "Đánh dấu Chiến tranh lạnh chấm dứt ở châu Á."
       ],
       "answer": 0,
+      "keywords": ["Ý nghĩa mở rộng", "nguyện vọng thành viên"],
+      "recap": "Mở rộng phù hợp với mong muốn tập hợp các nước Đông Nam Á trong một tổ chức chung để hợp tác và phát triển.",
       "explanation": "Việc gia nhập diễn ra trên cơ sở tự nguyện và phù hợp với nhu cầu hợp tác, phát triển, duy trì ổn định của các thành viên."
     },
     {
@@ -1558,6 +1776,8 @@ window.QUIZ_TOPICS.push({
         "Đánh dấu bước phát triển trong quá trình hoà giải, hoà nhập ở Đông Nam Á."
       ],
       "answer": 3,
+      "keywords": ["Thành viên thứ bảy", "hòa giải"],
+      "recap": "Việt Nam gia nhập năm 1995 đánh dấu bước chuyển từ chia rẽ sang hợp tác, hòa nhập giữa các nước Đông Nam Á.",
       "explanation": "Năm 1995, lần đầu một nước Đông Dương gia nhập ASEAN. Sự kiện đánh dấu một bước chuyển từ đối đầu sang đối thoại và hội nhập."
     },
     {
@@ -1572,6 +1792,8 @@ window.QUIZ_TOPICS.push({
         "tác động của cuộc Chiến tranh lạnh và cục diện hai cực, hai phe."
       ],
       "answer": 3,
+      "keywords": ["Kéo dài", "trở ngại chủ yếu", "bối cảnh thế giới"],
+      "recap": "Cục diện hai cực, hai phe trong Chiến tranh lạnh khiến nhiều nước Đông Nam Á đứng ở các phía khác nhau, cản trở hợp tác trong một tổ chức chung.",
       "explanation": "Trong Chiến tranh lạnh, đối đầu giữa hai phe và vấn đề Cam-pu-chia làm sâu sắc sự chia rẽ giữa ASEAN và các nước Đông Dương."
     },
     {
@@ -1586,6 +1808,8 @@ window.QUIZ_TOPICS.push({
         "mở rộng thành viên của tổ chức."
       ],
       "answer": 3,
+      "keywords": ["Thập niên 1990", "hoạt động ASEAN"],
+      "recap": "Trong thập niên 1990, Việt Nam, Lào, Myanmar và Campuchia lần lượt gia nhập. Số thành viên tăng từ 6 lên 10.",
       "explanation": "Từ năm 1984 đến 1999, ASEAN lần lượt kết nạp Bru-nây, Việt Nam, Lào, Mi-an-ma và Cam-pu-chia, nâng số thành viên từ năm lên mười."
     },
     {
@@ -1600,6 +1824,8 @@ window.QUIZ_TOPICS.push({
         "Sự đối đầu giữa ASEAN với các nước Đông Dương."
       ],
       "answer": 1,
+      "keywords": ["Không gặp trở ngại", "cách thức và thời điểm"],
+      "recap": "Phân biệt cách thức đấu tranh với thời điểm độc lập. Các con đường giành độc lập khác nhau tự chúng không ngăn việc kết nạp.",
       "explanation": "B nói về sự khác nhau trong con đường đấu tranh giành độc lập. Việc mỗi nước sử dụng hình thức đấu tranh khác nhau tự nó không cản trở việc kết nạp. Các trở ngại chính trị trực tiếp thời kỳ đó gồm Chiến tranh lạnh, đối đầu giữa hai nhóm nước và chia rẽ về ý thức hệ.",
       "note": "“Quá trình đấu tranh” ở B được hiểu là con đường, cách thức đấu tranh. Thời điểm từng nước giành được độc lập là vấn đề khác."
     },
@@ -1615,6 +1841,8 @@ window.QUIZ_TOPICS.push({
         "Sự khác biệt về ý thức hệ có thể hòa giải, hòa nhập và phát triển."
       ],
       "answer": 3,
+      "keywords": ["Việt Nam năm 1995", "quan hệ khu vực"],
+      "recap": "Các quốc gia khác nhau về chế độ chính trị vẫn có thể hòa giải và hợp tác khi có lợi ích phát triển chung.",
       "explanation": "Việc Việt Nam và các thành viên ASEAN hợp tác dù có thể chế khác nhau cho thấy các nước có thể vượt qua khác biệt về ý thức hệ để cùng phát triển."
     },
     {
@@ -1629,6 +1857,8 @@ window.QUIZ_TOPICS.push({
         "Vai trò chủ yếu."
       ],
       "answer": 2,
+      "keywords": ["“Đưa ASEAN trở thành”", "đọc mục tiêu"],
+      "recap": "Cụm “đưa … trở thành” nêu kết quả mong muốn trong tương lai. Khi đọc tư liệu, hãy phân biệt mục tiêu với biện pháp và thành tựu.",
       "explanation": "Cụm “đưa ASEAN trở thành” chỉ kết quả mà các nước hướng tới. Đó là mục tiêu xây dựng một cộng đồng có ba trụ cột gắn kết."
     },
     {
@@ -1643,6 +1873,8 @@ window.QUIZ_TOPICS.push({
         "Từ đây ASEAN không còn xung đột và cạnh tranh trong nội khối"
       ],
       "answer": 0,
+      "keywords": ["ASEAN 10", "năm 1999", "ý nghĩa"],
+      "recap": "Mở rộng lên 10 nước đánh dấu bước tiến của liên kết khu vực. Timor-Leste trở thành thành viên thứ 11 ngày 26-10-2025.",
       "explanation": "ASEAN 10 năm 1999 đánh dấu bước phát triển về phạm vi liên kết, tạo điều kiện cho các nước trong khu vực tăng cường hợp tác."
     },
     {
@@ -1657,6 +1889,8 @@ window.QUIZ_TOPICS.push({
         "Ảnh hưởng của các cường quốc bên ngoài."
       ],
       "answer": 3,
+      "keywords": ["Bối cảnh", "tự chủ khu vực"],
+      "recap": "Hợp tác giúp các nước Đông Nam Á củng cố khả năng tự chủ và hạn chế sự chi phối từ các cường quốc bên ngoài.",
       "explanation": "Nhiều nước Đông Nam Á cần cùng phát triển kinh tế, củng cố nền độc lập và tăng tiếng nói của khu vực. Hợp tác trong ASEAN phục vụ các nhu cầu này."
     },
     {
@@ -1671,6 +1905,8 @@ window.QUIZ_TOPICS.push({
         "Vị thế trên thế giới không ngừng được nâng cao."
       ],
       "answer": 3,
+      "keywords": ["Sau Chiến tranh lạnh", "vị thế"],
+      "recap": "Mở rộng hợp tác và các diễn đàn đối thoại do ASEAN dẫn dắt giúp Hiệp hội gia tăng ảnh hưởng trên trường quốc tế.",
       "explanation": "ASEAN tăng cường đối thoại với các đối tác và chủ trì nhiều diễn đàn đa phương như Diễn đàn Khu vực ASEAN (ARF), qua đó nâng cao vị thế quốc tế."
     },
     {
@@ -1685,6 +1921,8 @@ window.QUIZ_TOPICS.push({
         "Góp phần nâng cao vị thế của ASEAN trên trường quốc tế."
       ],
       "answer": 2,
+      "keywords": ["Không đúng", "mở rộng thành viên"],
+      "recap": "Kết nạp thêm quốc gia làm tăng phạm vi hợp tác. Mỗi thành viên vẫn có chủ quyền và thể chế riêng.",
       "explanation": "Mở rộng thành viên làm tăng phạm vi hợp tác. Kết nạp thành viên không đòi các nước hợp nhất thể chế hay chuyển chủ quyền cho một cơ quan chung."
     },
     {
@@ -1699,6 +1937,8 @@ window.QUIZ_TOPICS.push({
         "Thành lập nghị viện chung của các nước thành viên."
       ],
       "answer": 0,
+      "keywords": ["Sau Chiến tranh lạnh", "biểu hiện kinh tế"],
+      "recap": "Thu nhập người dân tăng về dài hạn là dấu hiệu kinh tế phát triển. Các nước vẫn có mức sống và tốc độ tăng trưởng khác nhau.",
       "explanation": "Trong các phương án, A phản ánh xu hướng cải thiện mức sống trong dài hạn. Thu nhập thực tế vẫn có thể giảm ở từng nước hoặc từng năm."
     },
     {
@@ -1713,6 +1953,8 @@ window.QUIZ_TOPICS.push({
         "Mục tiêu của tổ chức được bổ sung qua quá trình phát triển."
       ],
       "answer": 3,
+      "keywords": ["Quá trình phát triển", "mục tiêu"],
+      "recap": "Từ hợp tác kinh tế, xã hội và văn hóa, chương trình của ASEAN mở rộng dần tới xây dựng Cộng đồng ba trụ cột.",
       "explanation": "Từ các mục tiêu ban đầu của Tuyên bố Băng Cốc, ASEAN đã cụ thể hóa và bổ sung những mục tiêu mới, tiêu biểu là xây dựng Cộng đồng với ba trụ cột."
     },
     {
@@ -1727,6 +1969,8 @@ window.QUIZ_TOPICS.push({
         "mục tiêu hoạt động của tổ chức ASEAN không phù hợp."
       ],
       "answer": 0,
+      "keywords": ["Kết nạp nhiều đợt", "trở ngại quốc tế"],
+      "recap": "Cục diện hai cực, hai phe trong Chiến tranh lạnh khiến nhiều nước Đông Nam Á đứng ở các phía khác nhau, cản trở hợp tác trong một tổ chức chung.",
       "explanation": "Trong Chiến tranh lạnh, đối đầu giữa hai phe và vấn đề Cam-pu-chia làm sâu sắc sự chia rẽ giữa ASEAN và các nước Đông Dương."
     },
     {
@@ -1741,6 +1985,8 @@ window.QUIZ_TOPICS.push({
         "Mở ra triển vọng liên kết với các nước bên ngoài khu vực."
       ],
       "answer": 1,
+      "keywords": ["Việt Nam năm 1995", "triển vọng khu vực"],
+      "recap": "Việt Nam tham gia đưa ASEAN lên bảy thành viên, thúc đẩy liên kết và mở đường cho các nước Đông Dương còn lại.",
       "explanation": "Việt Nam gia nhập năm 1995 mở đường cho quá trình liên kết rộng hơn với nhóm nước Đông Dương. Cam-pu-chia trở thành thành viên thứ mười năm 1999."
     },
     {
@@ -1755,6 +2001,8 @@ window.QUIZ_TOPICS.push({
         "Hiệp ước Ba-li được kí kết năm 1976."
       ],
       "answer": 3,
+      "keywords": ["Khởi sắc", "hiệp ước"],
+      "recap": "Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á ký tại Bali tháng 2-1976 đặt các nguyên tắc quan hệ giữa các nước, mở ra giai đoạn khởi sắc.",
       "explanation": "Tại Bali tháng 2-1976, các nước ký Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á, xác lập các nguyên tắc quan hệ giữa các nước và mở ra giai đoạn hợp tác chặt chẽ hơn."
     },
     {
@@ -1769,6 +2017,8 @@ window.QUIZ_TOPICS.push({
         "Mọi hoạt động của tổ chức đều dựa trên luật pháp chung."
       ],
       "answer": 1,
+      "keywords": ["Đánh giá ASEAN", "vai trò đối thoại"],
+      "recap": "ASEAN tạo diễn đàn đối thoại, xây dựng lòng tin và khuyến khích giải quyết hòa bình các bất đồng, qua đó đóng góp cho hòa bình chung.",
       "explanation": "ASEAN xây dựng cơ chế đối thoại và các nguyên tắc giải quyết tranh chấp bằng biện pháp hòa bình, đóng góp cho ổn định trong khu vực và rộng hơn."
     },
     {
@@ -1783,6 +2033,8 @@ window.QUIZ_TOPICS.push({
         "Thực hiện hợp tác, phát triển có hiệu quả theo các nguyên tắc của Hiệp ước Ba-li."
       ],
       "answer": 2,
+      "keywords": ["Không phải lí do", "đầu thập niên 1990"],
+      "recap": "Kết thúc đối đầu tạo thuận lợi để tăng hợp tác khu vực. Chống lại xu thế đa cực chưa từng là mục tiêu của việc mở rộng ASEAN.",
       "explanation": "ASEAN mở rộng để thúc đẩy hợp tác, phát triển trong môi trường hậu Chiến tranh lạnh. Các nước không đặt mục tiêu chống sự hình thành trật tự đa cực."
     },
     {
@@ -1797,6 +2049,8 @@ window.QUIZ_TOPICS.push({
         "Có điều kiện giao lưu về y tế, thể thao với các nước trong khu vực."
       ],
       "answer": 3,
+      "keywords": ["Việt Nam từ 1995", "cơ hội xã hội"],
+      "recap": "Thành viên ASEAN có thêm cơ hội hợp tác chuyên môn về y tế, tham dự các hoạt động thể thao và giao lưu nhân dân.",
       "explanation": "Hợp tác chuyên ngành và giao lưu giữa các thành viên mở thêm cơ hội trao đổi kinh nghiệm y tế và tham gia hoạt động thể thao khu vực."
     },
     {
@@ -1811,6 +2065,8 @@ window.QUIZ_TOPICS.push({
         "Sự cạnh tranh quyết liệt về kinh tế giữa nước ta với các nước trong khu vực."
       ],
       "answer": 2,
+      "keywords": ["Việt Nam từ 1995", "cơ hội tri thức"],
+      "recap": "Mở rộng hợp tác tạo điều kiện trao đổi giáo dục, văn hóa, khoa học và kĩ thuật giữa Việt Nam với các nước trong khu vực.",
       "explanation": "Việt Nam có thêm cơ hội trao đổi sinh viên, giao lưu văn hóa và hợp tác khoa học – kỹ thuật với các nước thành viên."
     },
     {
@@ -1825,6 +2081,8 @@ window.QUIZ_TOPICS.push({
         "Tốc độ tăng trưởng kinh tế của các nước ASEAN nhanh và bền vững."
       ],
       "answer": 2,
+      "keywords": ["“Chương mới”", "bối cảnh lịch sử"],
+      "recap": "Năm 1999 đánh dấu ASEAN 10 và quá trình mở rộng hợp tác toàn khu vực. Mốc này khác lần kết nạp Timor-Leste năm 2025.",
       "explanation": "Trong thập niên 1990, các nước từng đối đầu lần lượt gia nhập ASEAN. ASEAN có mười thành viên vào năm 1999. Đông Ti-mo khôi phục độc lập năm 2002 và trở thành thành viên thứ mười một năm 2025.",
       "note": "Phương án C được làm rõ về thời kỳ. Bản gốc viết “kết nạp đầy đủ các nước Đông Nam Á”."
     },
@@ -1840,6 +2098,8 @@ window.QUIZ_TOPICS.push({
         "Các nước đã ký Hiến chương xây dựng ASEAN thành một cộng đồng vững mạnh."
       ],
       "answer": 0,
+      "keywords": ["“Chương mới”", "minh chứng"],
+      "recap": "Từ năm thành viên ban đầu đến mười nước năm 1999, quá trình mở rộng cho thấy xu thế hợp tác đã vượt qua nhiều chia rẽ.",
       "explanation": "Từ năm 1984 đến 1999, ASEAN lần lượt kết nạp Bru-nây, Việt Nam, Lào, Mi-an-ma và Cam-pu-chia, nâng số thành viên từ năm lên mười."
     },
     {
@@ -1854,6 +2114,8 @@ window.QUIZ_TOPICS.push({
         "Đóng góp cho nền hòa bình, an ninh ở khu vực và thế giới."
       ],
       "answer": 2,
+      "keywords": ["Không đúng", "thể chế thành viên"],
+      "recap": "Các nước ASEAN khác nhau về thể chế chính trị. Điểm chung là nhu cầu hợp tác, giữ ổn định và phát triển.",
       "explanation": "Các thành viên ASEAN có nhiều thể chế chính trị khác nhau, từ quân chủ đến cộng hòa, với các mô hình tổ chức nhà nước khác nhau."
     },
     {
@@ -1868,6 +2130,8 @@ window.QUIZ_TOPICS.push({
         "Phấn đấu đưa Đông Nam Á trở thành một khu vực hoà bình, tự do và thịnh vượng."
       ],
       "answer": 3,
+      "keywords": ["Tư liệu thành lập", "mục đích khu vực"],
+      "recap": "Tuyên bố Băng Cốc hướng tới một khu vực hòa bình, tự do và thịnh vượng thông qua hợp tác giữa các quốc gia.",
       "explanation": "Đoạn tư liệu gắn hợp tác phát triển với hòa bình và ổn định, hướng tới một cộng đồng Đông Nam Á thịnh vượng.",
       "passage": "“Thúc đẩy sự tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hoá trong khu vực thông qua những nỗ lực hợp tác chung trên tinh thần bình đẳng và hợp tác nhằm tăng cường cơ sở cho một cộng đồng các nước Đông Nam Á hoà bình và thịnh vượng.\n\nThúc đẩy hoà bình ổn định khu vực bằng việc tôn trọng pháp lí và nguyên tắc luật pháp trong quan hệ giữa các nước trong khu vực và tuân thủ các nguyên tắc của Hiến chương Liên hợp quốc.\n\nThúc đẩy sự cộng tác tích cực và giúp đỡ lẫn nhau trong các vấn đề cùng quan tâm trên các lĩnh vực kinh tế, xã hội, văn hoá, khoa học - kĩ thuật và hành chính”.\n\n(Lịch sử thế giới hiện đại, NXB Giáo dục, Hà Nội, 1998, tr. 358.)"
     },
@@ -1883,6 +2147,8 @@ window.QUIZ_TOPICS.push({
         "Chủ yếu tập trung hợp tác trên các lĩnh vực kinh tế và văn hoá - giáo dục."
       ],
       "answer": 0,
+      "keywords": ["Từ thập niên 1990", "phạm vi hợp tác"],
+      "recap": "Các nước tăng hợp tác kinh tế, văn hóa song song với đối thoại về chính trị và an ninh. Chú ý các phương án chỉ nêu một mặt.",
       "explanation": "Từ thập niên 1990, ASEAN vừa thúc đẩy hợp tác kinh tế (chẳng hạn AFTA) vừa phát triển hợp tác an ninh (ARF) và tiếp tục các chương trình văn hóa – xã hội.",
       "passage": "“Thúc đẩy sự tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hoá trong khu vực thông qua những nỗ lực hợp tác chung trên tinh thần bình đẳng và hợp tác nhằm tăng cường cơ sở cho một cộng đồng các nước Đông Nam Á hoà bình và thịnh vượng.\n\nThúc đẩy hoà bình ổn định khu vực bằng việc tôn trọng pháp lí và nguyên tắc luật pháp trong quan hệ giữa các nước trong khu vực và tuân thủ các nguyên tắc của Hiến chương Liên hợp quốc.\n\nThúc đẩy sự cộng tác tích cực và giúp đỡ lẫn nhau trong các vấn đề cùng quan tâm trên các lĩnh vực kinh tế, xã hội, văn hoá, khoa học - kĩ thuật và hành chính”.\n\n(Lịch sử thế giới hiện đại, NXB Giáo dục, Hà Nội, 1998, tr. 358.)"
     },
@@ -1898,6 +2164,8 @@ window.QUIZ_TOPICS.push({
         "Lấy phát triển kinh tế làm trọng tâm."
       ],
       "answer": 2,
+      "keywords": ["Tổ chức năm 1967", "xu thế liên kết"],
+      "recap": "Các quốc gia cùng một khu vực lập tổ chức hợp tác chung là biểu hiện của xu thế khu vực hóa.",
       "explanation": "Các quốc gia cùng một khu vực liên kết để hợp tác và phát triển. Sự ra đời của ASEAN năm 1967 thể hiện xu hướng khu vực hóa đó.",
       "passage": "“Thúc đẩy sự tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hoá trong khu vực thông qua những nỗ lực hợp tác chung trên tinh thần bình đẳng và hợp tác nhằm tăng cường cơ sở cho một cộng đồng các nước Đông Nam Á hoà bình và thịnh vượng.\n\nThúc đẩy hoà bình ổn định khu vực bằng việc tôn trọng pháp lí và nguyên tắc luật pháp trong quan hệ giữa các nước trong khu vực và tuân thủ các nguyên tắc của Hiến chương Liên hợp quốc.\n\nThúc đẩy sự cộng tác tích cực và giúp đỡ lẫn nhau trong các vấn đề cùng quan tâm trên các lĩnh vực kinh tế, xã hội, văn hoá, khoa học - kĩ thuật và hành chính”.\n\n(Lịch sử thế giới hiện đại, NXB Giáo dục, Hà Nội, 1998, tr. 358.)"
     },
@@ -1913,6 +2181,8 @@ window.QUIZ_TOPICS.push({
         "khủng hoảng tài chính (1997)."
       ],
       "answer": 0,
+      "keywords": ["Cộng đồng", "ý tưởng đầu tiên"],
+      "recap": "Tuyên bố Băng Cốc nêu ý tưởng về một cộng đồng hòa bình, thịnh vượng. Cộng đồng ASEAN chính thức ra đời cuối năm 2015.",
       "explanation": "Tuyên bố Băng Cốc năm 1967 đã nêu đích đến là một cộng đồng các nước Đông Nam Á hòa bình và thịnh vượng."
     },
     {
@@ -1927,6 +2197,8 @@ window.QUIZ_TOPICS.push({
         "Cuộc họp bất thường xem xét vấn đề Myanmar (1999)."
       ],
       "answer": 0,
+      "keywords": ["Khẳng định chính thức", "hội nghị"],
+      "recap": "Hội nghị cấp cao không chính thức năm 1997 thông qua Tầm nhìn ASEAN 2020, khẳng định rõ hơn ý tưởng xây dựng cộng đồng.",
       "explanation": "Tầm nhìn ASEAN 2020 năm 1997 chính thức khẳng định ý tưởng về Cộng đồng. Tuyên bố Bali II năm 2003 xác định khuôn khổ ba trụ cột, còn Cộng đồng chính thức ra đời cuối năm 2015.",
       "note": "Đề gốc dùng cụm “chính thức được xây dựng từ”. Câu dẫn đã được làm rõ để phân biệt mốc khẳng định ý tưởng với mốc thành lập."
     },
@@ -1942,6 +2214,8 @@ window.QUIZ_TOPICS.push({
         "Hiệp ước Ba-li (1976)."
       ],
       "answer": 1,
+      "keywords": ["Văn kiện", "định hướng tương lai"],
+      "recap": "Tầm nhìn ASEAN 2020 được thông qua năm 1997. Con số 2020 trong tên văn kiện chỉ mốc hướng tới.",
       "explanation": "Năm 1997, các nhà lãnh đạo thông qua Tầm nhìn ASEAN 2020 tại Ma-lai-xi-a, chính thức khẳng định ý tưởng về một cộng đồng và định hướng tương lai của ASEAN."
     },
     {
@@ -1956,6 +2230,8 @@ window.QUIZ_TOPICS.push({
         "liên kết, hợp tác toàn diện chặt chẽ về mọi mặt."
       ],
       "answer": 0,
+      "keywords": ["Nguyện vọng chung", "xây dựng cộng đồng"],
+      "recap": "Các thành viên mong muốn một Đông Nam Á hữu nghị, hợp tác, cùng chia sẻ trách nhiệm và phát triển.",
       "explanation": "Các nước mong muốn xây dựng Đông Nam Á thành khu vực gắn kết, hữu nghị và hợp tác. Các cam kết được cụ thể hóa theo ba trụ cột."
     },
     {
@@ -1970,6 +2246,8 @@ window.QUIZ_TOPICS.push({
         "dân chủ."
       ],
       "answer": 2,
+      "keywords": ["Lĩnh vực", "trụ cột"],
+      "recap": "Ba trụ cột là Chính trị – An ninh (APSC), Kinh tế (AEC) và Văn hóa – Xã hội (ASCC).",
       "explanation": "Ba trụ cột là Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC).",
       "note": "Đã làm rõ cụm “một trong những nội dung hợp tác” của đề gốc. Các nước còn hợp tác về đối ngoại và nhiều vấn đề khác."
     },
@@ -1985,6 +2263,8 @@ window.QUIZ_TOPICS.push({
         "đưa ASEAN trở thành một cộng đồng ràng buộc hơn."
       ],
       "answer": 3,
+      "keywords": ["Mục tiêu", "gắn kết"],
+      "recap": "Xây dựng Cộng đồng nhằm làm cho quan hệ giữa các thành viên gắn bó hơn và tăng trách nhiệm thực hiện cam kết chung.",
       "explanation": "Các nước đặt mục tiêu tăng mức độ liên kết và ràng buộc trong ba trụ cột trên cơ sở pháp lý là Hiến chương ASEAN."
     },
     {
@@ -1999,6 +2279,8 @@ window.QUIZ_TOPICS.push({
         "Hiệp ước Ba-li 1976."
       ],
       "answer": 0,
+      "keywords": ["Cơ sở pháp lí", "Cộng đồng"],
+      "recap": "Hiến chương ASEAN là cơ sở pháp lí. Lộ trình 2009 – 2015 là kế hoạch triển khai, còn Tầm nhìn nêu định hướng.",
       "explanation": "Các nhà lãnh đạo ASEAN ký Hiến chương năm 2007. Văn kiện có hiệu lực năm 2008, xác lập tư cách pháp nhân và quy định cơ cấu tổ chức của ASEAN."
     },
     {
@@ -2013,6 +2295,8 @@ window.QUIZ_TOPICS.push({
         "Hội nghị cấp cao ASEAN lần thứ 37 tại Hà Nội."
       ],
       "answer": 2,
+      "keywords": ["Kế hoạch", "văn kiện triển khai"],
+      "recap": "Lộ trình xây dựng Cộng đồng ASEAN 2009 – 2015 gồm các kế hoạch hành động để hiện thực hóa ba trụ cột.",
       "explanation": "Tại Hội nghị cấp cao ASEAN lần thứ 14 ở Thái Lan năm 2009, các nước thông qua Lộ trình xây dựng Cộng đồng ASEAN giai đoạn 2009–2015."
     },
     {
@@ -2027,6 +2311,8 @@ window.QUIZ_TOPICS.push({
         "Hội nghị cấp cao ASEAN lần thứ 11 (2005)"
       ],
       "answer": 1,
+      "keywords": ["Kế hoạch xây dựng", "hội nghị cấp cao"],
+      "recap": "Hội nghị cấp cao ASEAN lần thứ 14 ở Thái Lan năm 2009 thông qua lộ trình xây dựng Cộng đồng giai đoạn 2009 – 2015.",
       "explanation": "Tại Hội nghị cấp cao ASEAN lần thứ 14 ở Thái Lan năm 2009, các nước thông qua Lộ trình xây dựng Cộng đồng ASEAN giai đoạn 2009–2015."
     },
     {
@@ -2041,6 +2327,8 @@ window.QUIZ_TOPICS.push({
         "ASEAN hoàn thành mở rộng thành viên."
       ],
       "answer": 0,
+      "keywords": ["22-11-2015", "Kuala Lumpur"],
+      "recap": "Lãnh đạo ASEAN ký tuyên bố thành lập ngày 22-11-2015. Cộng đồng chính thức hình thành ngày 31-12-2015.",
       "explanation": "Các nhà lãnh đạo ký Tuyên bố Kuala Lumpur ngày 22-11-2015. Tuyên bố ấn định ngày chính thức thành lập Cộng đồng ASEAN là 31-12-2015."
     },
     {
@@ -2055,6 +2343,8 @@ window.QUIZ_TOPICS.push({
         "3"
       ],
       "answer": 3,
+      "keywords": ["Cơ cấu", "số trụ cột"],
+      "recap": "Đếm theo ba tên viết tắt APSC, AEC và ASCC. Chính trị và an ninh cùng nằm trong một trụ cột.",
       "explanation": "Ba trụ cột là Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC)."
     },
     {
@@ -2069,6 +2359,8 @@ window.QUIZ_TOPICS.push({
         "Cộng đồng Kinh tế."
       ],
       "answer": 2,
+      "keywords": ["Không phải trụ cột", "đối chiếu tên"],
+      "recap": "Tên đúng là Cộng đồng Chính trị – An ninh. Không có trụ cột độc lập mang tên An ninh – Quốc phòng.",
       "explanation": "Ba trụ cột là Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC)."
     },
     {
@@ -2083,6 +2375,8 @@ window.QUIZ_TOPICS.push({
         "Hội nghị cấp cao của ba nước Đông Dương."
       ],
       "answer": 0,
+      "keywords": ["Liên kết kinh tế", "mốc phát triển"],
+      "recap": "Cộng đồng Kinh tế ASEAN (AEC) hình thành năm 2015 tạo khuôn khổ liên kết thị trường và sản xuất sâu hơn.",
       "explanation": "Cộng đồng Kinh tế ASEAN (AEC) kế thừa các chương trình như AFTA và đưa hợp tác kinh tế lên mức cao hơn, với các cam kết về thương mại, đầu tư và dịch vụ."
     },
     {
@@ -2097,6 +2391,8 @@ window.QUIZ_TOPICS.push({
         "khí hậu ngày càng khắc nghiệt."
       ],
       "answer": 0,
+      "keywords": ["Thách thức", "phạm vi rộng"],
+      "recap": "Sự đa dạng về chế độ chính trị có thể gây khó khăn khi tìm đồng thuận. Khí hậu khắc nghiệt cũng là thách thức chung về môi trường.",
       "explanation": "Khác biệt về thể chế làm cho việc thống nhất lập trường khó hơn. Khí hậu ngày càng khắc nghiệt cũng là thách thức môi trường của toàn khu vực.",
       "accepted": [
         0,
@@ -2116,6 +2412,8 @@ window.QUIZ_TOPICS.push({
         "những vấn đề lịch sử sâu xa."
       ],
       "answer": 2,
+      "keywords": ["Thách thức kinh tế", "phát triển"],
+      "recap": "Chênh lệch thu nhập, năng suất và năng lực cạnh tranh khiến mức độ hưởng lợi từ hội nhập giữa các nước khác nhau.",
       "explanation": "Khác biệt về năng suất, thu nhập và năng lực cạnh tranh khiến các thành viên hưởng lợi từ hội nhập ở mức khác nhau."
     },
     {
@@ -2130,6 +2428,8 @@ window.QUIZ_TOPICS.push({
         "Xóa bỏ những mâu thuẫn để cùng nhau hợp tác và phát triển."
       ],
       "answer": 0,
+      "keywords": ["Biển Đông", "tác động khu vực"],
+      "recap": "Tranh chấp trên biển có thể làm giảm lòng tin và gây khó khăn cho việc thống nhất lập trường chung của ASEAN.",
       "explanation": "Tranh chấp ở Biển Đông có thể làm căng thẳng quan hệ và gây khó khăn cho việc thống nhất lập trường giữa các thành viên."
     },
     {
@@ -2144,6 +2444,8 @@ window.QUIZ_TOPICS.push({
         "tạo ra nguy cơ đánh mất bản sắc văn hóa dân tộc."
       ],
       "answer": 1,
+      "keywords": ["APSC", "môi trường an ninh"],
+      "recap": "Sự nghi kị và cạnh tranh giữa các cường quốc tạo sức ép lên việc xây dựng lòng tin và duy trì tự chủ của khu vực.",
       "explanation": "Sự nghi kỵ và cạnh tranh giữa các cường quốc ảnh hưởng đến lòng tin và môi trường an ninh của khu vực. Nguyên tắc của APSC là tôn trọng chủ quyền quốc gia, nên không thể coi việc ảnh hưởng đến chủ quyền là hệ quả tất yếu của hợp tác."
     },
     {
@@ -2158,6 +2460,8 @@ window.QUIZ_TOPICS.push({
         "liên minh quân sự."
       ],
       "answer": 0,
+      "keywords": ["APSC", "tính chất"],
+      "recap": "APSC thúc đẩy đối thoại và hợp tác an ninh bằng biện pháp hòa bình. Các thành viên không lập liên minh quân sự phòng thủ chung.",
       "explanation": "APSC không phải một liên minh quân sự hay cơ chế phòng thủ tập thể. “Phi hạt nhân” đề cập mục tiêu khu vực không có vũ khí hạt nhân, không thể hiện đầy đủ tính chất hợp tác của APSC."
     },
     {
@@ -2172,6 +2476,8 @@ window.QUIZ_TOPICS.push({
         "đảm bảo hòa bình, an ninh."
       ],
       "answer": 1,
+      "keywords": ["APSC", "nguyên tắc pháp lí"],
+      "recap": "Hợp tác chính trị – an ninh dựa trên Hiến chương Liên hợp quốc, luật pháp quốc tế và tôn trọng chủ quyền quốc gia.",
       "explanation": "APSC coi trọng luật pháp quốc tế trong ứng xử giữa các nước và giải quyết tranh chấp. Đây là căn cứ chung cho hợp tác và hòa bình khu vực.",
       "note": "Đã sắp xếp lại tên đầy đủ của APSC và làm rõ phạm vi pháp lý. Câu gốc đặt sai vị trí từ “an ninh” và dùng cụm “quan trọng nhất”."
     },
@@ -2187,6 +2493,8 @@ window.QUIZ_TOPICS.push({
         "xung đột biên giới trên đất liền."
       ],
       "answer": 2,
+      "keywords": ["An ninh khu vực", "đe dọa tiềm tàng"],
+      "recap": "Tranh chấp ở Biển Đông và xung đột biên giới trên đất liền đều có thể đe dọa an ninh. Đề không giới hạn phạm vi ở biển.",
       "explanation": "Tranh chấp ở Biển Đông có thể ảnh hưởng đến an ninh hàng hải và quan hệ giữa các nước. Xung đột biên giới trên đất liền cũng là một nguy cơ an ninh thực tế ở Đông Nam Á.",
       "accepted": [
         2,
@@ -2206,6 +2514,8 @@ window.QUIZ_TOPICS.push({
         "Nạn ô nhiễm môi trường biển rất nghiêm trọng."
       ],
       "answer": 0,
+      "keywords": ["Biển Đông", "luật pháp quốc tế"],
+      "recap": "Phán quyết trọng tài năm 2016 xác định một số hành vi của Trung Quốc xâm phạm quyền chủ quyền của Philippines theo UNCLOS. Đây là ví dụ về nguồn căng thẳng.",
       "explanation": "Trong phán quyết ngày 12-7-2016, hội đồng trọng tài theo Phụ lục VII UNCLOS kết luận một số hành vi của Trung Quốc đã xâm phạm quyền chủ quyền của Phi-líp-pin. Đây là một nguồn căng thẳng cụ thể trong các phương án được nêu."
     },
     {
@@ -2220,6 +2530,8 @@ window.QUIZ_TOPICS.push({
         "Hiệp ước Ba-li (1976)."
       ],
       "answer": 1,
+      "keywords": ["Văn kiện", "bản sắc", "mối liên hệ lịch sử"],
+      "recap": "Cụm về nhận thức các liên hệ lịch sử và bản sắc khu vực gắn với Tầm nhìn ASEAN 2020, được thông qua năm 1997.",
       "explanation": "Tầm nhìn ASEAN 2020 (1997) hình dung một cộng đồng nhận thức được các mối liên hệ lịch sử, văn hóa và bản sắc khu vực."
     },
     {
@@ -2234,6 +2546,8 @@ window.QUIZ_TOPICS.push({
         "đưa ASEAN trở thành tổ chức liên kết lớn nhất thế giới."
       ],
       "answer": 1,
+      "keywords": ["AEC", "mục tiêu kinh tế"],
+      "recap": "Một hướng của AEC là phát triển kinh tế đồng đều hơn, góp phần giảm nghèo và thu hẹp khoảng cách phát triển.",
       "explanation": "Phát triển đồng đều là một mục tiêu của Cộng đồng Kinh tế. Hội nhập và các chương trình hỗ trợ giúp giảm nghèo, thu hẹp khoảng cách phát triển giữa các thành viên."
     },
     {
@@ -2248,6 +2562,8 @@ window.QUIZ_TOPICS.push({
         "đưa ASEAN trở thành tổ chức liên kết lớn nhất thế giới."
       ],
       "answer": 1,
+      "keywords": ["ASCC", "văn hóa – xã hội"],
+      "recap": "ASCC lấy con người làm trung tâm, tăng kết nối cộng đồng, đoàn kết và tình hữu nghị giữa người dân các nước.",
       "explanation": "ASCC hướng tới một cộng đồng đoàn kết, có bản sắc chung và lấy người dân làm trung tâm. Hợp tác giáo dục, mở rộng cơ hội học tập cũng góp phần thu hẹp khoảng cách phát triển con người."
     },
     {
@@ -2262,6 +2578,8 @@ window.QUIZ_TOPICS.push({
         "Ô nhiễm môi trường, biến đổi khí hậu."
       ],
       "answer": 3,
+      "keywords": ["Thách thức chung", "xuyên biên giới"],
+      "recap": "Ô nhiễm và biến đổi khí hậu vượt qua phạm vi một nước. Các thành viên cần phối hợp ứng phó trên quy mô khu vực.",
       "explanation": "Ô nhiễm xuyên biên giới, nước biển dâng và các hiện tượng thời tiết cực đoan tác động đến nhiều nước cùng lúc, đòi hỏi hợp tác khu vực."
     },
     {
@@ -2276,6 +2594,8 @@ window.QUIZ_TOPICS.push({
         "Trung Quốc đang tìm mọi cách chia rẽ Cộng đồng ASEAN liên kết với Mỹ."
       ],
       "answer": 0,
+      "keywords": ["Triển vọng", "tiềm năng phát triển"],
+      "recap": "Quy mô thị trường và liên kết sản xuất tạo điều kiện để ASEAN trở thành một khu vực kinh tế năng động.",
       "explanation": "Hội nhập kinh tế và mở rộng quan hệ đối tác tạo điều kiện để Đông Nam Á tiếp tục phát triển năng động. Đây là một triển vọng, không phải kết quả tất yếu."
     },
     {
@@ -2290,6 +2610,8 @@ window.QUIZ_TOPICS.push({
         "Khắc phục được tình trạng tham nhũng, lãng phí, quan liêu."
       ],
       "answer": 0,
+      "keywords": ["Việt Nam", "cơ hội kinh tế"],
+      "recap": "Hội nhập mở ra cơ hội thu hút vốn đầu tư và tiếp nhận công nghệ, qua đó nâng cao năng lực sản xuất.",
       "explanation": "Liên kết thị trường và đầu tư tạo cơ hội cho Việt Nam thu hút vốn, tham gia chuỗi sản xuất và tiếp nhận công nghệ."
     },
     {
@@ -2304,6 +2626,8 @@ window.QUIZ_TOPICS.push({
         "Mâu thuẫn tôn giáo, sắc tộc, lãnh thổ có thể bùng nổ."
       ],
       "answer": 1,
+      "keywords": ["Việt Nam", "thách thức cạnh tranh"],
+      "recap": "Mở cửa thị trường khiến doanh nghiệp trong nước chịu sức ép về giá, năng suất và chất lượng từ các đối thủ trong khu vực.",
       "explanation": "Hàng hóa, dịch vụ và doanh nghiệp Việt Nam phải cạnh tranh trực tiếp hơn với các đối tác trong khu vực khi thị trường mở rộng."
     },
     {
@@ -2318,6 +2642,8 @@ window.QUIZ_TOPICS.push({
         "Miễn thị thực nhập cảnh cho tất cả công dân Cộng đồng ASEAN."
       ],
       "answer": 0,
+      "keywords": ["Biện pháp chung", "gắn kết lợi ích"],
+      "recap": "Để cùng thực hiện cam kết, các nước phải xây dựng lòng tin, giải quyết bất đồng và hài hòa lợi ích.",
       "explanation": "Lợi ích và ưu tiên của các thành viên khác nhau. Đối thoại, xây dựng lòng tin và hài hòa lợi ích giúp đạt đồng thuận để thực hiện mục tiêu chung."
     },
     {
@@ -2332,6 +2658,8 @@ window.QUIZ_TOPICS.push({
         "Văn hoá - xã hội, pháp luật, đối ngoại chung."
       ],
       "answer": 0,
+      "keywords": ["Ba trụ cột", "tên đầy đủ"],
+      "recap": "APSC là Chính trị – An ninh, AEC là Kinh tế, ASCC là Văn hóa – Xã hội. Đây là ba lĩnh vực liên kết của Cộng đồng.",
       "explanation": "Ba trụ cột là Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC)."
     },
     {
@@ -2346,6 +2674,8 @@ window.QUIZ_TOPICS.push({
         "Hiệp định Bali đánh dấu sự phát triển."
       ],
       "answer": 2,
+      "keywords": ["Căn cứ kế hoạch", "cơ sở pháp lí"],
+      "recap": "Kế hoạch dựa vào mục tiêu để xác định việc cần làm và dựa vào Hiến chương để có căn cứ pháp lí. Đề cho phép cả hai cách hiểu.",
       "explanation": "Hiến chương ASEAN là cơ sở pháp lý. Xét theo nghĩa lập kế hoạch, các mục tiêu xây dựng Cộng đồng cũng là căn cứ để các nước xác định các bước triển khai cụ thể.",
       "accepted": [
         1,
@@ -2365,6 +2695,8 @@ window.QUIZ_TOPICS.push({
         "Hội nghị hoà bình Campuchia, mở ra chương mới ASEAN."
       ],
       "answer": 0,
+      "keywords": ["Mục tiêu xây dựng", "hội nghị", "lộ trình"],
+      "recap": "Mốc thông qua Lộ trình xây dựng Cộng đồng là Hội nghị cấp cao ASEAN lần thứ 14 năm 2009 tại Thái Lan.",
       "explanation": "Cách diễn đạt này phản ánh mục tiêu của Lộ trình xây dựng Cộng đồng ASEAN 2009–2015. Hội nghị cấp cao lần thứ 14 tại Thái Lan đã thông qua lộ trình đó.",
       "note": "Đề gốc hỏi tên văn kiện nhưng các phương án lại nêu hội nghị. Câu dẫn đã được chỉnh để khớp với phương án."
     },
@@ -2380,6 +2712,8 @@ window.QUIZ_TOPICS.push({
         "Mở rộng mục tiêu ASEAN về đối ngoại."
       ],
       "answer": 1,
+      "keywords": ["22-11 và 31-12", "năm 2015"],
+      "recap": "Tuyên bố Kuala Lumpur được ký ngày 22-11-2015. Cộng đồng ASEAN chính thức hình thành vào ngày 31-12 cùng năm.",
       "explanation": "Các nhà lãnh đạo ký Tuyên bố Kuala Lumpur ngày 22-11-2015. Tuyên bố ấn định ngày chính thức thành lập Cộng đồng ASEAN là 31-12-2015.",
       "note": "Đã phân biệt ngày ký tuyên bố và ngày chính thức thành lập Cộng đồng. Đề gốc gắn ngày 31-12 với Tuyên bố tại Cua-la Lăm-pơ."
     },
@@ -2395,6 +2729,8 @@ window.QUIZ_TOPICS.push({
         "Tuyên bố tại Băng Cốc 1967, thành lập tổ chức ASEAN."
       ],
       "answer": 0,
+      "keywords": ["Sau năm 2025", "chủ trương khởi động"],
+      "recap": "Hội nghị cấp cao lần thứ 37 tại Hà Nội năm 2020 khởi động việc xây dựng Tầm nhìn sau 2025. Tầm nhìn 2045 được thông qua năm 2025.",
       "explanation": "Tuyên bố Hà Nội tại Hội nghị cấp cao lần thứ 37 năm 2020 khởi động việc xây dựng Tầm nhìn sau 2025. Lãnh đạo ASEAN thông qua Tầm nhìn Cộng đồng ASEAN 2045 tại Kuala Lumpur năm 2025.",
       "note": "Đã làm rõ cụm “xây dựng tầm nhìn… được thông qua” để phân biệt chủ trương khởi động với sự kiện thông qua văn kiện hoàn chỉnh."
     },
@@ -2410,6 +2746,8 @@ window.QUIZ_TOPICS.push({
         "ASEAN có quan hệ rộng mở với các đối tác bên ngoài."
       ],
       "answer": 3,
+      "keywords": ["Không phải thách thức", "đối tác bên ngoài"],
+      "recap": "Quan hệ đối tác rộng mở tạo cơ hội tiếp cận nguồn lực và nâng vị thế ASEAN. Đề yêu cầu tìm yếu tố thuận lợi.",
       "explanation": "Quan hệ đối tác rộng mở tạo cơ hội hợp tác. Khác biệt về thể chế, chênh lệch phát triển và cạnh tranh xuất khẩu mới là những thách thức được liệt kê."
     },
     {
@@ -2424,6 +2762,8 @@ window.QUIZ_TOPICS.push({
         "Biến đổi khí hậu, ô nhiễm môi trường, loại dịch bệnh."
       ],
       "answer": 0,
+      "keywords": ["Triển vọng", "vị thế quốc tế"],
+      "recap": "Liên kết nội khối và mạng lưới đối tác tạo cơ hội để ASEAN nâng cao vị thế ở khu vực và trên thế giới.",
       "explanation": "Vai trò trong các diễn đàn khu vực và mạng lưới đối tác giúp ASEAN có triển vọng nâng cao vị thế. Cạnh tranh nước lớn, tranh chấp và biến đổi khí hậu là các thách thức."
     },
     {
@@ -2438,6 +2778,8 @@ window.QUIZ_TOPICS.push({
         "Sự khác biệt về bản sắc văn hóa."
       ],
       "answer": 2,
+      "keywords": ["Thách thức chính trị", "đồng thuận"],
+      "recap": "Khác biệt về thể chế và ưu tiên quốc gia có thể khiến các nước khó đạt lập trường chung trong một số vấn đề.",
       "explanation": "Các thành viên có thể chế và ưu tiên chính trị khác nhau, nên việc phối hợp chính sách và đạt đồng thuận có thể mất nhiều thời gian."
     },
     {
@@ -2452,6 +2794,8 @@ window.QUIZ_TOPICS.push({
         "Sự đa dạng về chế độ chính trị và bản sắc văn hóa."
       ],
       "answer": 2,
+      "keywords": ["Thách thức kinh tế", "khoảng cách"],
+      "recap": "Chênh lệch về thu nhập và trình độ phát triển gây khó khăn khi các nước cùng thực hiện cam kết kinh tế.",
       "explanation": "Chênh lệch thu nhập và trình độ phát triển giữa các thành viên gây khó khăn cho mục tiêu phát triển kinh tế đồng đều."
     },
     {
@@ -2466,6 +2810,8 @@ window.QUIZ_TOPICS.push({
         "Cộng đồng than thép ASEAN."
       ],
       "answer": 3,
+      "keywords": ["Không phải trụ cột", "đúng tổ chức"],
+      "recap": "Cộng đồng Than và Thép gắn với lịch sử liên kết châu Âu. Ba trụ cột ASEAN có tên viết tắt APSC, AEC và ASCC.",
       "explanation": "Ba trụ cột là Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC)."
     },
     {
@@ -2480,6 +2826,8 @@ window.QUIZ_TOPICS.push({
         "Tạo ra một khối phòng thủ chung của toàn khu vực."
       ],
       "answer": 0,
+      "keywords": ["APSC", "mục tiêu khu vực"],
+      "recap": "Đối thoại và giải quyết hòa bình các bất đồng giúp tạo môi trường hòa bình, an ninh và ổn định ở Đông Nam Á.",
       "explanation": "APSC thúc đẩy đối thoại, ngăn ngừa xung đột và giải quyết bất đồng bằng biện pháp hòa bình nhằm xây dựng môi trường an ninh ổn định."
     },
     {
@@ -2494,6 +2842,8 @@ window.QUIZ_TOPICS.push({
         "bình đẳng xã hội và các quyền cơ bản của các nước."
       ],
       "answer": 1,
+      "keywords": ["APSC", "mức độ hợp tác"],
+      "recap": "APSC phát triển hợp tác chính trị và an ninh sâu hơn thông qua xây dựng lòng tin, đối thoại và phối hợp giữa các thành viên.",
       "explanation": "APSC kế thừa hợp tác chính trị – an ninh đã có và đặt mục tiêu tổ chức sự hợp tác ấy chặt chẽ hơn, trên cơ sở các nguyên tắc chung của ASEAN."
     },
     {
@@ -2508,6 +2858,8 @@ window.QUIZ_TOPICS.push({
         "quan tâm đến hợp tác bên ngoài."
       ],
       "answer": 0,
+      "keywords": ["ASCC", "kế hoạch", "vấn đề xã hội"],
+      "recap": "Bảo đảm quyền và công bằng xã hội gắn với đời sống con người, an sinh và bảo vệ nhóm dễ bị tổn thương.",
       "explanation": "Kế hoạch tổng thể ASCC chú trọng quyền, công bằng xã hội, phúc lợi và bảo vệ người dân, nhất là các nhóm dễ bị tổn thương."
     }
   ]

@@ -15,6 +15,8 @@ window.QUIZ_TOPICS.push({
         "Tuyên ngôn Quốc tế Nhân quyền."
       ],
       "answer": 1,
+      "keywords": ["Xan Phran-xi-xcô", "50 nước", "1945"],
+      "recap": "Hội nghị thông qua Hiến chương Liên hợp quốc ngày 25-6 và ký ngày 26-6-1945. Văn kiện có hiệu lực ngày 24-10.",
       "explanation": "Hội nghị Xan Phran-xi-xcô thông qua Hiến chương ngày 25-6-1945. Đại diện các nước ký văn kiện này ngày 26-6."
     },
     {
@@ -29,6 +31,8 @@ window.QUIZ_TOPICS.push({
         "Pháp rút quân đội khỏi tất cả các nước thuộc địa."
       ],
       "answer": 1,
+      "keywords": ["Hòa hoãn Đông – Tây", "đầu thập niên 1970"],
+      "recap": "Mỹ và Liên Xô ký các thỏa thuận hạn chế vũ khí chiến lược năm 1972. Đây là dấu hiệu giảm đối đầu.",
       "explanation": "Mỹ và Liên Xô ký các thỏa thuận SALT I năm 1972, một dấu mốc của quá trình giảm căng thẳng Đông – Tây."
     },
     {
@@ -43,6 +47,8 @@ window.QUIZ_TOPICS.push({
         "Nhật Bản."
       ],
       "answer": 2,
+      "keywords": ["Đa cực", "kinh tế thứ hai", "2010"],
+      "recap": "Năm 2010, Trung Quốc vượt Nhật Bản về GDP danh nghĩa, đứng sau Mỹ.",
       "explanation": "Tính theo GDP danh nghĩa, Trung Quốc vượt Nhật Bản vào năm 2010 và đứng sau Mỹ."
     },
     {
@@ -57,6 +63,8 @@ window.QUIZ_TOPICS.push({
         "Khắc phục hậu quả chiến tranh thế giới."
       ],
       "answer": 0,
+      "keywords": ["Liên hợp quốc", "mục tiêu", "1945"],
+      "recap": "Điều 1 Hiến chương đặt việc duy trì hòa bình và an ninh quốc tế lên hàng đầu.",
       "explanation": "Điều 1 khoản 1 của Hiến chương đặt việc duy trì hòa bình và an ninh quốc tế ở vị trí đầu tiên."
     },
     {
@@ -71,6 +79,8 @@ window.QUIZ_TOPICS.push({
         "Tổ chức Hiệp ước Vác-sa-va."
       ],
       "answer": 2,
+      "keywords": ["Tổ chức quốc tế", "1945", "hòa bình"],
+      "recap": "Liên hợp quốc ra đời năm 1945 để giữ gìn hòa bình. NATO ra đời năm 1949, khối Vác-sa-va năm 1955.",
       "explanation": "Liên hợp quốc chính thức ra đời ngày 24-10-1945, khi Hiến chương có hiệu lực."
     },
     {
@@ -85,6 +95,8 @@ window.QUIZ_TOPICS.push({
         "Hội đồng tương trợ kinh tế."
       ],
       "answer": 0,
+      "keywords": ["1945", "quan hệ hữu nghị", "các dân tộc"],
+      "recap": "Điều 1 Hiến chương Liên hợp quốc nêu mục tiêu phát triển tình hữu nghị dựa trên bình đẳng và quyền dân tộc tự quyết.",
       "explanation": "Phát triển quan hệ hữu nghị giữa các dân tộc là mục tiêu nêu tại Điều 1 khoản 2 Hiến chương Liên hợp quốc."
     },
     {
@@ -99,6 +111,8 @@ window.QUIZ_TOPICS.push({
         "lấy phát triển kinh tế làm trung tâm."
       ],
       "answer": 3,
+      "keywords": ["Sau Chiến tranh lạnh", "chiến lược phát triển"],
+      "recap": "Nhiều nước chuyển trọng tâm sang phát triển kinh tế để nâng cao sức mạnh tổng hợp.",
       "explanation": "Sau khi thế đối đầu hai phe chấm dứt, nhiều nước ưu tiên phát triển kinh tế để tăng sức mạnh quốc gia."
     },
     {
@@ -113,6 +127,8 @@ window.QUIZ_TOPICS.push({
         "Đông Âu."
       ],
       "answer": 0,
+      "keywords": ["I-an-ta", "Mỹ", "phạm vi ảnh hưởng"],
+      "recap": "Theo cách phân chia trong bài học, Tây Âu thuộc phạm vi ảnh hưởng của Mỹ, Đông Âu thuộc Liên Xô.",
       "explanation": "Trong cục diện châu Âu sau chiến tranh, Tây Âu thuộc phạm vi ảnh hưởng của Mỹ. Liên Xô có ảnh hưởng lớn ở Đông Âu."
     },
     {
@@ -127,6 +143,8 @@ window.QUIZ_TOPICS.push({
         "Đông Nam Á."
       ],
       "answer": 2,
+      "keywords": ["Đồng minh", "đóng quân", "bán đảo Triều Tiên"],
+      "recap": "Tháng 8-1945, hai bên lấy vĩ tuyến 38 làm ranh giới tiếp nhận quân Nhật đầu hàng. Mỹ ở phía nam, Liên Xô ở phía bắc.",
       "explanation": "Quân Mỹ tiếp nhận sự đầu hàng của quân Nhật ở phía nam vĩ tuyến 38 trên bán đảo Triều Tiên. Việc chọn vĩ tuyến này diễn ra tháng 8-1945, sau Hội nghị I-an-ta.",
       "note": "Câu gốc quy việc phân khu đóng quân ở Triều Tiên cho Hội nghị I-an-ta. Câu hỏi đã điều chỉnh mốc để phù hợp với thỏa thuận tháng 8-1945."
     },
@@ -142,6 +160,8 @@ window.QUIZ_TOPICS.push({
         "cạnh tranh, kiềm chế."
       ],
       "answer": 2,
+      "keywords": ["Sau Chiến tranh lạnh", "xu thế chủ đạo"],
+      "recap": "Hòa bình, ổn định và hợp tác là xu thế chủ đạo dù xung đột cục bộ vẫn xảy ra.",
       "explanation": "Giảm đối đầu tạo điều kiện cho hòa bình, ổn định và hợp tác trở thành xu thế chủ đạo."
     },
     {
@@ -156,6 +176,8 @@ window.QUIZ_TOPICS.push({
         "Bỉ và Mông Cổ."
       ],
       "answer": 2,
+      "keywords": ["Trung tâm mới nổi", "sức mạnh tổng hợp"],
+      "recap": "Trung Quốc và Ấn Độ gia tăng ảnh hưởng trên cả ba mặt kinh tế, chính trị và quân sự.",
       "explanation": "Trung Quốc và Ấn Độ đều mở rộng quy mô kinh tế và gia tăng ảnh hưởng chính trị, quân sự ở châu Á và trên thế giới."
     },
     {
@@ -170,6 +192,8 @@ window.QUIZ_TOPICS.push({
         "Tây Á"
       ],
       "answer": 1,
+      "keywords": ["I-an-ta", "Liên Xô", "châu Âu"],
+      "recap": "Đông Âu thuộc phạm vi ảnh hưởng của Liên Xô. Cặp đối chiếu cần nhớ là Mỹ và Tây Âu.",
       "explanation": "Quân đội Liên Xô tiến vào Đông Âu trong chiến tranh. Sau chiến tranh, Liên Xô có ảnh hưởng lớn tại khu vực này."
     },
     {
@@ -184,6 +208,8 @@ window.QUIZ_TOPICS.push({
         "Pháp."
       ],
       "answer": 1,
+      "keywords": ["I-an-ta", "2-1945", "nước tham dự"],
+      "recap": "Ba nước dự hội nghị là Liên Xô, Mỹ và Anh. Lãnh đạo Liên Xô khi ấy là Xtalin.",
       "explanation": "Stalin đại diện Liên Xô tại I-an-ta, cùng Roosevelt của Mỹ và Churchill của Anh."
     },
     {
@@ -198,6 +224,8 @@ window.QUIZ_TOPICS.push({
         "Xoá bỏ chế độ thực dân kiểu cũ."
       ],
       "answer": 1,
+      "keywords": ["Liên hợp quốc", "vai trò", "mục tiêu"],
+      "recap": "Phòng ngừa xung đột và gìn giữ hòa bình đều phục vụ mục tiêu an ninh quốc tế.",
       "explanation": "Duy trì hòa bình và an ninh quốc tế là mục tiêu đầu tiên nêu trong Hiến chương. Liên hợp quốc cũng góp phần thúc đẩy phi thực dân hóa."
     },
     {
@@ -212,6 +240,8 @@ window.QUIZ_TOPICS.push({
         "Thái Lan."
       ],
       "answer": 0,
+      "keywords": ["Đa cực", "châu Á", "trung tâm quyền lực"],
+      "recap": "Trung Quốc vươn lên nhờ sức mạnh kinh tế và ảnh hưởng chính trị quốc tế. Chú ý giới hạn địa lí châu Á.",
       "explanation": "Trung Quốc là cường quốc ở châu Á có ảnh hưởng ngày càng lớn về kinh tế và chính trị trong xu thế đa cực."
     },
     {
@@ -226,6 +256,8 @@ window.QUIZ_TOPICS.push({
         "Nga và Mỹ."
       ],
       "answer": 1,
+      "keywords": ["Hai cực I-an-ta", "hai cường quốc"],
+      "recap": "Sau năm 1945, Mỹ và Liên Xô đứng đầu hai cực đối lập, chi phối nhiều quan hệ quốc tế.",
       "explanation": "Mỹ đứng đầu cực tư bản chủ nghĩa, còn Liên Xô đứng đầu cực xã hội chủ nghĩa."
     },
     {
@@ -240,6 +272,8 @@ window.QUIZ_TOPICS.push({
         "Đông Đức."
       ],
       "answer": 2,
+      "keywords": ["I-an-ta", "châu Âu", "ảnh hưởng của Mỹ"],
+      "recap": "Theo cách phân chia trong bài học, Tây Âu thuộc phạm vi ảnh hưởng của Mỹ, Đông Âu thuộc Liên Xô.",
       "explanation": "Tây Âu nằm trong phạm vi ảnh hưởng của Mỹ. Ba địa bàn còn lại thuộc phạm vi ảnh hưởng của Liên Xô."
     },
     {
@@ -254,6 +288,8 @@ window.QUIZ_TOPICS.push({
         "Độc tài."
       ],
       "answer": 0,
+      "keywords": ["Hai cực sụp đổ", "trật tự mới"],
+      "recap": "Nhiều trung tâm quyền lực cùng vươn lên tạo xu thế đa cực. Trật tự mới hình thành qua một quá trình.",
       "explanation": "Sự nổi lên của nhiều trung tâm quyền lực tạo thành xu thế đa cực sau khi Liên Xô tan rã."
     },
     {
@@ -268,6 +304,8 @@ window.QUIZ_TOPICS.push({
         "Tây Đức."
       ],
       "answer": 3,
+      "keywords": ["Mỹ", "đóng quân", "nước Đức"],
+      "recap": "Sau chiến tranh, Mỹ, Anh và Pháp kiểm soát các khu vực phía tây nước Đức. Liên Xô kiểm soát phía đông.",
       "explanation": "Sau khi Đức đầu hàng, Mỹ quản lý một vùng chiếm đóng ở miền tây nước Đức và một khu vực ở Tây Béc-lin."
     },
     {
@@ -282,6 +320,8 @@ window.QUIZ_TOPICS.push({
         "kinh tế."
       ],
       "answer": 3,
+      "keywords": ["Điều chỉnh chiến lược", "sau đối đầu"],
+      "recap": "Nhiều nước chuyển trọng tâm sang phát triển kinh tế để nâng cao sức mạnh tổng hợp.",
       "explanation": "Các nước ưu tiên kinh tế vì tiềm lực kinh tế là cơ sở quan trọng của sức mạnh tổng hợp quốc gia."
     },
     {
@@ -296,6 +336,8 @@ window.QUIZ_TOPICS.push({
         "Y tế."
       ],
       "answer": 2,
+      "keywords": ["Sau Chiến tranh lạnh", "lĩnh vực trung tâm"],
+      "recap": "Thương mại, đầu tư và cạnh tranh về năng lực sản xuất khiến kinh tế trở thành trọng tâm quan hệ quốc tế.",
       "explanation": "Hợp tác thương mại, đầu tư và cạnh tranh về thực lực kinh tế ngày càng giữ vị trí trung tâm trong quan hệ quốc tế."
     },
     {
@@ -310,6 +352,8 @@ window.QUIZ_TOPICS.push({
         "Nhật Bản."
       ],
       "answer": 0,
+      "keywords": ["Hội nghị I-an-ta", "ba cường quốc"],
+      "recap": "Tổng thống Roosevelt đại diện Mỹ, cùng Thủ tướng Churchill của Anh và lãnh đạo Liên Xô Xtalin.",
       "explanation": "Tổng thống Mỹ Franklin D. Roosevelt tham dự I-an-ta cùng lãnh đạo Anh và Liên Xô."
     },
     {
@@ -324,6 +368,8 @@ window.QUIZ_TOPICS.push({
         "đối đầu."
       ],
       "answer": 0,
+      "keywords": ["Xu thế phát triển", "sau Chiến tranh lạnh"],
+      "recap": "Toàn cầu hóa thể hiện ở sự gia tăng liên hệ và phụ thuộc lẫn nhau giữa các nền kinh tế.",
       "explanation": "Mở rộng giao thương, đầu tư và liên kết xuyên biên giới thể hiện xu thế toàn cầu hóa."
     },
     {
@@ -338,6 +384,8 @@ window.QUIZ_TOPICS.push({
         "Thỏa hiệp để ổn định toàn cầu."
       ],
       "answer": 1,
+      "keywords": ["Sau 1989", "quan hệ quốc tế"],
+      "recap": "Khi đối đầu hai phe giảm, nhiều nước ưu tiên đối thoại, thương lượng và hợp tác.",
       "explanation": "Các nước mở rộng thương lượng và hợp tác cùng có lợi khi đối đầu Đông – Tây giảm xuống."
     },
     {
@@ -352,6 +400,8 @@ window.QUIZ_TOPICS.push({
         "Mỹ."
       ],
       "answer": 3,
+      "keywords": ["I-an-ta", "Tây Âu", "cường quốc"],
+      "recap": "Theo cách phân chia trong bài học, Tây Âu thuộc phạm vi ảnh hưởng của Mỹ, Đông Âu thuộc Liên Xô.",
       "explanation": "Sau chiến tranh, Mỹ có ảnh hưởng lớn ở Tây Âu, thể hiện qua viện trợ kinh tế và các liên kết an ninh."
     },
     {
@@ -366,6 +416,8 @@ window.QUIZ_TOPICS.push({
         "chưa được hình thành."
       ],
       "answer": 0,
+      "keywords": ["1945 – đầu thập niên 1970", "giai đoạn"],
+      "recap": "Giai đoạn đầu là xác lập và phát triển trật tự hai cực. Từ đầu thập niên 1970, xu thế hòa hoãn làm trật tự này suy yếu dần.",
       "explanation": "Đây là giai đoạn hai cực được xác lập và phát triển, với sự ra đời của các khối kinh tế và quân sự đối lập."
     },
     {
@@ -380,6 +432,8 @@ window.QUIZ_TOPICS.push({
         "Bùng nổ và lan rộng."
       ],
       "answer": 1,
+      "keywords": ["Tháng 2-1945", "tiến trình chiến tranh"],
+      "recap": "Hội nghị họp trước khi Đức đầu hàng tháng 5 và Nhật đầu hàng tháng 8-1945. Chiến tranh lúc đó sắp kết thúc.",
       "explanation": "Tháng 2-1945, chiến thắng của Đồng minh đã đến gần. Đức đầu hàng vào tháng 5, Nhật Bản tuyên bố đầu hàng vào tháng 8."
     },
     {
@@ -394,6 +448,8 @@ window.QUIZ_TOPICS.push({
         "Hiến pháp."
       ],
       "answer": 0,
+      "keywords": ["Văn kiện", "mục tiêu", "nguyên tắc"],
+      "recap": "Hiến chương Liên hợp quốc quy định mục đích ở Điều 1 và các nguyên tắc ở Điều 2.",
       "explanation": "Chương I Hiến chương Liên hợp quốc quy định mục tiêu ở Điều 1 và các nguyên tắc ở Điều 2."
     },
     {
@@ -408,6 +464,8 @@ window.QUIZ_TOPICS.push({
         "Thành lập tổ chức Hội Quốc liên."
       ],
       "answer": 1,
+      "keywords": ["I-an-ta", "hòa bình sau chiến tranh"],
+      "recap": "Ba cường quốc nhất trí về việc thành lập Liên hợp quốc. Hội nghị Xan Phran-xi-xcô sau đó thông qua Hiến chương.",
       "explanation": "Ba nước thống nhất thúc đẩy thành lập Liên hợp quốc và triệu tập hội nghị quốc tế ở Xan Phran-xi-xcô."
     },
     {
@@ -422,6 +480,8 @@ window.QUIZ_TOPICS.push({
         "Mi-an-ma."
       ],
       "answer": 0,
+      "keywords": ["Sau 1991", "ý đồ đơn cực"],
+      "recap": "Mỹ muốn thiết lập trật tự do mình chi phối. Sự vươn lên của các trung tâm khác cản trở ý đồ ấy.",
       "explanation": "Sau khi Liên Xô tan rã, Mỹ tìm cách tận dụng ưu thế của siêu cường còn lại để xác lập vị trí chi phối thế giới."
     },
     {
@@ -436,6 +496,8 @@ window.QUIZ_TOPICS.push({
         "hạn chế quyền dân chủ nhân dân."
       ],
       "answer": 2,
+      "keywords": ["Sau 1989", "cách ứng xử"],
+      "recap": "Khi đối đầu hai phe giảm, nhiều nước ưu tiên đối thoại, thương lượng và hợp tác.",
       "explanation": "Nhiều quốc gia chuyển sang thương lượng để giải quyết bất đồng và duy trì môi trường phát triển."
     },
     {
@@ -450,6 +512,8 @@ window.QUIZ_TOPICS.push({
         "hòa hoãn Đông - Tây."
       ],
       "answer": 3,
+      "keywords": ["Đầu thập niên 1970", "dấu hiệu suy yếu"],
+      "recap": "Hòa hoãn Đông – Tây làm giảm đối đầu giữa hai cực. Dấu hiệu tiêu biểu là các cuộc gặp cấp cao Mỹ – Liên Xô.",
       "explanation": "Các cuộc gặp cấp cao và đàm phán hạn chế vũ khí giữa Mỹ với Liên Xô thể hiện xu thế hòa hoãn Đông – Tây."
     },
     {
@@ -464,6 +528,8 @@ window.QUIZ_TOPICS.push({
         "Định ước Hen-xin-ki."
       ],
       "answer": 1,
+      "keywords": ["1-1-1942", "26 nước", "văn kiện"],
+      "recap": "26 nước đồng minh ký Tuyên bố Liên hợp quốc năm 1942. Hiến chương được ký sau đó ba năm.",
       "explanation": "Ngày 1-1-1942, 26 nước ký Tuyên bố Liên hợp quốc, cam kết cùng chống phe Trục."
     },
     {
@@ -478,6 +544,8 @@ window.QUIZ_TOPICS.push({
         "Sức mạnh quân sự làm nền tảng."
       ],
       "answer": 2,
+      "keywords": ["Sau 1991", "xu thế thế giới"],
+      "recap": "Nhiều trung tâm quyền lực cùng vươn lên tạo xu thế đa cực. Trật tự mới hình thành qua một quá trình.",
       "explanation": "Sự gia tăng vai trò của nhiều nước và các trung tâm kinh tế, chính trị làm xuất hiện xu thế đa cực."
     },
     {
@@ -492,6 +560,8 @@ window.QUIZ_TOPICS.push({
         "Phân chia thế giới sau chiến tranh."
       ],
       "answer": 0,
+      "keywords": ["Mục đích thành lập", "Liên hợp quốc"],
+      "recap": "Điều 1 Hiến chương đặt việc duy trì hòa bình và an ninh quốc tế lên hàng đầu.",
       "explanation": "Các nước lập Liên hợp quốc để duy trì hòa bình và an ninh quốc tế, tránh lặp lại thảm họa chiến tranh thế giới."
     },
     {
@@ -506,6 +576,8 @@ window.QUIZ_TOPICS.push({
         "Mỹ."
       ],
       "answer": 3,
+      "keywords": ["1947", "phát động Chiến tranh lạnh"],
+      "recap": "Mỹ công bố Học thuyết Truman tháng 3-1947, mở đầu chính sách ngăn chặn ảnh hưởng của Liên Xô.",
       "explanation": "Theo cách phân kỳ của chương trình Lịch sử 12, thông điệp Truman tháng 3-1947 mở đầu chính sách Chiến tranh lạnh của Mỹ."
     },
     {
@@ -520,6 +592,8 @@ window.QUIZ_TOPICS.push({
         "đơn cực."
       ],
       "answer": 2,
+      "keywords": ["Sau Chiến tranh lạnh", "phân bố quyền lực"],
+      "recap": "Nhiều trung tâm quyền lực cùng vươn lên tạo xu thế đa cực. Trật tự mới hình thành qua một quá trình.",
       "explanation": "Sau khi thế đối đầu Mỹ – Liên Xô kết thúc, nhiều trung tâm quyền lực vươn lên, tạo nên xu thế đa cực."
     },
     {
@@ -534,6 +608,8 @@ window.QUIZ_TOPICS.push({
         "hai cực I-an-ta."
       ],
       "answer": 2,
+      "keywords": ["Nhiều trung tâm", "không bên nào áp đảo"],
+      "recap": "Đa cực nghĩa là có nhiều trung tâm quyền lực cùng tác động đến đời sống quốc tế.",
       "explanation": "Đặc trưng của trật tự đa cực là quyền lực phân bố giữa nhiều trung tâm có ảnh hưởng quốc tế."
     },
     {
@@ -548,6 +624,8 @@ window.QUIZ_TOPICS.push({
         "các nước phương Tây."
       ],
       "answer": 3,
+      "keywords": ["Đông Nam Á", "sau năm 1945", "phạm vi ảnh hưởng"],
+      "recap": "Theo sơ đồ phân vùng trong bài học, Đông Nam Á vẫn thuộc phạm vi ảnh hưởng của các nước phương Tây.",
       "explanation": "Theo cách khái quát của chương trình phổ thông về trật tự sau chiến tranh, Đông Nam Á thuộc phạm vi ảnh hưởng của các nước phương Tây."
     },
     {
@@ -562,6 +640,8 @@ window.QUIZ_TOPICS.push({
         "phân chia lại thuộc địa của các nước."
       ],
       "answer": 0,
+      "keywords": ["Đầu 1945", "Đồng minh", "vấn đề cấp bách"],
+      "recap": "Khi chiến tranh sắp kết thúc, Đồng minh phải bàn cách tổ chức thế giới sau chiến tranh và phân chia phạm vi ảnh hưởng.",
       "explanation": "Khi chiến tranh sắp kết thúc, Đồng minh phải bàn cách tổ chức thế giới hậu chiến, gồm cả cơ chế giữ gìn hòa bình."
     },
     {
@@ -576,6 +656,8 @@ window.QUIZ_TOPICS.push({
         "thúc đẩy thành lập các tổ chức độc quyền."
       ],
       "answer": 2,
+      "keywords": ["Liên hợp quốc", "mục tiêu chính"],
+      "recap": "Điều 1 Hiến chương đặt việc duy trì hòa bình và an ninh quốc tế lên hàng đầu.",
       "explanation": "Hiến chương giao cho Liên hợp quốc nhiệm vụ duy trì hòa bình, an ninh và góp phần giải quyết tranh chấp bằng biện pháp hòa bình."
     },
     {
@@ -590,6 +672,8 @@ window.QUIZ_TOPICS.push({
         "Mỹ, Anh, Pháp."
       ],
       "answer": 0,
+      "keywords": ["2-1945", "lãnh đạo tham dự"],
+      "recap": "Tổng thống Roosevelt đại diện Mỹ, cùng Thủ tướng Churchill của Anh và lãnh đạo Liên Xô Xtalin.",
       "explanation": "Ba lãnh đạo dự hội nghị là Stalin của Liên Xô, Churchill của Anh và Roosevelt của Mỹ."
     },
     {
@@ -604,6 +688,8 @@ window.QUIZ_TOPICS.push({
         "Vũ lực."
       ],
       "answer": 0,
+      "keywords": ["Điều 2", "tranh chấp quốc tế"],
+      "recap": "Điều 2 khoản 3 yêu cầu các thành viên giải quyết tranh chấp quốc tế bằng biện pháp hòa bình.",
       "explanation": "Điều 2 khoản 3 yêu cầu các thành viên giải quyết tranh chấp quốc tế bằng biện pháp hòa bình."
     },
     {
@@ -618,6 +704,8 @@ window.QUIZ_TOPICS.push({
         "Hà Lan."
       ],
       "answer": 0,
+      "keywords": ["Sau Chiến tranh lạnh", "trung tâm quyền lực"],
+      "recap": "Ấn Độ là một trung tâm đang lên ở châu Á, có tiềm lực kinh tế, công nghệ và ảnh hưởng chính trị.",
       "explanation": "Trong các trung tâm quyền lực thường được nêu trong chương trình Lịch sử 12 có Ấn Độ, với tiềm lực kinh tế, khoa học và quân sự ngày càng tăng."
     },
     {
@@ -632,6 +720,8 @@ window.QUIZ_TOPICS.push({
         "Công ước cấm vũ khí hóa học."
       ],
       "answer": 1,
+      "keywords": ["Liên hợp quốc", "văn kiện nền tảng"],
+      "recap": "Hiến chương Liên hợp quốc quy định mục đích ở Điều 1 và các nguyên tắc ở Điều 2.",
       "explanation": "Hiến chương năm 1945 là văn kiện thành lập, quy định mục tiêu, nguyên tắc và cơ cấu tổ chức của Liên hợp quốc."
     },
     {
@@ -646,6 +736,8 @@ window.QUIZ_TOPICS.push({
         "Liên Xô chính thức tan rã (1991)."
       ],
       "answer": 3,
+      "keywords": ["Sụp đổ hoàn toàn", "mốc kết thúc"],
+      "recap": "Năm 1989, hai bên tuyên bố chấm dứt Chiến tranh lạnh. Năm 1991, Liên Xô tan rã khiến trật tự hai cực sụp đổ hoàn toàn.",
       "explanation": "Sự tan rã của Liên Xô tháng 12-1991 làm mất một trong hai cực cấu thành trật tự I-an-ta."
     },
     {
@@ -660,6 +752,8 @@ window.QUIZ_TOPICS.push({
         "Văn hóa và giáo dục."
       ],
       "answer": 2,
+      "keywords": ["Sức mạnh tổng hợp", "nhân tố quyết định"],
+      "recap": "Kinh tế cung cấp nguồn lực, khoa học và công nghệ nâng năng suất. Đây là hai nền tảng sức mạnh quốc gia sau Chiến tranh lạnh.",
       "explanation": "Năng lực kinh tế và khoa học – công nghệ chi phối năng suất, nguồn lực và khả năng cạnh tranh của quốc gia."
     },
     {
@@ -674,6 +768,8 @@ window.QUIZ_TOPICS.push({
         "đa cực với nhiều trung tâm quyền lực."
       ],
       "answer": 3,
+      "keywords": ["Trật tự mới", "đang hình thành"],
+      "recap": "Nhiều trung tâm quyền lực cùng vươn lên tạo xu thế đa cực. Trật tự mới hình thành qua một quá trình.",
       "explanation": "Nhiều trung tâm quyền lực tham gia định hình quan hệ quốc tế sau khi trật tự hai cực sụp đổ."
     },
     {
@@ -688,6 +784,8 @@ window.QUIZ_TOPICS.push({
         "Thông điệp của Tổng thống Tơ-ru-man (3-1947)."
       ],
       "answer": 3,
+      "keywords": ["Khởi đầu", "đường lối đối ngoại Mỹ"],
+      "recap": "Mỹ công bố Học thuyết Truman tháng 3-1947, mở đầu chính sách ngăn chặn ảnh hưởng của Liên Xô.",
       "explanation": "Thông điệp của Tổng thống Truman ngày 12-3-1947 nêu chính sách viện trợ cho Hy Lạp và Thổ Nhĩ Kỳ, mở đầu chính sách ngăn chặn của Mỹ."
     },
     {
@@ -702,6 +800,8 @@ window.QUIZ_TOPICS.push({
         "Quốc tế hóa các vấn đề kinh tế, chính trị, xã hội."
       ],
       "answer": 2,
+      "keywords": ["Liên hợp quốc", "nguyên tắc hoạt động"],
+      "recap": "Điều 2 khoản 3 yêu cầu các thành viên giải quyết tranh chấp quốc tế bằng biện pháp hòa bình.",
       "explanation": "Giải quyết tranh chấp bằng biện pháp hòa bình là nguyên tắc ghi tại Điều 2 khoản 3 Hiến chương."
     },
     {
@@ -716,6 +816,8 @@ window.QUIZ_TOPICS.push({
         "Diễn đàn hợp tác Á - Âu."
       ],
       "answer": 0,
+      "keywords": ["Tổ chức", "đa cực", "châu Âu"],
+      "recap": "Liên minh châu Âu là trung tâm kinh tế và chính trị nhờ liên kết khu vực sâu rộng.",
       "explanation": "Liên minh châu Âu hội nhập kinh tế và chính trị, trở thành một trung tâm có ảnh hưởng trong quan hệ quốc tế."
     },
     {
@@ -730,6 +832,8 @@ window.QUIZ_TOPICS.push({
         "có nhiều chương trình hỗ trợ về vốn và nhân lực cho các nước phát triển"
       ],
       "answer": 0,
+      "keywords": ["Liên hợp quốc", "hòa bình", "công ước"],
+      "recap": "Liên hợp quốc thúc đẩy các điều ước về giải trừ quân bị và không phổ biến vũ khí hạt nhân nhằm giảm nguy cơ xung đột.",
       "explanation": "Trong khuôn khổ Liên hợp quốc, các nước xây dựng điều ước về không phổ biến và giải trừ vũ khí hạt nhân, góp phần hạn chế nguy cơ xung đột."
     },
     {
@@ -744,6 +848,8 @@ window.QUIZ_TOPICS.push({
         "chấm dứt hoàn toàn các cuộc chiến tranh và xung đột trên toàn cầu"
       ],
       "answer": 1,
+      "keywords": ["Thập niên 1970", "xói mòn hai cực"],
+      "recap": "Mỹ và Liên Xô ký các thỏa thuận hạn chế vũ khí chiến lược năm 1972. Đây là dấu hiệu giảm đối đầu.",
       "explanation": "Năm 1972, Liên Xô và Mỹ ký SALT I. Việc thương lượng hạn chế vũ khí cho thấy thế đối đầu giữa hai cực đã dịu đi."
     },
     {
@@ -758,6 +864,8 @@ window.QUIZ_TOPICS.push({
         "Văn hoá."
       ],
       "answer": 1,
+      "keywords": ["NATO 1949", "Vác-sa-va 1955", "lĩnh vực"],
+      "recap": "Hai liên minh quân sự đối lập là biểu hiện của Chiến tranh lạnh trên lĩnh vực quân sự.",
       "explanation": "NATO và Tổ chức Hiệp ước Vác-sa-va là hai liên minh quân sự thuộc hai phe đối lập."
     },
     {
@@ -772,6 +880,8 @@ window.QUIZ_TOPICS.push({
         "Cam-pu-chia."
       ],
       "answer": 2,
+      "keywords": ["Châu Á", "vị thế đang lên"],
+      "recap": "Ấn Độ là một trung tâm đang lên ở châu Á, có tiềm lực kinh tế, công nghệ và ảnh hưởng chính trị.",
       "explanation": "Ấn Độ là một trung tâm quyền lực đang lên nhờ tiềm lực kinh tế, khoa học, quân sự và vai trò ngoại giao."
     },
     {
@@ -786,6 +896,8 @@ window.QUIZ_TOPICS.push({
         "bình đẳng về quyền và nghĩa vụ của các thành viên."
       ],
       "answer": 2,
+      "keywords": ["Hiến chương", "Điều 2 khoản 4"],
+      "recap": "Các thành viên phải tránh đe dọa hoặc dùng vũ lực xâm phạm toàn vẹn lãnh thổ hay độc lập chính trị của quốc gia khác.",
       "explanation": "Điều 2 khoản 4 yêu cầu thành viên kiềm chế đe dọa hoặc sử dụng vũ lực trái với mục đích Liên hợp quốc. Khoản 1 quy định bình đẳng về chủ quyền. Điều 51 bảo lưu quyền tự vệ khi bị tấn công vũ trang.",
       "note": "Câu gốc hỏi chung về nguyên tắc cơ bản. Câu hỏi đã làm rõ phạm vi của Điều 2 khoản 4 Hiến chương."
     },
@@ -801,6 +913,8 @@ window.QUIZ_TOPICS.push({
         "đảm bảo quyền sống và sự bình đẳng cho phụ nữ và trẻ em."
       ],
       "answer": 0,
+      "keywords": ["Hiến chương", "mục tiêu hợp tác"],
+      "recap": "Điều 1 ghi nhận hợp tác quốc tế nhằm thúc đẩy sự tôn trọng các quyền con người và tự do cơ bản.",
       "explanation": "Điều 1 khoản 3 đặt mục tiêu hợp tác quốc tế để thúc đẩy việc tôn trọng quyền con người và các tự do cơ bản."
     },
     {
@@ -815,6 +929,8 @@ window.QUIZ_TOPICS.push({
         "Mỹ và Tây Âu."
       ],
       "answer": 0,
+      "keywords": ["Sau năm 1945", "hai bên đối lập"],
+      "recap": "Sau năm 1945, Mỹ và Liên Xô đứng đầu hai cực đối lập, chi phối nhiều quan hệ quốc tế.",
       "explanation": "Hai siêu cường đứng đầu hai cực là Liên Xô và Mỹ."
     },
     {
@@ -829,6 +945,8 @@ window.QUIZ_TOPICS.push({
         "Xan Phran-xi-xcô."
       ],
       "answer": 3,
+      "keywords": ["Hội nghị", "thông qua Hiến chương"],
+      "recap": "Hội nghị thông qua Hiến chương Liên hợp quốc ngày 25-6 và ký ngày 26-6-1945. Văn kiện có hiệu lực ngày 24-10.",
       "explanation": "Hội nghị Xan Phran-xi-xcô thông qua Hiến chương tháng 6-1945. Văn kiện có hiệu lực vào tháng 10 cùng năm."
     },
     {
@@ -843,6 +961,8 @@ window.QUIZ_TOPICS.push({
         "Công ước cấm vũ khí hóa học (1993)."
       ],
       "answer": 2,
+      "keywords": ["Mục đích", "văn kiện 1945"],
+      "recap": "Hiến chương Liên hợp quốc quy định mục đích ở Điều 1 và các nguyên tắc ở Điều 2.",
       "explanation": "Các mục đích của Liên hợp quốc được ghi trong Điều 1 của Hiến chương năm 1945."
     },
     {
@@ -857,6 +977,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy hợp tác quốc tế về kinh tế."
       ],
       "answer": 0,
+      "keywords": ["Nguyên tắc", "thành viên"],
+      "recap": "Điều 2 khoản 2 yêu cầu các thành viên thiện chí thực hiện nghĩa vụ đã cam kết theo Hiến chương.",
       "explanation": "Điều 2 khoản 2 yêu cầu các thành viên thiện chí thực hiện những nghĩa vụ đã cam kết theo Hiến chương."
     },
     {
@@ -871,6 +993,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy hợp tác quốc tế về kinh tế."
       ],
       "answer": 0,
+      "keywords": ["Nguyên tắc", "quốc gia thành viên"],
+      "recap": "Điều 2 bảo vệ toàn vẹn lãnh thổ và độc lập chính trị. Các phương án về phát triển, hòa bình mô tả mục tiêu chung.",
       "explanation": "Điều 2 khoản 4 bảo vệ toàn vẹn lãnh thổ và độc lập chính trị của quốc gia trước sự đe dọa hoặc sử dụng vũ lực."
     },
     {
@@ -885,6 +1009,8 @@ window.QUIZ_TOPICS.push({
         "Bỉ."
       ],
       "answer": 1,
+      "keywords": ["I-an-ta", "đại diện quốc gia"],
+      "recap": "Tổng thống Roosevelt đại diện Mỹ, cùng Thủ tướng Churchill của Anh và lãnh đạo Liên Xô Xtalin.",
       "explanation": "Tổng thống Mỹ Roosevelt dự hội nghị cùng Thủ tướng Anh Churchill và nhà lãnh đạo Liên Xô Stalin."
     },
     {
@@ -899,6 +1025,8 @@ window.QUIZ_TOPICS.push({
         "Nhật Bản."
       ],
       "answer": 1,
+      "keywords": ["Thành lập Liên hợp quốc", "vai trò nước lớn"],
+      "recap": "Mỹ tham gia chuẩn bị thành lập Liên hợp quốc và đăng cai hội nghị thông qua Hiến chương tại Xan Phran-xi-xcô.",
       "explanation": "Mỹ cùng các nước Đồng minh tham gia thiết kế tổ chức Liên hợp quốc và là nước chủ nhà của hội nghị thông qua Hiến chương."
     },
     {
@@ -913,6 +1041,8 @@ window.QUIZ_TOPICS.push({
         "Quốc tế hóa chiến tranh xâm lược."
       ],
       "answer": 1,
+      "keywords": ["Mục đích", "Liên hợp quốc", "hữu nghị"],
+      "recap": "Điều 1 Hiến chương Liên hợp quốc nêu mục tiêu phát triển tình hữu nghị dựa trên bình đẳng và quyền dân tộc tự quyết.",
       "explanation": "Điều 1 khoản 2 Hiến chương xác định mục tiêu phát triển quan hệ hữu nghị giữa các dân tộc.",
       "note": "Tài liệu gốc đánh số 7 lần thứ hai tại vị trí này."
     },
@@ -928,6 +1058,8 @@ window.QUIZ_TOPICS.push({
         "Tuyên bố Liên hợp quốc."
       ],
       "answer": 3,
+      "keywords": ["1-1-1942", "4 nước và 22 nước khác"],
+      "recap": "26 nước đồng minh ký Tuyên bố Liên hợp quốc năm 1942. Hiến chương được ký sau đó ba năm.",
       "explanation": "Tuyên bố Liên hợp quốc ngày 1-1-1942 ghi nhận cam kết chống phe Trục của 26 nước Đồng minh."
     },
     {
@@ -942,6 +1074,8 @@ window.QUIZ_TOPICS.push({
         "lấy phát triển chính trị làm trung tâm."
       ],
       "answer": 2,
+      "keywords": ["Sau Chiến tranh lạnh", "xu thế chính"],
+      "recap": "Đa cực nghĩa là có nhiều trung tâm quyền lực cùng tác động đến đời sống quốc tế.",
       "explanation": "Mỹ, Trung Quốc, EU và các trung tâm khác có ảnh hưởng ngày càng đa dạng, thể hiện xu thế đa cực."
     },
     {
@@ -956,6 +1090,8 @@ window.QUIZ_TOPICS.push({
         "ngăn chủ nghĩa cộng sản phát triển."
       ],
       "answer": 0,
+      "keywords": ["Hiến chương năm 1945", "mục tiêu"],
+      "recap": "Điều 1 Hiến chương đặt việc duy trì hòa bình và an ninh quốc tế lên hàng đầu.",
       "explanation": "Duy trì hòa bình và an ninh quốc tế là mục tiêu. Bình đẳng chủ quyền là nguyên tắc hoạt động."
     },
     {
@@ -970,6 +1106,8 @@ window.QUIZ_TOPICS.push({
         "Mỹ thiết lập thành công trật tự thế giới đơn cực."
       ],
       "answer": 2,
+      "keywords": ["Sụp đổ hai cực", "trung tâm kinh tế"],
+      "recap": "Nhật Bản và Tây Âu vươn lên thành các trung tâm kinh tế lớn, làm thay đổi tương quan sức mạnh giữa các nước.",
       "explanation": "Sự phát triển kinh tế của Nhật Bản và Tây Âu làm thay đổi tương quan lực lượng, hạn chế khả năng chi phối của hai siêu cường."
     },
     {
@@ -984,6 +1122,8 @@ window.QUIZ_TOPICS.push({
         "phát triển văn hoá là chủ đạo."
       ],
       "answer": 2,
+      "keywords": ["Sau Chiến tranh lạnh", "liên kết thế giới"],
+      "recap": "Toàn cầu hóa thể hiện ở sự gia tăng liên hệ và phụ thuộc lẫn nhau giữa các nền kinh tế.",
       "explanation": "Toàn cầu hóa thể hiện ở sự gia tăng trao đổi và phụ thuộc lẫn nhau giữa các nền kinh tế."
     },
     {
@@ -998,6 +1138,8 @@ window.QUIZ_TOPICS.push({
         "Liên Xô."
       ],
       "answer": 3,
+      "keywords": ["Thành lập Liên hợp quốc", "cường quốc"],
+      "recap": "Liên Xô là một trong ba nước dự I-an-ta và là thành viên sáng lập Liên hợp quốc.",
       "explanation": "Liên Xô tham gia các cuộc thương lượng xây dựng Liên hợp quốc và trở thành thành viên thường trực Hội đồng Bảo an."
     },
     {
@@ -1012,6 +1154,8 @@ window.QUIZ_TOPICS.push({
         "Sự phát triển của cách mạng khoa học - kĩ thuật."
       ],
       "answer": 3,
+      "keywords": ["Đầu thế kỉ XXI", "động lực đột phá"],
+      "recap": "Tiến bộ khoa học và kĩ thuật làm thay đổi sản xuất, năng lực cạnh tranh và tương quan sức mạnh quốc tế.",
       "explanation": "Các đột phá khoa học và công nghệ làm thay đổi năng suất, cách thức liên lạc và năng lực cạnh tranh của các nước."
     },
     {
@@ -1026,6 +1170,8 @@ window.QUIZ_TOPICS.push({
         "Nhật Bản vươn lên thành một cực đối đầu với Mỹ."
       ],
       "answer": 2,
+      "keywords": ["Nguyên nhân sụp đổ", "tương quan lực lượng"],
+      "recap": "Khi nhiều nước vươn lên, quyền lực thế giới bớt tập trung vào hai siêu cường Mỹ và Liên Xô.",
       "explanation": "Sự phát triển của các trung tâm quyền lực mới làm giảm ưu thế tương đối của Mỹ và Liên Xô."
     },
     {
@@ -1040,6 +1186,8 @@ window.QUIZ_TOPICS.push({
         "khôi phục nền kinh tế các nước Tây Âu."
       ],
       "answer": 1,
+      "keywords": ["I-an-ta", "nhiệm vụ cấp bách"],
+      "recap": "Đồng minh thống nhất mục tiêu đánh bại hoàn toàn phát xít Đức và chủ nghĩa quân phiệt Nhật Bản.",
       "explanation": "Ba cường quốc thống nhất đánh bại hoàn toàn phát xít Đức và quân phiệt Nhật để kết thúc chiến tranh."
     },
     {
@@ -1054,6 +1202,8 @@ window.QUIZ_TOPICS.push({
         "duy trì hòa bình, an ninh quốc tế."
       ],
       "answer": 0,
+      "keywords": ["Điều 2", "thành viên Liên hợp quốc"],
+      "recap": "Khoản 1 xác lập bình đẳng về chủ quyền giữa tất cả thành viên, dù tiềm lực thực tế khác nhau.",
       "explanation": "Điều 2 khoản 1 Hiến chương khẳng định nguyên tắc bình đẳng chủ quyền của tất cả các nước thành viên."
     },
     {
@@ -1068,6 +1218,8 @@ window.QUIZ_TOPICS.push({
         "Mỹ phát động Chiến tranh lạnh chống Liên Xô và chủ nghĩa xã hội."
       ],
       "answer": 0,
+      "keywords": ["Bối cảnh thành lập", "Đồng minh"],
+      "recap": "Hợp tác chống phát xít trong chiến tranh tạo tiền đề để các nước xây dựng một tổ chức bảo vệ hòa bình lâu dài.",
       "explanation": "Ý tưởng lập tổ chức quốc tế mới phát triển từ sự hợp tác của Đồng minh trong chiến tranh chống phát xít và nhu cầu giữ gìn hòa bình hậu chiến."
     },
     {
@@ -1082,6 +1234,8 @@ window.QUIZ_TOPICS.push({
         "Tổng thống Mỹ R. Ních-xơn sang thăm Liên Xô (1972)."
       ],
       "answer": 0,
+      "keywords": ["Chấm dứt hai cực", "sự kiện"],
+      "recap": "Năm 1989, hai bên tuyên bố chấm dứt Chiến tranh lạnh. Năm 1991, Liên Xô tan rã khiến trật tự hai cực sụp đổ hoàn toàn.",
       "explanation": "Khi Liên Xô tan rã năm 1991, trật tự được xây dựng quanh hai cực Liên Xô và Mỹ mất cơ sở tồn tại."
     },
     {
@@ -1096,6 +1250,8 @@ window.QUIZ_TOPICS.push({
         "Chủ nghĩa khủng bố đe dọa hòa bình thế giới."
       ],
       "answer": 2,
+      "keywords": ["Điều chỉnh quan hệ", "động lực hợp tác"],
+      "recap": "Các nước cần môi trường chính trị ổn định để tập trung nguồn lực cho phát triển kinh tế.",
       "explanation": "Môi trường chính trị ổn định tạo điều kiện để các nước đầu tư, giao thương và tập trung phát triển kinh tế."
     },
     {
@@ -1110,6 +1266,8 @@ window.QUIZ_TOPICS.push({
         "chưa có bản sắc văn hoá dân tộc."
       ],
       "answer": 0,
+      "keywords": ["Toàn cầu hóa", "nước đang phát triển", "thách thức"],
+      "recap": "Năng suất và trình độ sản xuất thấp khiến nhiều nước khó cạnh tranh khi thị trường mở cửa.",
       "explanation": "Năng suất và trình độ sản xuất thấp khiến các nền kinh tế đang phát triển gặp bất lợi khi cạnh tranh trên thị trường toàn cầu."
     },
     {
@@ -1124,6 +1282,8 @@ window.QUIZ_TOPICS.push({
         "Có cục diện ổn định để củng cố vị thế."
       ],
       "answer": 3,
+      "keywords": ["Mỹ và Liên Xô", "mục đích hòa hoãn"],
+      "recap": "Đối đầu kéo dài tốn nhiều nguồn lực. Hai nước cần môi trường ổn định để phục hồi và củng cố vị thế.",
       "explanation": "Giảm đối đầu và gánh nặng chạy đua vũ trang tạo điều kiện để mỗi nước tập trung nguồn lực củng cố vị thế."
     },
     {
@@ -1138,6 +1298,8 @@ window.QUIZ_TOPICS.push({
         "hướng hoà hoãn."
       ],
       "answer": 0,
+      "keywords": ["Quan hệ Xô – Mỹ", "sau 1945"],
+      "recap": "Khi kẻ thù chung bị đánh bại, khác biệt về mục tiêu và chiến lược đẩy hai nước từ đồng minh sang đối đầu.",
       "explanation": "Liên minh chống phát xít tan rã dần khi mục tiêu chiến lược và lợi ích của Mỹ, Liên Xô xung đột sau chiến tranh."
     },
     {
@@ -1152,6 +1314,8 @@ window.QUIZ_TOPICS.push({
         "đa cực."
       ],
       "answer": 3,
+      "keywords": ["Mỹ, Tây Âu, Nhật Bản", "Trung Quốc, Nga"],
+      "recap": "Đa cực nghĩa là có nhiều trung tâm quyền lực cùng tác động đến đời sống quốc tế.",
       "explanation": "Việc nhiều quốc gia và khu vực cùng gia tăng ảnh hưởng thể hiện xu thế phân bố quyền lực giữa nhiều trung tâm."
     },
     {
@@ -1166,6 +1330,8 @@ window.QUIZ_TOPICS.push({
         "xung đột vũ trang giữa Tây Âu và Đông Âu."
       ],
       "answer": 2,
+      "keywords": ["NATO", "Vác-sa-va", "nguyên nhân"],
+      "recap": "Chiến tranh lạnh thúc đẩy hai phe lập các liên minh quân sự đối lập. NATO ra đời trước khối Vác-sa-va sáu năm.",
       "explanation": "Đối đầu Đông – Tây trong Chiến tranh lạnh dẫn tới việc hai phe lần lượt thiết lập các liên minh quân sự."
     },
     {
@@ -1180,6 +1346,8 @@ window.QUIZ_TOPICS.push({
         "chi phối các hoạt động kinh tế thế giới."
       ],
       "answer": 0,
+      "keywords": ["G20", "năm 1999", "hợp tác toàn cầu"],
+      "recap": "G20 hình thành để phối hợp xử lí các vấn đề kinh tế và tài chính quốc tế, góp phần ổn định và phát triển kinh tế thế giới.",
       "explanation": "G20 hình thành năm 1999 để thúc đẩy phối hợp về kinh tế, tài chính quốc tế và góp phần ổn định, phát triển kinh tế thế giới.",
       "note": "Đề gốc gọi G20 là “nhóm 20 nền kinh tế lớn nhất thế giới”. G20 quy tụ nhiều nền kinh tế lớn và mới nổi. Tư cách thành viên không được xác định theo thứ hạng GDP."
     },
@@ -1195,6 +1363,8 @@ window.QUIZ_TOPICS.push({
         "Mỹ, Anh, Pháp."
       ],
       "answer": 0,
+      "keywords": ["Liên hợp quốc", "ba nước lớn"],
+      "recap": "Liên Xô, Mỹ, Anh giữ vai trò quan trọng trong quá trình chuẩn bị thành lập Liên hợp quốc, đặc biệt tại I-an-ta.",
       "explanation": "Liên Xô, Mỹ và Anh giữ vai trò quan trọng tại các hội nghị chuẩn bị thành lập Liên hợp quốc, trong đó có I-an-ta."
     },
     {
@@ -1209,6 +1379,8 @@ window.QUIZ_TOPICS.push({
         "Giải quyết các tranh chấp quốc tế bằng biện pháp hòa bình."
       ],
       "answer": 1,
+      "keywords": ["Không phải", "nguyên tắc", "Hiến chương"],
+      "recap": "Hợp tác kinh tế, văn hóa, xã hội thuộc mục đích ở Điều 1. Các nguyên tắc ứng xử nằm ở Điều 2.",
       "explanation": "Hợp tác quốc tế để giải quyết các vấn đề kinh tế, xã hội và văn hóa thuộc nhóm mục tiêu nêu tại Điều 1 Hiến chương."
     },
     {
@@ -1223,6 +1395,8 @@ window.QUIZ_TOPICS.push({
         "Thắng lợi của cách mạng Trung Quốc (1949)."
       ],
       "answer": 3,
+      "keywords": ["Bước đột phá sớm", "xói mòn hai cực"],
+      "recap": "Thắng lợi của cách mạng Trung Quốc năm 1949 làm thay đổi tương quan lực lượng và phá vỡ tính toán ban đầu về Trung Quốc.",
       "explanation": "Theo chương trình Lịch sử 12, thắng lợi của cách mạng Trung Quốc năm 1949 làm thay đổi tương quan lực lượng ở Đông Á, tạo bước đột phá vào khuôn khổ hai cực."
     },
     {
@@ -1237,6 +1411,8 @@ window.QUIZ_TOPICS.push({
         "Góp phần thúc đẩy quá trình phi thực dân hóa ở nhiều nơi trên thế giới."
       ],
       "answer": 0,
+      "keywords": ["Không có vai trò", "giới hạn của Liên hợp quốc"],
+      "recap": "Liên hợp quốc góp phần hòa giải và ngăn ngừa xung đột, nhưng đối đầu Đông – Tây và nhiều cuộc chiến cục bộ vẫn diễn ra.",
       "explanation": "Liên hợp quốc tham gia hòa giải và phòng ngừa xung đột. Đối đầu Đông – Tây vẫn diễn ra trong suốt Chiến tranh lạnh."
     },
     {
@@ -1251,6 +1427,8 @@ window.QUIZ_TOPICS.push({
         "Các nước điều chỉnh chiến lược tập trung phát triển kinh tế."
       ],
       "answer": 1,
+      "keywords": ["Không phản ánh", "ý đồ của Mỹ"],
+      "recap": "Mỹ muốn thiết lập trật tự do mình chi phối. Sự vươn lên của các trung tâm khác cản trở ý đồ ấy.",
       "explanation": "Sau Chiến tranh lạnh, Mỹ theo đuổi ưu thế đơn cực. Sự vươn lên của nhiều trung tâm khác mới thúc đẩy xu thế đa cực."
     },
     {
@@ -1265,6 +1443,8 @@ window.QUIZ_TOPICS.push({
         "Không can thiệp vào công việc nội bộ các nước."
       ],
       "answer": 0,
+      "keywords": ["Không phải nguyên tắc", "vai trò thực tế"],
+      "recap": "Làm trung gian hòa giải là hoạt động cụ thể. Nguyên tắc chi phối hoạt động ấy là giải quyết tranh chấp bằng biện pháp hòa bình.",
       "explanation": "Làm trung gian hòa giải là một hoạt động cụ thể mà Liên hợp quốc thực hiện để góp phần duy trì hòa bình."
     },
     {
@@ -1279,6 +1459,8 @@ window.QUIZ_TOPICS.push({
         "Chiến tranh lạnh chấm dứt ở châu Âu."
       ],
       "answer": 0,
+      "keywords": ["1945 – thập niên 1970", "đối chiếu mốc"],
+      "recap": "Khối Vác-sa-va ra đời năm 1955, trong giai đoạn hai cực phát triển. Những sự kiện cuối thập niên 1980 nằm ngoài khoảng hỏi.",
       "explanation": "Tổ chức Hiệp ước Vác-sa-va được thành lập năm 1955, nằm trong giai đoạn xác lập và phát triển của trật tự hai cực."
     },
     {
@@ -1293,6 +1475,8 @@ window.QUIZ_TOPICS.push({
         "Mỹ đã thiết lập được trật tự thế giới “đơn cực” và vai trò lãnh đạo thế giới."
       ],
       "answer": 0,
+      "keywords": ["Đầu thế kỉ XXI", "đa cực", "tương quan"],
+      "recap": "Sức mạnh tương đối của Mỹ giảm khi các trung tâm khác vươn lên. So sánh ở đây xét vị thế giữa các nước.",
       "explanation": "Khi các trung tâm khác vươn lên, tỷ trọng sức mạnh và khả năng chi phối của Mỹ suy giảm tương đối so với họ."
     },
     {
@@ -1307,6 +1491,8 @@ window.QUIZ_TOPICS.push({
         "Chấm dứt được mọi xung đột giữa các quốc gia."
       ],
       "answer": 0,
+      "keywords": ["Liên hợp quốc", "vai trò xã hội"],
+      "recap": "Bảo vệ quyền con người, phát triển văn hóa và xã hội là đóng góp thực tế. Thận trọng với các từ tuyệt đối như “mọi”, “hoàn toàn”.",
       "explanation": "Liên hợp quốc xây dựng các chuẩn mực nhân quyền và triển khai những chương trình về giáo dục, văn hóa, y tế và phát triển xã hội."
     },
     {
@@ -1321,6 +1507,8 @@ window.QUIZ_TOPICS.push({
         "các nước lớn chấm dứt hoàn toàn tình trạng cạnh tranh về kinh tế."
       ],
       "answer": 0,
+      "keywords": ["Hai cực", "khủng hoảng nội bộ"],
+      "recap": "Khủng hoảng ở Đông Âu và sự tan rã của Liên Xô làm mất một trong hai trụ cột của trật tự I-an-ta.",
       "explanation": "Sự sụp đổ của các chế độ xã hội chủ nghĩa ở Đông Âu và sự tan rã của Liên Xô làm mất cơ sở tồn tại của một cực."
     },
     {
@@ -1335,6 +1523,8 @@ window.QUIZ_TOPICS.push({
         "Làm suy yếu trật tự hai cực."
       ],
       "answer": 3,
+      "keywords": ["Hòa hoãn Đông – Tây", "hệ quả"],
+      "recap": "Giảm đối đầu làm trật tự hai cực suy yếu dần. Quá trình này kéo dài đến khi Liên Xô tan rã năm 1991.",
       "explanation": "Đàm phán và hòa hoãn làm giảm sự đối đầu vốn là đặc trưng của trật tự hai cực."
     },
     {
@@ -1349,6 +1539,8 @@ window.QUIZ_TOPICS.push({
         "Sự phát triển kinh tế là yếu tố quyết định để phát triển chính trị."
       ],
       "answer": 2,
+      "keywords": ["Trọng tâm kinh tế", "lí do"],
+      "recap": "Tiềm lực kinh tế tạo nguồn lực cho khoa học, quốc phòng và ngoại giao, từ đó nâng vị thế quốc gia.",
       "explanation": "Nguồn lực kinh tế hỗ trợ quốc phòng, khoa học và đối ngoại, qua đó giúp nâng cao vị thế quốc gia."
     },
     {
@@ -1363,6 +1555,8 @@ window.QUIZ_TOPICS.push({
         "hệ thống xã hội chủ nghĩa mở rộng toàn thế giới."
       ],
       "answer": 2,
+      "keywords": ["Cán cân thế giới", "nguyên nhân sụp đổ"],
+      "recap": "Nhật Bản và Tây Âu vươn lên thành các trung tâm kinh tế lớn, làm thay đổi tương quan sức mạnh giữa các nước.",
       "explanation": "Tây Âu, Nhật Bản và các nền kinh tế khác vươn lên làm thay đổi cán cân kinh tế, thu hẹp ưu thế tương đối của hai cực."
     },
     {
@@ -1377,6 +1571,8 @@ window.QUIZ_TOPICS.push({
         "Điều hoà các mối quan hệ."
       ],
       "answer": 1,
+      "keywords": ["Chương trình 2030", "thông qua năm 2015"],
+      "recap": "Giáo dục có chất lượng là mục tiêu số 4 trong 17 Mục tiêu phát triển bền vững của Liên hợp quốc.",
       "explanation": "Giáo dục có chất lượng là Mục tiêu phát triển bền vững số 4 trong Chương trình nghị sự 2030."
     },
     {
@@ -1391,6 +1587,8 @@ window.QUIZ_TOPICS.push({
         "Đối thoại, hợp tác."
       ],
       "answer": 3,
+      "keywords": ["Nguyện vọng các dân tộc", "sau Chiến tranh lạnh"],
+      "recap": "Khi đối đầu hai phe giảm, nhiều nước ưu tiên đối thoại, thương lượng và hợp tác.",
       "explanation": "Đối thoại và hợp tác giúp các nước giải quyết bất đồng bằng thương lượng và tạo điều kiện phát triển."
     },
     {
@@ -1405,6 +1603,8 @@ window.QUIZ_TOPICS.push({
         "Không can thiệp vào công việc nội bộ các nước."
       ],
       "answer": 1,
+      "keywords": ["Liên hợp quốc", "vai trò và nguyên tắc"],
+      "recap": "Bảo đảm quyền con người và phát triển văn hóa, xã hội là vai trò. Tôn trọng chủ quyền và không can thiệp là nguyên tắc.",
       "explanation": "Thông qua các công ước, tuyên ngôn và chương trình chuyên môn, Liên hợp quốc thúc đẩy nhân quyền, văn hóa và phát triển xã hội."
     },
     {
@@ -1419,6 +1619,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy phát triển văn hóa, xã hội."
       ],
       "answer": 0,
+      "keywords": ["Ngăn chiến tranh thế giới", "vai trò"],
+      "recap": "Ngăn nguy cơ một cuộc chiến tranh thế giới mới là đóng góp vào việc duy trì hòa bình và an ninh quốc tế.",
       "explanation": "Góp phần ngăn ngừa một cuộc chiến tranh thế giới mới thuộc nhiệm vụ duy trì hòa bình và an ninh quốc tế."
     },
     {
@@ -1433,6 +1635,8 @@ window.QUIZ_TOPICS.push({
         "Phân công nhiệm vụ giải giáp phát xít Nhật ở Đông Dương."
       ],
       "answer": 0,
+      "keywords": ["Quyết định I-an-ta", "không gian"],
+      "recap": "Các nước dự hội nghị thỏa thuận về đóng quân và phân chia phạm vi ảnh hưởng tại châu Âu và châu Á.",
       "explanation": "Các thỏa thuận tại I-an-ta cùng những thỏa thuận sau đó của Đồng minh định hình phạm vi ảnh hưởng của các cường quốc ở châu Âu và châu Á."
     },
     {
@@ -1447,6 +1651,8 @@ window.QUIZ_TOPICS.push({
         "Đối đầu diễn ra trên nhiều lĩnh vực."
       ],
       "answer": 3,
+      "keywords": ["1945 – đầu thập niên 1970", "biểu hiện hai cực"],
+      "recap": "Hai phe đối đầu trên các lĩnh vực chính trị, kinh tế, quân sự và tư tưởng. Hòa hoãn rõ dần từ đầu thập niên 1970.",
       "explanation": "Đối đầu giữa hai phe thể hiện trên các lĩnh vực chính trị, quân sự, kinh tế và ý thức hệ."
     },
     {
@@ -1461,6 +1667,8 @@ window.QUIZ_TOPICS.push({
         "Hòa bình, hợp tác trở thành xu thế chủ đạo."
       ],
       "answer": 3,
+      "keywords": ["Sau Chiến tranh lạnh", "đặc điểm nổi bật"],
+      "recap": "Hòa bình, ổn định và hợp tác là xu thế chủ đạo dù xung đột cục bộ vẫn xảy ra.",
       "explanation": "Nhiều nước ưu tiên hòa bình, hợp tác và phát triển sau khi tình trạng đối đầu kéo dài giữa hai phe chấm dứt."
     },
     {
@@ -1475,6 +1683,8 @@ window.QUIZ_TOPICS.push({
         "Giải phóng các dân tộc thuộc địa khỏi ách thực dân."
       ],
       "answer": 2,
+      "keywords": ["Đến năm 2030", "vấn đề toàn cầu"],
+      "recap": "Hành động ứng phó biến đổi khí hậu là mục tiêu số 13 trong Chương trình nghị sự 2030 của Liên hợp quốc.",
       "explanation": "Ứng phó với biến đổi khí hậu là Mục tiêu phát triển bền vững số 13 của Liên hợp quốc."
     },
     {
@@ -1489,6 +1699,8 @@ window.QUIZ_TOPICS.push({
         "Thiết lập các khối kinh tế ở khu vực Đông Âu."
       ],
       "answer": 0,
+      "keywords": ["Mỹ", "1947", "mục tiêu đối đầu"],
+      "recap": "Mỹ phát động Chiến tranh lạnh nhằm ngăn chặn ảnh hưởng của Liên Xô và các nước xã hội chủ nghĩa ở Đông Âu.",
       "explanation": "Trong bối cảnh năm 1947, Mỹ theo đuổi chính sách ngăn chặn ảnh hưởng của Liên Xô và sự phát triển của phe xã hội chủ nghĩa."
     },
     {
@@ -1503,6 +1715,8 @@ window.QUIZ_TOPICS.push({
         "Giải quyết bất đồng và mâu thuẫn bằng thương lượng hòa bình."
       ],
       "answer": 0,
+      "keywords": ["Không phản ánh", "đối thoại và hợp tác"],
+      "recap": "Liên minh quân sự lớn gợi sự đối đầu giữa các khối. Đối thoại nhấn mạnh thương lượng, cùng có lợi và đa phương hóa.",
       "explanation": "Việc lập các khối quân sự đối lập ở nhiều khu vực là nét nổi bật của thời kỳ đối đầu hai phe."
     },
     {
@@ -1517,6 +1731,8 @@ window.QUIZ_TOPICS.push({
         "Duy trì bền vững trật tự thế giới một cực."
       ],
       "answer": 2,
+      "keywords": ["Hiến chương", "mục tiêu hữu nghị"],
+      "recap": "Điều 1 Hiến chương Liên hợp quốc nêu mục tiêu phát triển tình hữu nghị dựa trên bình đẳng và quyền dân tộc tự quyết.",
       "explanation": "Phát triển quan hệ hữu nghị giữa các dân tộc là mục tiêu tại Điều 1 khoản 2 Hiến chương."
     },
     {
@@ -1531,6 +1747,8 @@ window.QUIZ_TOPICS.push({
         "Các liên minh quân sự xuất hiện ngày càng nhiều và ra sức chạy đua vũ trang."
       ],
       "answer": 2,
+      "keywords": ["Đa cực", "biểu hiện thực tế"],
+      "recap": "Nhiều trung tâm gia tăng ảnh hưởng cùng lúc trong kinh tế, chính trị, khoa học và các lĩnh vực khác.",
       "explanation": "Nhiều trung tâm cùng gia tăng ảnh hưởng kinh tế, chính trị và ngoại giao là dấu hiệu của xu thế đa cực."
     },
     {
@@ -1545,6 +1763,8 @@ window.QUIZ_TOPICS.push({
         "muốn có điều kiện thuận lợi để vươn lên xác lập vị thế quốc tế."
       ],
       "answer": 3,
+      "keywords": ["Cường quốc", "tránh xung đột", "lợi ích"],
+      "recap": "Các nước lớn cần môi trường thuận lợi để phát triển tiềm lực trong nước và nâng vị thế quốc tế.",
       "explanation": "Tránh xung đột trực tiếp giúp các cường quốc dành nguồn lực cho phát triển và củng cố vị thế quốc tế."
     },
     {
@@ -1559,6 +1779,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy quan hệ hữu nghị và hợp tác giữa các dân tộc."
       ],
       "answer": 0,
+      "keywords": ["Không đúng", "giới hạn đóng góp"],
+      "recap": "Liên hợp quốc góp phần giảm nguy cơ xung đột. Từ “xóa bỏ” trong phương án đòi hỏi kết quả tuyệt đối mà thực tế chưa đạt.",
       "explanation": "Liên hợp quốc góp phần giảm nguy cơ và hòa giải xung đột, nhưng nguy cơ xung đột quân sự vẫn tồn tại."
     },
     {
@@ -1573,6 +1795,8 @@ window.QUIZ_TOPICS.push({
         "Diễn đàn Hợp tác Kinh tế Á-Âu (ASEM) được thành lập."
       ],
       "answer": 2,
+      "keywords": ["Xác lập và phát triển", "hai cực", "mốc thời gian"],
+      "recap": "NATO thành lập năm 1949, thuộc giai đoạn hai cực phát triển. Thỏa thuận hạn chế vũ khí chiến lược năm 1972 gắn với hòa hoãn.",
       "explanation": "NATO thành lập năm 1949, trong giai đoạn xác lập và phát triển của trật tự hai cực."
     },
     {
@@ -1587,6 +1811,8 @@ window.QUIZ_TOPICS.push({
         "Liên minh châu Âu."
       ],
       "answer": 0,
+      "keywords": ["Quá trình hình thành", "trong chiến tranh"],
+      "recap": "Quá trình lập Liên hợp quốc bắt đầu trong chiến tranh. Hiến chương ký tháng 6-1945 và có hiệu lực ngày 24-10-1945.",
       "explanation": "Ý tưởng, thiết kế và Hiến chương Liên hợp quốc hình thành ngay trong Chiến tranh thế giới thứ hai. Tổ chức chính thức ra đời tháng 10-1945."
     },
     {
@@ -1601,6 +1827,8 @@ window.QUIZ_TOPICS.push({
         "Sự cạnh tranh gay gắt về ngành công nghiệp vũ trụ."
       ],
       "answer": 0,
+      "keywords": ["Mỹ và Liên Xô", "nguyên nhân đối đầu"],
+      "recap": "Khi kẻ thù chung bị đánh bại, khác biệt về mục tiêu và chiến lược đẩy hai nước từ đồng minh sang đối đầu.",
       "explanation": "Khác biệt về chế độ, lợi ích, mục tiêu và chiến lược sau chiến tranh khiến hai nước chuyển từ liên minh sang đối đầu."
     },
     {
@@ -1615,6 +1843,8 @@ window.QUIZ_TOPICS.push({
         "duy trì hòa bình và an ninh thế giới."
       ],
       "answer": 3,
+      "keywords": ["Mục tiêu nền tảng", "Liên hợp quốc"],
+      "recap": "Hòa bình và an ninh tạo điều kiện để các nước hợp tác phát triển, bảo vệ quyền con người và xây dựng quan hệ hữu nghị.",
       "explanation": "Hòa bình và an ninh quốc tế tạo điều kiện để các nước xây dựng quan hệ hữu nghị và hợp tác phát triển."
     },
     {
@@ -1629,6 +1859,8 @@ window.QUIZ_TOPICS.push({
         "Quá trình thiết lập và hoàn thiện diễn ra nhanh chóng"
       ],
       "answer": 2,
+      "keywords": ["Sau hai cực", "đặc điểm trật tự mới"],
+      "recap": "Khi sự ràng buộc theo phe suy giảm, các nước ưu tiên lợi ích quốc gia, dân tộc trong điều chỉnh chính sách đối ngoại.",
       "explanation": "Khi sự ràng buộc theo hai phe giảm, các nước có điều kiện điều chỉnh quan hệ đối ngoại theo lợi ích quốc gia, dân tộc."
     },
     {
@@ -1643,6 +1875,8 @@ window.QUIZ_TOPICS.push({
         "Ảnh hưởng của cuộc cách mạng công nghiệp lần thứ tư."
       ],
       "answer": 3,
+      "keywords": ["Không phải nguyên nhân", "kiểm tra niên đại"],
+      "recap": "Trật tự hai cực sụp đổ năm 1991. Cách mạng công nghiệp lần thứ tư thuộc giai đoạn sau mốc này.",
       "explanation": "Cách mạng công nghiệp lần thứ tư gắn với thời kỳ sau khi trật tự hai cực đã kết thúc năm 1991."
     },
     {
@@ -1657,6 +1891,8 @@ window.QUIZ_TOPICS.push({
         "Sự thất bại trong công cuộc cải tổ ở Liên Xô."
       ],
       "answer": 3,
+      "keywords": ["Nguyên nhân trực tiếp", "phía Liên Xô"],
+      "recap": "Cải tổ thất bại khiến khủng hoảng ở Liên Xô thêm nghiêm trọng. Liên Xô tan rã năm 1991 làm mất một cực.",
       "explanation": "Cải tổ thất bại làm khủng hoảng ở Liên Xô trầm trọng thêm. Sự tan rã của Liên Xô năm 1991 khiến một cực mất đi.",
       "note": "Câu gốc hỏi chung về nguyên nhân. Câu hỏi đã làm rõ phạm vi để phân biệt nguyên nhân trực tiếp với các nhân tố tác động lâu dài."
     },
@@ -1672,6 +1908,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy mối quan hệ hữu nghị hợp tác giữa các nước."
       ],
       "answer": 3,
+      "keywords": ["Mục tiêu thành lập", "hợp tác"],
+      "recap": "Điều 1 Hiến chương Liên hợp quốc nêu mục tiêu phát triển tình hữu nghị dựa trên bình đẳng và quyền dân tộc tự quyết.",
       "explanation": "Liên hợp quốc thúc đẩy quan hệ hữu nghị và hợp tác quốc tế theo Điều 1 Hiến chương."
     },
     {
@@ -1686,6 +1924,8 @@ window.QUIZ_TOPICS.push({
         "hợp tác, không cạnh tranh, không mâu thuẫn."
       ],
       "answer": 2,
+      "keywords": ["Quan hệ nước lớn", "xu thế chủ đạo"],
+      "recap": "Các cường quốc vừa cạnh tranh vừa hợp tác, ưu tiên đối thoại và thỏa hiệp để tránh xung đột trực tiếp.",
       "explanation": "Các cường quốc mở rộng đối thoại, thỏa hiệp và tránh xung đột trực tiếp, đồng thời vẫn cạnh tranh về lợi ích."
     },
     {
@@ -1700,6 +1940,8 @@ window.QUIZ_TOPICS.push({
         "Các trung tâm quyền lực ngày càng vươn lên khẳng định sức mạnh và tầm ảnh hưởng."
       ],
       "answer": 3,
+      "keywords": ["Đa cực", "biểu hiện", "trung tâm quyền lực"],
+      "recap": "Nhiều trung tâm gia tăng ảnh hưởng cùng lúc trong kinh tế, chính trị, khoa học và các lĩnh vực khác.",
       "explanation": "Khi nhiều trung tâm ngày càng có ảnh hưởng, quyền lực quốc tế được phân bố rộng hơn, thể hiện xu thế đa cực."
     },
     {
@@ -1714,6 +1956,8 @@ window.QUIZ_TOPICS.push({
         "hạn chế tình trạng chạy đua vũ trang giữa các cường quốc."
       ],
       "answer": 1,
+      "keywords": ["1948", "Tuyên ngôn Nhân quyền"],
+      "recap": "Ngày 10-12-1948, Đại hội đồng Liên hợp quốc thông qua Tuyên ngôn Quốc tế Nhân quyền, nêu các quyền và tự do cơ bản.",
       "explanation": "Tuyên ngôn Quốc tế Nhân quyền năm 1948 nêu các quyền và tự do cơ bản mà mọi người đều được hưởng."
     },
     {
@@ -1728,6 +1972,8 @@ window.QUIZ_TOPICS.push({
         "Chiến tranh thế giới thứ hai kết thúc."
       ],
       "answer": 1,
+      "keywords": ["Kinh tế là trọng điểm", "xác định thời kì"],
+      "recap": "Nhiều nước chuyển trọng tâm sang phát triển kinh tế để nâng cao sức mạnh tổng hợp.",
       "explanation": "Sau Chiến tranh lạnh, nhiều nước chuyển trọng tâm chiến lược sang nâng cao năng lực kinh tế và cạnh tranh quốc tế."
     },
     {
@@ -1742,6 +1988,8 @@ window.QUIZ_TOPICS.push({
         "Bảo đảm quyền con người, phát triển văn hóa."
       ],
       "answer": 0,
+      "keywords": ["Công ước quốc tế", "giải trừ quân bị"],
+      "recap": "Các công ước nhằm giảm nguy cơ chạy đua vũ trang và chiến tranh thể hiện vai trò bảo vệ hòa bình của Liên hợp quốc.",
       "explanation": "Các điều ước giải trừ quân bị giúp hạn chế chạy đua vũ trang và giảm nguy cơ chiến tranh."
     },
     {
@@ -1756,6 +2004,8 @@ window.QUIZ_TOPICS.push({
         "Ngăn ngừa nguy cơ nổ ra cuộc chiến tranh thế giới mới."
       ],
       "answer": 3,
+      "keywords": ["Mỹ – Liên Xô", "tránh xung đột trực tiếp"],
+      "recap": "Một cuộc đối đầu quân sự trực tiếp giữa hai siêu cường có thể châm ngòi cho chiến tranh thế giới mới.",
       "explanation": "Đối đầu quân sự trực tiếp giữa hai siêu cường hạt nhân có thể leo thang thành chiến tranh thế giới, gây hậu quả thảm khốc cho cả hai."
     },
     {
@@ -1770,6 +2020,8 @@ window.QUIZ_TOPICS.push({
         "Tổ chức Hiệp ước Vác-sa-va của Liên Xô và Đông Âu thành lập."
       ],
       "answer": 2,
+      "keywords": ["Thập niên 1970 – 1991", "suy yếu và sụp đổ"],
+      "recap": "Đông Âu biến động mạnh năm 1989, Liên Xô tan rã năm 1991. NATO và khối Vác-sa-va đều ra đời trước giai đoạn này.",
       "explanation": "Các chế độ xã hội chủ nghĩa ở Đông Âu lần lượt sụp đổ, sau đó Liên Xô tan rã vào tháng 12-1991."
     },
     {
@@ -1784,6 +2036,8 @@ window.QUIZ_TOPICS.push({
         "tăng cường các cuộc chạy đua vũ trang."
       ],
       "answer": 2,
+      "keywords": ["Sau đối đầu", "đến 2000", "hình thức cạnh tranh"],
+      "recap": "Cạnh tranh chuyển sang xây dựng sức mạnh tổng hợp, trong đó kinh tế và công nghệ giữ vai trò quan trọng.",
       "explanation": "Các cường quốc cạnh tranh bằng sức mạnh tổng hợp, trong đó kinh tế và khoa học – công nghệ giữ vai trò quan trọng."
     },
     {
@@ -1798,6 +2052,8 @@ window.QUIZ_TOPICS.push({
         "Xóa bỏ những mâu thuẫn đang tồn tại."
       ],
       "answer": 0,
+      "keywords": ["Điều chỉnh đối ngoại", "mục đích"],
+      "recap": "Các nước cần môi trường chính trị ổn định để tập trung nguồn lực cho phát triển kinh tế.",
       "explanation": "Đối thoại và hợp tác giúp duy trì môi trường ổn định cho quan hệ kinh tế và phát triển đất nước."
     },
     {
@@ -1812,6 +2068,8 @@ window.QUIZ_TOPICS.push({
         "Trật tự thế giới đơn cực do Mỹ chi phối."
       ],
       "answer": 2,
+      "keywords": ["Sau Chiến tranh thế giới thứ hai", "đặc điểm"],
+      "recap": "Mốc sau năm 1945 gắn với trật tự hai cực, hai phe đối lập. Mốc sau năm 1991 gắn với xu thế đa cực.",
       "explanation": "Nét nổi bật của trật tự hậu chiến là sự phân chia thành hai cực đối lập do Mỹ và Liên Xô đứng đầu."
     },
     {
@@ -1826,6 +2084,8 @@ window.QUIZ_TOPICS.push({
         "Đảm bảo các quyền cơ bản của con người."
       ],
       "answer": 0,
+      "keywords": ["Tư liệu 1960", "độc lập", "thuộc địa"],
+      "recap": "Cụm “trao trả độc lập” cho các nước và dân tộc thuộc địa trực tiếp chỉ vai trò thúc đẩy phi thực dân hóa.",
       "explanation": "Tư liệu nói trực tiếp đến trao trả độc lập cho các dân tộc thuộc địa, thể hiện vai trò của Liên hợp quốc trong quá trình phi thực dân hóa.",
       "passage": "“[Năm 1960] Đại hội đồng Liên hợp quốc đã thông qua bản Tuyên ngôn về thủ tiêu hoàn toàn chủ nghĩa thực dân, trao trả độc lập cho các quốc gia và dân tộc thuộc địa. Đó là một sự kiện chính trị quan trọng. Tuyên ngôn đã khẳng định các nước thực dân đã vi phạm nguyên tắc quan trọng nhất của pháp luật quốc tế; khẳng định rõ ràng cơ sở pháp lý quốc tế của cuộc đấu tranh giành độc lập dân tộc bị áp bức”.\n(Nguyễn Quốc Hùng, Nguyễn Hồng Quân, Liên hợp quốc và lực lượng giữ gìn hòa bình Liên hợp quốc, NXB Chính trị quốc gia, Hà Nội, 2008, tr.46)"
     },
@@ -1841,6 +2101,8 @@ window.QUIZ_TOPICS.push({
         "Sự đối đầu căng thẳng giữa hai phe tư bản chủ nghĩa và xã hội chủ nghĩa."
       ],
       "answer": 3,
+      "keywords": ["Trong Chiến tranh lạnh", "quan hệ quốc tế"],
+      "recap": "Đối đầu giữa phe tư bản chủ nghĩa và phe xã hội chủ nghĩa là đặc điểm nổi bật của giai đoạn này.",
       "explanation": "Mỹ và Liên Xô đứng đầu hai phe đối lập. Cạnh tranh chiến lược giữa hai phe chi phối quan hệ quốc tế thời kỳ này."
     },
     {
@@ -1855,6 +2117,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy các nước đối thoại, hợp tác cùng có lợi."
       ],
       "answer": 1,
+      "keywords": ["Không đúng", "hệ quả của sụp đổ"],
+      "recap": "Kết thúc đối đầu hai phe tạo điều kiện mở rộng quan hệ và thúc đẩy toàn cầu hóa. Chú ý phương án đảo chiều tác động.",
       "explanation": "Việc giảm các rào cản đối đầu giữa hai phe tạo thêm điều kiện cho giao lưu và liên kết quốc tế. Toàn cầu hóa tiếp tục phát triển."
     },
     {
@@ -1869,6 +2133,8 @@ window.QUIZ_TOPICS.push({
         "Bình đẳng về chủ quyền của tất cả các quốc gia thành viên."
       ],
       "answer": 3,
+      "keywords": ["Điều 2", "Hiến chương", "chủ quyền"],
+      "recap": "Bình đẳng chủ quyền thuộc Điều 2 khoản 1. Quyền tự quyết của các dân tộc được nêu ở Điều 1 khoản 2.",
       "explanation": "Bình đẳng chủ quyền của các thành viên được nêu tại Điều 2 khoản 1. Quyền tự quyết của các dân tộc được nêu tại Điều 1 khoản 2.",
       "note": "Phương án D trong đề gốc gộp quyền tự quyết của các dân tộc ở Điều 1 khoản 2 với nguyên tắc bình đẳng chủ quyền ở Điều 2 khoản 1. Phương án đã được hiệu đính để khớp với điều được hỏi."
     },
@@ -1884,6 +2150,8 @@ window.QUIZ_TOPICS.push({
         "ngăn chặn thành công việc phát triển vũ khí hạt nhân."
       ],
       "answer": 1,
+      "keywords": ["Liên hợp quốc", "đóng góp thực tế"],
+      "recap": "Liên hợp quốc hỗ trợ thương lượng và hòa giải nhiều tranh chấp. Cách diễn đạt “góp phần” phản ánh đúng phạm vi tác động.",
       "explanation": "Liên hợp quốc sử dụng hòa giải, hoạt động gìn giữ hòa bình và các biện pháp ngoại giao để góp phần giải quyết tranh chấp."
     },
     {
@@ -1898,6 +2166,8 @@ window.QUIZ_TOPICS.push({
         "Các nước điều chỉnh chiến lược phát triển tập trung vào ổn định chính trị."
       ],
       "answer": 2,
+      "keywords": ["Thay đổi quan hệ", "sau đối đầu"],
+      "recap": "Các nước lớn tăng đối thoại và hợp tác cùng có lợi trong khi vẫn cạnh tranh về lợi ích và ảnh hưởng.",
       "explanation": "Khi đối đầu Đông – Tây suy giảm, các cường quốc tăng cường đối thoại và hợp tác trên cơ sở lợi ích chung."
     },
     {
@@ -1912,6 +2182,8 @@ window.QUIZ_TOPICS.push({
         "Thiết lập trật tự thế giới mới."
       ],
       "answer": 1,
+      "keywords": ["Liên hợp quốc", "vai trò phát triển"],
+      "recap": "Hỗ trợ phát triển và hợp tác kinh tế là một vai trò của Liên hợp quốc. Can thiệp vào nội bộ trái với nguyên tắc chung.",
       "explanation": "Liên hợp quốc và các tổ chức trong hệ thống của mình hỗ trợ các nước hợp tác và phát triển kinh tế."
     },
     {
@@ -1926,6 +2198,8 @@ window.QUIZ_TOPICS.push({
         "Các vấn đề quốc tế được giải quyết nhanh chóng."
       ],
       "answer": 0,
+      "keywords": ["1945 – 2000", "tăng thành viên"],
+      "recap": "Làn sóng giải phóng dân tộc tạo ra nhiều quốc gia độc lập mới ở châu Á và châu Phi, mở rộng số thành viên Liên hợp quốc.",
       "explanation": "Làn sóng phi thực dân hóa sau năm 1945 tạo ra nhiều quốc gia độc lập. Nhiều nước trong số đó gia nhập Liên hợp quốc."
     },
     {
@@ -1940,6 +2214,8 @@ window.QUIZ_TOPICS.push({
         "vùng Đông Âu."
       ],
       "answer": 2,
+      "keywords": ["Không thuộc", "ảnh hưởng Liên Xô", "sau 1945"],
+      "recap": "Loại các vùng gắn với Liên Xô như Đông Đức, Đông Âu và phía bắc vĩ tuyến 38 ở Triều Tiên. Đề gốc in nhầm 18.",
       "explanation": "Theo cách khái quát của chương trình, Đông Nam Á, Nam Á và Tây Á thuộc phạm vi ảnh hưởng truyền thống của phương Tây. Ở Triều Tiên, quân Liên Xô tiếp nhận đầu hàng của quân Nhật phía bắc vĩ tuyến 38 theo thỏa thuận tháng 8-1945.",
       "note": "Đề gốc ghi “vĩ tuyến 18” ở phương án B. Vĩ tuyến đúng là 38. Việc phân khu ở Triều Tiên được thỏa thuận tháng 8-1945, sau Hội nghị I-an-ta."
     },
@@ -1955,6 +2231,8 @@ window.QUIZ_TOPICS.push({
         "Phong trào giải phóng dân tộc phát triển ở châu Á."
       ],
       "answer": 1,
+      "keywords": ["Sau Chiến tranh lạnh", "chi phối trật tự mới"],
+      "recap": "Thực lực kinh tế là một cơ sở quan trọng quyết định khả năng chi phối và vị trí của các cường quốc.",
       "explanation": "Thực lực kinh tế là một cơ sở quan trọng quyết định khả năng các cường quốc định hình trật tự thế giới."
     },
     {
@@ -1969,6 +2247,8 @@ window.QUIZ_TOPICS.push({
         "Thắng lợi của phong trào giải phóng dân tộc."
       ],
       "answer": 0,
+      "keywords": ["Không phải nguyên nhân", "hai cực sụp đổ"],
+      "recap": "Việc thành lập ASEAN năm 1967 thể hiện liên kết khu vực. Các nguyên nhân cần tìm gắn với tương quan giữa hai cực và các lực lượng khác.",
       "explanation": "Sự thành lập ASEAN năm 1967 là sự kiện hợp tác khu vực. Các nguyên nhân thường nêu gồm sự suy giảm sức mạnh hai cực, sự vươn lên của các trung tâm khác và phong trào giải phóng dân tộc."
     },
     {
@@ -1983,6 +2263,8 @@ window.QUIZ_TOPICS.push({
         "Tổ chức Hiệp ước Vác-sa-va ra đời (1955)."
       ],
       "answer": 0,
+      "keywords": ["1945 – đầu thập niên 1970", "xói mòn sớm"],
+      "recap": "Thắng lợi của cách mạng Trung Quốc năm 1949 làm thay đổi tương quan lực lượng và phá vỡ tính toán ban đầu về Trung Quốc.",
       "explanation": "Cách mạng Trung Quốc năm 1949 làm thay đổi tương quan lực lượng ở châu Á. Các sự kiện SEV, NATO và Vác-sa-va lại củng cố liên kết theo hai phe."
     },
     {
@@ -1997,6 +2279,8 @@ window.QUIZ_TOPICS.push({
         "Chương trình hành động"
       ],
       "answer": 0,
+      "keywords": ["Làm tròn nghĩa vụ", "Hiến chương"],
+      "recap": "Cụm “thành viên phải” nêu quy tắc ứng xử bắt buộc. Đây là nguyên tắc thiện chí thực hiện nghĩa vụ tại Điều 2 khoản 2.",
       "explanation": "Nội dung này tương ứng với nguyên tắc thiện chí thực hiện nghĩa vụ theo Hiến chương tại Điều 2 khoản 2."
     },
     {
@@ -2011,6 +2295,8 @@ window.QUIZ_TOPICS.push({
         "Thành lập Hiệp ước Bắc Đại Tây Dương."
       ],
       "answer": 2,
+      "keywords": ["Đầu thập niên 1970", "biểu hiện hòa hoãn"],
+      "recap": "Lãnh đạo Mỹ và Liên Xô gặp nhau ở cấp cao, tiêu biểu là hội nghị tại Moskva năm 1972. Hai bên vẫn còn cạnh tranh.",
       "explanation": "Các cuộc gặp cấp cao giữa Mỹ và Liên Xô, tiêu biểu là hội nghị tại Moskva năm 1972, thể hiện xu thế hòa hoãn."
     },
     {
@@ -2025,6 +2311,8 @@ window.QUIZ_TOPICS.push({
         "Liên Xô tham gia chiến tranh chống Nhật."
       ],
       "answer": 2,
+      "keywords": ["I-an-ta", "không thông qua", "trình tự"],
+      "recap": "Liên Xô cam kết tham chiến chống Nhật sau khi Đức đầu hàng. Từ “đồng thời” làm sai trình tự đã thỏa thuận.",
       "explanation": "I-an-ta thống nhất đánh bại Đức và Nhật. Liên Xô cam kết tham chiến chống Nhật sau khi Đức đầu hàng tại châu Âu, nên không có quyết định tiêu diệt hai nước đồng thời."
     },
     {
@@ -2039,6 +2327,8 @@ window.QUIZ_TOPICS.push({
         "Các quốc gia đều tập trung lấy phát triển quân sự làm trọng điểm."
       ],
       "answer": 3,
+      "keywords": ["Không phản ánh", "sau Chiến tranh lạnh"],
+      "recap": "Nhiều nước ưu tiên phát triển kinh tế. Phương án quy mọi quốc gia về trọng tâm quân sự đi ngược xu thế đó.",
       "explanation": "Nhiều nước ưu tiên phát triển kinh tế sau Chiến tranh lạnh. Nhận định tất cả đều lấy quân sự làm trọng điểm là sai."
     },
     {
@@ -2053,6 +2343,8 @@ window.QUIZ_TOPICS.push({
         "Hỗ trợ các nước về vốn, tri thức, kĩ thuật, nhân lực chất lượng cao."
       ],
       "answer": 0,
+      "keywords": ["Phát triển xã hội", "hoạt động cụ thể"],
+      "recap": "Xóa đói giảm nghèo trong các Mục tiêu phát triển thiên niên kỉ gắn trực tiếp với điều kiện sống và quyền con người.",
       "explanation": "Xóa bỏ tình trạng nghèo cùng cực và thiếu đói là một Mục tiêu Phát triển Thiên niên kỷ, gắn trực tiếp với đời sống và phát triển xã hội."
     },
     {
@@ -2067,6 +2359,8 @@ window.QUIZ_TOPICS.push({
         "Tạo điều kiện thuận lợi để Liên Xô và các nước Đông Âu vươn lên phát triển nền kinh tế."
       ],
       "answer": 1,
+      "keywords": ["Hai cực sụp đổ", "cường quốc mới nổi"],
+      "recap": "Khi hai cực không còn chi phối như trước, các trung tâm khác có thêm điều kiện gia tăng vị thế quốc tế.",
       "explanation": "Sự sụp đổ của trật tự hai cực tạo thêm không gian để các cường quốc mới nổi gia tăng ảnh hưởng."
     },
     {
@@ -2081,6 +2375,8 @@ window.QUIZ_TOPICS.push({
         "Góp phần hạn chế tầm ảnh hưởng của Nhật Bản."
       ],
       "answer": 1,
+      "keywords": ["Đa cực", "tác động tích cực"],
+      "recap": "Nhiều trung tâm có thể tạo thế cân bằng, góp phần củng cố hòa bình. Điều này không bảo đảm chấm dứt mọi xung đột.",
       "explanation": "Nhiều trung tâm quyền lực cùng tham gia thương lượng và xử lý các vấn đề chung có thể góp phần duy trì hòa bình, an ninh quốc tế."
     },
     {
@@ -2095,6 +2391,8 @@ window.QUIZ_TOPICS.push({
         "đưa Mỹ trở thành cường quốc duy nhất trên thế giới."
       ],
       "answer": 2,
+      "keywords": ["Năm 1991", "tác động tới nhiều nước"],
+      "recap": "Khi hai cực không còn chi phối như trước, các trung tâm khác có thêm điều kiện gia tăng vị thế quốc tế.",
       "explanation": "Khi không còn hai siêu cường cùng chi phối cục diện, nhiều quốc gia và trung tâm mới có điều kiện tăng vai trò quốc tế."
     },
     {
@@ -2109,6 +2407,8 @@ window.QUIZ_TOPICS.push({
         "Hòa bình và an ninh thế giới được bảo vệ ở mức cao nhất."
       ],
       "answer": 0,
+      "keywords": ["Kinh tế", "trọng điểm chiến lược"],
+      "recap": "Thương mại, đầu tư và cạnh tranh về năng lực sản xuất khiến kinh tế trở thành trọng tâm quan hệ quốc tế.",
       "explanation": "Kinh tế ngày càng là lĩnh vực hợp tác và cạnh tranh chủ yếu, đồng thời là cơ sở của sức mạnh tổng hợp quốc gia."
     },
     {
@@ -2123,6 +2423,8 @@ window.QUIZ_TOPICS.push({
         "Khôi phục lại các quyền lợi mà nước Nga bị mất sau Chiến tranh Nga - Nhật."
       ],
       "answer": 0,
+      "keywords": ["I-an-ta", "kết thúc chiến tranh", "tác động trực tiếp"],
+      "recap": "Đồng minh thống nhất mục tiêu đánh bại hoàn toàn phát xít Đức và chủ nghĩa quân phiệt Nhật Bản.",
       "explanation": "Mục tiêu chung đánh bại hoàn toàn Đức và Nhật trực tiếp định hướng nỗ lực quân sự kết thúc chiến tranh."
     },
     {
@@ -2137,6 +2439,8 @@ window.QUIZ_TOPICS.push({
         "Góp phần đảm bảo quyền con người."
       ],
       "answer": 3,
+      "keywords": ["Liên hợp quốc", "quyền con người"],
+      "recap": "Tuyên ngôn Quốc tế Nhân quyền năm 1948 minh họa vai trò bảo vệ quyền con người. Lưu ý mức độ “góp phần”.",
       "explanation": "Các văn kiện nhân quyền và hoạt động của Liên hợp quốc góp phần bảo vệ các quyền và tự do cơ bản."
     },
     {
@@ -2151,6 +2455,8 @@ window.QUIZ_TOPICS.push({
         "Tiến hành hợp tác giữa các nước trên nguyên tắc đồng thuận và tự quyết."
       ],
       "answer": 3,
+      "keywords": ["Không phải nguyên tắc", "Hiến chương"],
+      "recap": "Điều 2 nêu bình đẳng chủ quyền, thực hiện nghĩa vụ và giải quyết hòa bình. Đồng thuận là cách ASEAN thường ra quyết định.",
       "explanation": "Đồng thuận không phải nguyên tắc ra quyết định chung của toàn Liên hợp quốc. Hiến chương có quy định biểu quyết cho từng cơ quan."
     },
     {
@@ -2165,6 +2471,8 @@ window.QUIZ_TOPICS.push({
         "Quân Anh và quân Trung Hoa Dân quốc vào kiểm soát Đông Dương."
       ],
       "answer": 0,
+      "keywords": ["I-an-ta", "Việt Nam", "1945 – 1946"],
+      "recap": "Đông Nam Á còn thuộc phạm vi ảnh hưởng của phương Tây, tạo điều kiện cho thực dân Pháp trở lại, gây khó khăn cho Việt Nam.",
       "explanation": "Trong khuôn khổ trật tự hậu chiến, Đông Nam Á vẫn chịu ảnh hưởng của phương Tây, tạo điều kiện cho Pháp tìm cách khôi phục ách thuộc địa ở Đông Dương."
     },
     {
@@ -2179,6 +2487,8 @@ window.QUIZ_TOPICS.push({
         "Đa cực, đa phe trong đối ngoại quốc tế."
       ],
       "answer": 0,
+      "keywords": ["Nguyện vọng nhân dân", "xu thế chung"],
+      "recap": "Người dân các nước mong muốn hòa bình và ổn định để cùng phát triển. Đề hỏi nguyện vọng chung của các dân tộc.",
       "explanation": "Hòa bình và ổn định là điều kiện để các nước tập trung xây dựng đất nước và hợp tác phát triển."
     },
     {
@@ -2193,6 +2503,8 @@ window.QUIZ_TOPICS.push({
         "Sức mạnh quân sự của quốc gia với lực lượng quân sự hùng hậu."
       ],
       "answer": 1,
+      "keywords": ["Thiết lập trật tự mới", "nhân tố quyết định"],
+      "recap": "Vị thế một nước dựa vào sức mạnh tổng hợp, trong đó kinh tế là trụ cột. Chỉ tính tiềm lực quân sự sẽ thiếu căn cứ.",
       "explanation": "Sức mạnh tổng hợp quyết định khả năng chi phối của một quốc gia. Trong đó, kinh tế tạo nền tảng vật chất cho các lĩnh vực khác."
     },
     {
@@ -2207,6 +2519,8 @@ window.QUIZ_TOPICS.push({
         "Tiêu diệt tận gốc chủ nghĩa phát xít Đức và chủ nghĩa quân phiệt Nhật Bản."
       ],
       "answer": 3,
+      "keywords": ["I-an-ta", "quyết định về chiến tranh"],
+      "recap": "Đồng minh thống nhất mục tiêu đánh bại hoàn toàn phát xít Đức và chủ nghĩa quân phiệt Nhật Bản.",
       "explanation": "Đồng minh thống nhất đánh bại hoàn toàn phát xít Đức và quân phiệt Nhật, đồng thời bàn các vấn đề tổ chức thế giới hậu chiến."
     },
     {
@@ -2221,6 +2535,8 @@ window.QUIZ_TOPICS.push({
         "Chính trị - Đối ngoại - An ninh."
       ],
       "answer": 0,
+      "keywords": ["Sau Chiến tranh lạnh", "nền tảng sức mạnh"],
+      "recap": "Kinh tế cung cấp nguồn lực, khoa học và công nghệ nâng năng suất. Đây là hai nền tảng sức mạnh quốc gia sau Chiến tranh lạnh.",
       "explanation": "Tiềm lực kinh tế và khoa học – kỹ thuật quyết định lớn đến năng suất, khả năng đổi mới và vị thế của quốc gia."
     },
     {
@@ -2235,6 +2551,8 @@ window.QUIZ_TOPICS.push({
         "Liên Xô, Pháp, Mỹ đã khẳng định sức mạnh quân sự của mình trên toàn thế giới."
       ],
       "answer": 1,
+      "keywords": ["I-an-ta", "thỏa thuận sau đó", "khuôn khổ"],
+      "recap": "Các thỏa thuận về khu vực đóng quân và phạm vi ảnh hưởng đặt cơ sở cho sự phân chia thế giới thành hai cực.",
       "explanation": "Các thỏa thuận về khu vực đóng quân và phạm vi ảnh hưởng tạo cơ sở phân bố quyền lực sau chiến tranh."
     },
     {
@@ -2249,6 +2567,8 @@ window.QUIZ_TOPICS.push({
         "miễn phí y tế cho trẻ em."
       ],
       "answer": 1,
+      "keywords": ["17 mục tiêu", "Chương trình 2030"],
+      "recap": "Nước sạch và vệ sinh là mục tiêu số 6. Có thể đối chiếu với mục tiêu số 4 về giáo dục và số 13 về khí hậu.",
       "explanation": "Mục tiêu phát triển bền vững số 6 yêu cầu bảo đảm nước sạch và vệ sinh cho tất cả mọi người."
     },
     {
@@ -2263,6 +2583,8 @@ window.QUIZ_TOPICS.push({
         "Sự phát triển của cách mạng kĩ thuật."
       ],
       "answer": 2,
+      "keywords": ["Cuối thế kỉ XX", "Trung Quốc, Ấn Độ, EU"],
+      "recap": "Khi hai cực không còn chi phối như trước, các trung tâm khác có thêm điều kiện gia tăng vị thế quốc tế.",
       "explanation": "Sự sụp đổ của trật tự hai cực năm 1991 tạo điều kiện để các trung tâm khác tăng vai trò và ảnh hưởng quốc tế."
     },
     {
@@ -2277,6 +2599,8 @@ window.QUIZ_TOPICS.push({
         "Cục diện đối đầu hai cực, hai phe trở thành nguồn gốc của tình trạng Chiến tranh lạnh."
       ],
       "answer": 0,
+      "keywords": ["Trong Chiến tranh lạnh", "xác lập và xói mòn"],
+      "recap": "Trật tự hai cực đã có dấu hiệu xói mòn khi đang được xác lập. Ví dụ sớm là thắng lợi của cách mạng Trung Quốc năm 1949.",
       "explanation": "Ngay trong giai đoạn xác lập, thắng lợi của cách mạng Trung Quốc năm 1949 đã làm thay đổi tương quan lực lượng và góp phần làm xói mòn khuôn khổ hai cực."
     },
     {
@@ -2291,6 +2615,8 @@ window.QUIZ_TOPICS.push({
         "Thúc đẩy quan hệ hợp tác kinh tế, quân sự giữa các nước thành viên."
       ],
       "answer": 1,
+      "keywords": ["Liên hợp quốc", "vai trò hàng đầu"],
+      "recap": "Ngăn nguy cơ một cuộc chiến tranh thế giới mới là đóng góp vào việc duy trì hòa bình và an ninh quốc tế.",
       "explanation": "Hoạt động phòng ngừa, hòa giải và gìn giữ hòa bình của Liên hợp quốc góp phần ngăn nguy cơ xảy ra một cuộc chiến tranh thế giới mới."
     },
     {
@@ -2305,6 +2631,8 @@ window.QUIZ_TOPICS.push({
         "Sự thay đổi tương quan lực lượng giữa các cường quốc."
       ],
       "answer": 3,
+      "keywords": ["Tính tương đối", "trật tự thế giới"],
+      "recap": "Tương quan lực lượng giữa các cường quốc thay đổi theo thời gian, vì thế trật tự thế giới cũng có thể biến đổi.",
       "explanation": "Trật tự thế giới phản ánh tương quan sức mạnh giữa các cường quốc. Khi tương quan này thay đổi, trật tự hiện có cũng có thể biến đổi."
     },
     {
@@ -2319,6 +2647,8 @@ window.QUIZ_TOPICS.push({
         "Sự thay đổi tích cực trong quan hệ giữa Liên Xô và Mĩ."
       ],
       "answer": 3,
+      "keywords": ["Hòa hoãn Đông – Tây", "yếu tố quyết định"],
+      "recap": "Quan hệ Mỹ – Liên Xô cải thiện là yếu tố then chốt vì hai nước đứng đầu hai phe. Định ước Helsinki năm 1975 là một biểu hiện.",
       "explanation": "Quan hệ Xô – Mỹ cải thiện và hai bên tiến hành đàm phán cấp cao. Đây là chuyển biến trực tiếp trong quan hệ giữa hai nước đứng đầu hai cực."
     },
     {
@@ -2333,6 +2663,8 @@ window.QUIZ_TOPICS.push({
         "Mua được các bằng phát minh với giá rẻ."
       ],
       "answer": 2,
+      "keywords": ["Việt Nam", "thời cơ phát triển"],
+      "recap": "Mở rộng hợp tác giúp Việt Nam thu hút vốn đầu tư, tiếp nhận công nghệ và kinh nghiệm quản lí.",
       "explanation": "Hội nhập quốc tế mở ra cơ hội thu hút vốn đầu tư và tiếp nhận tiến bộ khoa học – công nghệ từ bên ngoài."
     },
     {
@@ -2347,6 +2679,8 @@ window.QUIZ_TOPICS.push({
         "Sự nhất trí của các nước thường trực Hội đồng bảo an."
       ],
       "answer": 0,
+      "keywords": ["Việt Nam", "Biển Đông", "nguyên tắc"],
+      "recap": "Nguyên tắc giải quyết tranh chấp bằng biện pháp hòa bình cho phép sử dụng đàm phán và các biện pháp pháp lí quốc tế.",
       "explanation": "Nguyên tắc giải quyết tranh chấp bằng biện pháp hòa bình cho phép sử dụng đàm phán, hòa giải hoặc các cơ chế tài phán phù hợp với luật quốc tế."
     },
     {
@@ -2361,6 +2695,8 @@ window.QUIZ_TOPICS.push({
         "Củng cố xu thế đa cực, nhiều trung tâm."
       ],
       "answer": 3,
+      "keywords": ["Trung tâm kinh tế", "tài chính", "tác động"],
+      "recap": "Nhiều trung tâm cùng có ảnh hưởng làm quyền lực phân tán hơn, góp phần củng cố xu thế đa cực.",
       "explanation": "Sự phát triển của nhiều trung tâm và tổ chức kinh tế, tài chính làm quyền lực phân bố giữa nhiều chủ thể hơn."
     },
     {
@@ -2375,6 +2711,8 @@ window.QUIZ_TOPICS.push({
         "Cuộc đấu tranh chống chế độ phân biệt chủng tộc ở châu Phi."
       ],
       "answer": 2,
+      "keywords": ["Sau Chiến tranh lạnh", "nhân tố hình thành"],
+      "recap": "Cạnh tranh về kinh tế, khoa học, ngoại giao và quốc phòng làm thay đổi tương quan lực lượng, qua đó tác động đến trật tự mới.",
       "explanation": "Cạnh tranh về sức mạnh tổng hợp làm thay đổi tương quan lực lượng giữa các cường quốc, từ đó tác động đến sự hình thành trật tự mới."
     },
     {
@@ -2389,6 +2727,8 @@ window.QUIZ_TOPICS.push({
         "Sự giải thể của tất cả các liên minh quân sự trên thế giới."
       ],
       "answer": 1,
+      "keywords": ["Sau hai cực", "nhân tố tác động"],
+      "recap": "Kết quả cải cách ở Trung Quốc ảnh hưởng tới tiềm lực của một nước lớn và tương quan quyền lực trên thế giới.",
       "explanation": "Kết quả cải cách ảnh hưởng đến tiềm lực và vị thế của Trung Quốc, qua đó tác động đến tương quan giữa các trung tâm quyền lực."
     },
     {
@@ -2403,6 +2743,8 @@ window.QUIZ_TOPICS.push({
         "Nước Mỹ đã suy yếu một cách nghiêm trọng từ đầu thế kỷ XX."
       ],
       "answer": 0,
+      "keywords": ["Mỹ", "ý đồ đơn cực", "trở ngại"],
+      "recap": "Sự vươn lên của các cường quốc khác như Đức, Nhật Bản và Nga hạn chế khả năng Mỹ chi phối toàn bộ thế giới.",
       "explanation": "Sự vươn lên của nhiều cường quốc làm phân tán quyền lực và hạn chế khả năng một nước chi phối hoàn toàn trật tự quốc tế."
     },
     {
@@ -2417,6 +2759,8 @@ window.QUIZ_TOPICS.push({
         "Mở ra chiều hướng giải quyết hòa bình các cuộc xung đột."
       ],
       "answer": 2,
+      "keywords": ["Không đúng", "ý đồ và kết quả"],
+      "recap": "Mỹ muốn thiết lập trật tự do mình chi phối. Sự vươn lên của các trung tâm khác cản trở ý đồ ấy.",
       "explanation": "Mỹ từng tìm cách xác lập vị trí bá chủ, song sự phát triển của nhiều trung tâm quyền lực thúc đẩy xu thế đa cực."
     },
     {
@@ -2431,6 +2775,8 @@ window.QUIZ_TOPICS.push({
         "Nhiều quốc gia có sự cân bằng về quyền lực tham gia xác lập trật tự."
       ],
       "answer": 1,
+      "keywords": ["Hình thành trật tự mới", "đặc điểm quá trình"],
+      "recap": "Nhiều lực lượng và lợi ích cùng tác động nên trật tự mới hình thành chậm, phức tạp và qua nhiều bước.",
       "explanation": "Không có một hội nghị duy nhất thiết lập trật tự hậu Chiến tranh lạnh. Quá trình này kéo dài và chịu tác động của nhiều nhân tố."
     },
     {
@@ -2445,6 +2791,8 @@ window.QUIZ_TOPICS.push({
         "Quá trình xây dựng chủ nghĩa xã hội ở Việt Nam không đạt kết quả."
       ],
       "answer": 2,
+      "keywords": ["Hai cực", "1945 – 1991", "Việt Nam"],
+      "recap": "Thế giới chia phe, chiến tranh và căng thẳng quốc tế khiến việc mở rộng quan hệ, hội nhập của Việt Nam gặp nhiều khó khăn.",
       "explanation": "Sự phân cực và đối đầu Đông – Tây gây nhiều trở ngại cho việc mở rộng quan hệ đối ngoại và hội nhập của Việt Nam."
     },
     {
@@ -2459,6 +2807,8 @@ window.QUIZ_TOPICS.push({
         "Hòa bình được củng cố bởi nguy cơ chiến tranh đã được loại bỏ."
       ],
       "answer": 0,
+      "keywords": ["Sau Chiến tranh lạnh", "thời kì chuyển tiếp"],
+      "recap": "Trật tự cũ tan rã trước khi trật tự mới định hình. Từ “quá độ” diễn tả giai đoạn chuyển tiếp này.",
       "explanation": "Sau khi trật tự hai cực chấm dứt, thế giới trải qua giai đoạn chuyển tiếp với tương quan quyền lực tiếp tục thay đổi."
     },
     {
@@ -2473,6 +2823,8 @@ window.QUIZ_TOPICS.push({
         "Các nước tư bản chủ nghĩa và xã hội chủ nghĩa xung đột gay gắt."
       ],
       "answer": 0,
+      "keywords": ["Sụp đổ năm 1991", "vị thế quốc gia"],
+      "recap": "Khi hai cực không còn chi phối như trước, các trung tâm khác có thêm điều kiện gia tăng vị thế quốc tế.",
       "explanation": "Một số cường quốc như Trung Quốc và Ấn Độ có thêm điều kiện phát huy ảnh hưởng khi thế giới chuyển dần theo xu thế đa cực."
     },
     {
@@ -2487,6 +2839,8 @@ window.QUIZ_TOPICS.push({
         "Thực lực kinh tế, chính trị, quân sự của các cường quốc."
       ],
       "answer": 1,
+      "keywords": ["Không phải nhân tố", "sau 1991"],
+      "recap": "Sau năm 1991, hệ thống xã hội chủ nghĩa thế giới đã tan rã. Cần loại nhận định cho rằng hệ thống này tiếp tục lớn mạnh.",
       "explanation": "Sau năm 1991, hệ thống xã hội chủ nghĩa theo mô hình hai phe đã tan rã. Vì vậy sự lớn mạnh của hệ thống ấy không thể là nhân tố hình thành trật tự mới."
     },
     {
@@ -2501,6 +2855,8 @@ window.QUIZ_TOPICS.push({
         "khép lại trật tự thế giới cũ và xác lập trật tự thế giới “hai cực” đối lập."
       ],
       "answer": 1,
+      "keywords": ["I-an-ta", "Pốt-xđam", "khuôn khổ mới"],
+      "recap": "Các thỏa thuận về khu vực đóng quân và phạm vi ảnh hưởng đặt cơ sở cho sự phân chia thế giới thành hai cực.",
       "explanation": "Việc xác định vùng đóng quân và phạm vi ảnh hưởng tạo cơ sở cụ thể để hình thành khuôn khổ quyền lực giữa các nước thắng trận."
     }
   ]
