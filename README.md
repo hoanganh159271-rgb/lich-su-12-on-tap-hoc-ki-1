@@ -1,13 +1,16 @@
 # Sử ký · Ôn tập Lịch sử 12
 
-Web ôn tập học kì I gồm 354 câu trắc nghiệm lấy từ hai chủ đề trong tài liệu ôn tập.
+[Ôn tập Lịch sử 12 học kì I](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/) có **769 câu trắc nghiệm**. Chọn một bài để làm tiếp từ câu chưa trả lời. Mỗi câu đều có từ khóa, kiến thức cần nhớ và lời giải.
 
-| Chủ đề | Số câu |
-| --- | ---: |
-| Thế giới trong và sau Chiến tranh lạnh | 178 |
-| ASEAN – Những chặng đường lịch sử | 176 |
+| Chủ đề | Số câu | Vào luyện tập |
+| --- | ---: | --- |
+| 1. Thế giới trong và sau Chiến tranh lạnh | 186 | [Từ đầu](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/1/1) · [Bổ sung 200–207](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/1/179) |
+| 2. ASEAN – Những chặng đường lịch sử | 188 | [Từ đầu](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/2/1) · [Bổ sung 193–204](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/2/177) |
+| 3. Lịch sử Việt Nam từ tháng Tám 1945 đến nay | 395 | [Bài 6](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/1) · [Bài 7](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/130) · [Bài 8](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/207) · [Bài 9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/333) |
 
-[Mở trang ôn tập](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/) hoặc mở tập tin `index.html` trên máy. Tiến độ và **Sổ câu sai** được lưu trong trình duyệt đang dùng.
+Chủ đề 3 có 129 câu về Cách mạng tháng Tám, 77 câu về kháng chiến chống Pháp, 126 câu về kháng chiến chống Mỹ và 63 câu về bảo vệ Tổ quốc sau tháng 4-1975. Mở [Tiến độ](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#ket-qua/3) để xem số câu đúng, sai và chưa làm của từng bài.
+
+Bạn cũng có thể mở `index.html` trên máy. Tiến độ và **Sổ câu sai** được lưu trong trình duyệt đang dùng. Các câu đã có vẫn ở vị trí cũ để giữ nguyên lịch sử làm bài.
 
 ## Làm bài trên điện thoại và máy tính
 
@@ -21,19 +24,23 @@ Web ôn tập học kì I gồm 354 câu trắc nghiệm lấy từ hai chủ đ
 
 ## Ôn theo từng câu
 
-- [Sổ từ khóa](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#tu-khoa) hỗ trợ tìm không dấu, lọc theo chủ đề, nhóm, số câu và khoảng số. Ví dụ, [ASEAN 78–127](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#tu-khoa/2?q=78-127) hiển thị 47 câu theo thứ tự đề. Chọn **Mở câu** để chuyển sang luyện tập.
+- [Sổ từ khóa](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#tu-khoa) hỗ trợ tìm không dấu, lọc theo chủ đề, nhóm, số câu và khoảng số. Ví dụ, [ASEAN 78–127](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#tu-khoa/2?q=78-127) hiển thị 47 câu theo thứ tự đề. Tìm [Bài 8 câu 67](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#tu-khoa?q=Bai+8+cau+67) để tra một câu cụ thể. Chọn **Mở câu** để chuyển sang luyện tập.
 - Các câu trùng số được phân biệt theo nhóm và vị trí. Dấu * ở danh sách đánh dấu số câu được in lần thứ hai trong cùng nhóm.
 
 ## Đáp án và đề gốc
 
-Hai lượt giải độc lập đã được so sánh theo thứ tự từng câu. Các cụm đánh số lại và số câu trùng trong tài liệu được giữ để tiện tra cứu. Câu đã hiệu đính có ghi chú sau khi trả lời. Với sáu câu ASEAN có nhiều phương án hợp lý, chọn bất kỳ phương án nào được nêu trong lời giải đều được tính đúng.
+Bản cập nhật bổ sung 415 câu từ tài liệu cuối kì I. Đáp án và lời giải được biên soạn để ôn tập. Những câu cần phân biệt giữa nhiều cách hiểu có ghi chú trong **Xem lời giải**. Một số câu có liên kết tới văn kiện, tư liệu lịch sử hoặc lời giải đối chiếu.
+
+- Giữ số câu của tài liệu, kể cả chỗ lặp và nhảy số. Bài 6 chuyển từ 25 sang 27. Câu 206 chủ đề 1 có ba lựa chọn.
+- Trong các câu có hiệu đính nội dung, xem ghi chú **Đề gốc** để đối chiếu. Ví dụ, [câu 32 Bài 8](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/238) làm rõ thuật ngữ về thành phần kinh tế. [Câu 33 Bài 9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/365) dùng [Điều 1 Luật Biển Việt Nam năm 2012](https://vanban.chinhphu.vn/?docid=163056&pageid=27160) để xác định văn bản nêu tên hai quần đảo.
+- Sáu câu ASEAN chấp nhận nhiều phương án. Các phương án được tính đúng đều hiển thị trong lời giải.
 
 Các nguồn đã dùng để đối chiếu những mốc và khái niệm dễ nhầm gồm [Hiến chương Liên hợp quốc](https://www.un.org/en/about-us/un-charter/full-text), [hồ sơ ngoại giao về bán đảo Triều Tiên năm 1945](https://history.state.gov/historicaldocuments/frus1945v06/d801), [Tuyên bố Kuala Lumpur về thành lập Cộng đồng ASEAN](https://asean.org/kuala-lumpur-declaration-on-the-establishment-of-the-asean-community/) và [thông báo kết nạp Timor-Leste của ASEAN](https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/).
 
 Có thể tra thêm [các mốc kết nạp thành viên ASEAN](https://asean.org/about-asean/), [Tuyên bố ZOPFAN năm 1971](https://asean.org/photoparent/zone-of-peace-freedom-and-neutrality-zopfan/), [Tuyên bố Hà Nội về tầm nhìn sau năm 2025](https://asean.org/ha-noi-declaration-on-the-asean-communitys-post-2025-vision/) và [các mục tiêu phát triển bền vững](https://sdgs.un.org/goals).
 
-## Xuất bản qua GitHub Pages
+## Kiểm tra dữ liệu
 
-Khi muốn xuất bản, mở **Settings → Pages → Deploy from a branch** và chọn **main → /(root) → Save**. Nếu tài khoản dùng GitHub Free, hãy chuyển kho sang Public trước khi bật Pages. [Hướng dẫn GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+Chạy `node tests/bank.cjs` ở thư mục gốc để kiểm tra số lượng, thứ tự và vị trí đáp án, tư liệu, liên kết và các trường dữ liệu của từng câu. Bộ kiểm tra giúp phát hiện lỗi nhập liệu khi cập nhật.
 
 Dữ liệu địa lý minh họa thuộc phạm vi công cộng của [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/). Phông Spectral được phân phối theo [SIL Open Font License](./fonts/OFL.txt).

@@ -425,3 +425,24 @@ body[data-readsize="xl"] { --title-size: clamp(1.85rem, 2.8vw, 2.48rem); --answe
   .question-block[data-space="micro"] .choices.brief { grid-template-columns: repeat(4,1fr); }
   .study-footer { padding-block: 1px max(1px,var(--bottom)); }
 }
+
+/* Phạm vi thống kê trùng với bài đang làm. */
+.group-status { margin-top:12px; display:flex; flex-wrap:wrap; gap:6px; min-height:32px; align-items:center; justify-content:space-between; font-size:.9rem; color:#445965; }
+.group-status .first-new { color:var(--accent); font-weight:600; display:inline-flex; align-items:center; gap:2px; min-height:36px; }
+.group-status .icon { width:16px; }
+.list-stats { margin:8px 0 12px; }
+.in-practice .reference { display:inline-flex; gap:8px; align-items:center; color:#0b635c; text-decoration:underline; text-underline-offset:3px; min-height:44px; font-size:.94em; }
+.sheet-content :is(p,span,a) { overflow-wrap:anywhere; }
+.index-body,.list-controls { min-width:0; }
+@media(max-width:440px) {
+  .study-toolbar .position-button { gap:5px; padding-inline:8px; }
+  .study-toolbar h1 { font-size:1.15rem; }
+  .in-practice main:has([data-space="micro"]) .study-toolbar:has(.compact-source) .position-button span { display:none; }
+  .in-practice main:has([data-space="micro"]) .study-toolbar .position-button { min-width:44px; }
+  .in-practice main:has([data-space="micro"]) .study-toolbar .compact-source { font-size:.91rem; }
+}
+@media(max-width:365px) {
+  .study-toolbar { gap:5px; }
+  .study-toolbar .position-button { font-size:.88rem; }
+  .in-practice .compact-source .icon { display:none; }
+}

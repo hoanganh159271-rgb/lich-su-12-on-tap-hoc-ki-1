@@ -2572,7 +2572,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Mục tiêu phát triển bền vững số 6 yêu cầu bảo đảm nước sạch và vệ sinh cho tất cả mọi người."
     },
     {
-      "number": 1,
+      "number": 182,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Từ cuối thế kỉ XX, yếu tố nào sau đây góp phần gia tăng sức mạnh tổng hợp và vị thế quốc tế của Trung Quốc, Ấn Độ và Liên minh châu Âu?",
@@ -2588,7 +2588,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Sự sụp đổ của trật tự hai cực năm 1991 tạo điều kiện để các trung tâm khác tăng vai trò và ảnh hưởng quốc tế."
     },
     {
-      "number": 2,
+      "number": 183,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Nhận định nào sau đây là đúng về quan hệ quốc tế trong thời kì Chiến tranh lạnh?",
@@ -2604,7 +2604,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Ngay trong giai đoạn xác lập, thắng lợi của cách mạng Trung Quốc năm 1949 đã làm thay đổi tương quan lực lượng và góp phần làm xói mòn khuôn khổ hai cực."
     },
     {
-      "number": 4,
+      "number": 184,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Vai trò quan trọng hàng đầu của tổ chức Liên hợp quốc đã thực hiện từ khi thành lập đến nay là gì?",
@@ -2620,7 +2620,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Hoạt động phòng ngừa, hòa giải và gìn giữ hòa bình của Liên hợp quốc góp phần ngăn nguy cơ xảy ra một cuộc chiến tranh thế giới mới."
     },
     {
-      "number": 5,
+      "number": 185,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Yếu tố nào dưới đây quy định trật tự thế giới chỉ mang tính tương đối?",
@@ -2636,7 +2636,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Trật tự thế giới phản ánh tương quan sức mạnh giữa các cường quốc. Khi tương quan này thay đổi, trật tự hiện có cũng có thể biến đổi."
     },
     {
-      "number": 6,
+      "number": 186,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Yếu tố quyết định dẫn tới sự xuất hiện xu thế hòa hoãn Đông - Tây trong quan hệ quốc tế từ đầu những năm 70 của thế kỷ XX?",
@@ -2652,7 +2652,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Quan hệ Xô – Mỹ cải thiện và hai bên tiến hành đàm phán cấp cao. Đây là chuyển biến trực tiếp trong quan hệ giữa hai nước đứng đầu hai cực."
     },
     {
-      "number": 7,
+      "number": 187,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Trong xu thế phát triển chung của thế giới hiện nay, thời cơ Việt Nam có thể tận dụng để xây dựng và phát triển đất nước là gì?",
@@ -2668,7 +2668,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Hội nhập quốc tế mở ra cơ hội thu hút vốn đầu tư và tiếp nhận tiến bộ khoa học – công nghệ từ bên ngoài."
     },
     {
-      "number": 8,
+      "number": 188,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Việt Nam có thể vận dụng nguyên tắc hoạt động nào của Liên hợp quốc để giải quyết vấn đề ở Biển Đông?",
@@ -2684,7 +2684,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Nguyên tắc giải quyết tranh chấp bằng biện pháp hòa bình cho phép sử dụng đàm phán, hòa giải hoặc các cơ chế tài phán phù hợp với luật quốc tế."
     },
     {
-      "number": 9,
+      "number": 189,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Nhận xét nào sau đây phản ánh đúng tác động của các trung tâm, các tổ chức kinh tế, tài chính quốc tế và khu vực tới quan hệ quốc tế sau Chiến tranh lạnh?",
@@ -2700,7 +2700,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Sự phát triển của nhiều trung tâm và tổ chức kinh tế, tài chính làm quyền lực phân bố giữa nhiều chủ thể hơn."
     },
     {
-      "number": 10,
+      "number": 190,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Nội dung nào sau đây là một trong những nhân tố tác động đến sự hình thành trật tự thế giới mới sau Chiến tranh lạnh?",
@@ -2716,7 +2716,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Cạnh tranh về sức mạnh tổng hợp làm thay đổi tương quan lực lượng giữa các cường quốc, từ đó tác động đến sự hình thành trật tự mới."
     },
     {
-      "number": 11,
+      "number": 191,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Nội dung nào sau đây là nhân tố ảnh hưởng tới sự hình thành trật tự thế giới mới sau khi Trật tự thế giới hai cực I-an-ta sụp đổ?",
@@ -2732,7 +2732,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Kết quả cải cách ảnh hưởng đến tiềm lực và vị thế của Trung Quốc, qua đó tác động đến tương quan giữa các trung tâm quyền lực."
     },
     {
-      "number": 12,
+      "number": 192,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Vì sao đến nay Mỹ vẫn không thể thực hiện ý đồ thiết lập trật tự thế giới \"đơn cực\"?",
@@ -2748,7 +2748,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Sự vươn lên của nhiều cường quốc làm phân tán quyền lực và hạn chế khả năng một nước chi phối hoàn toàn trật tự quốc tế."
     },
     {
-      "number": 13,
+      "number": 193,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Nội dung nào sau đây không phản ánh đúng tác động của sự sụp đổ Trật tự hai cực I-an-ta đối với tình hình thế giới?",
@@ -2764,7 +2764,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Mỹ từng tìm cách xác lập vị trí bá chủ, song sự phát triển của nhiều trung tâm quyền lực thúc đẩy xu thế đa cực."
     },
     {
-      "number": 14,
+      "number": 194,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Nhận xét nào đúng về sự hình thành trật tự thế giới sau Chiến tranh lạnh?",
@@ -2780,7 +2780,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Không có một hội nghị duy nhất thiết lập trật tự hậu Chiến tranh lạnh. Quá trình này kéo dài và chịu tác động của nhiều nhân tố."
     },
     {
-      "number": 15,
+      "number": 195,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Trật tự hai cực I-an-ta (1945 - 1991) có tác động nào sau đây đối với Việt Nam?",
@@ -2796,7 +2796,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Sự phân cực và đối đầu Đông – Tây gây nhiều trở ngại cho việc mở rộng quan hệ đối ngoại và hội nhập của Việt Nam."
     },
     {
-      "number": 17,
+      "number": 196,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Sau Chiến tranh lạnh, quan hệ quốc tế có đặc điểm nào sau đây?",
@@ -2812,7 +2812,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Sau khi trật tự hai cực chấm dứt, thế giới trải qua giai đoạn chuyển tiếp với tương quan quyền lực tiếp tục thay đổi."
     },
     {
-      "number": 18,
+      "number": 197,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Nội dung nào sau đây phản ánh đúng tác động của sự sụp đổ Trật tự thế giới hai cực I-an-ta (1991) đến các quốc gia trên thế giới?",
@@ -2828,7 +2828,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Một số cường quốc như Trung Quốc và Ấn Độ có thêm điều kiện phát huy ảnh hưởng khi thế giới chuyển dần theo xu thế đa cực."
     },
     {
-      "number": 24,
+      "number": 198,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Nội dung nào sau đây không phải là nhân tố tác động đến sự hình thành trật tự thế giới mới sau khi Chiến tranh lạnh chấm dứt?",
@@ -2844,7 +2844,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Sau năm 1991, hệ thống xã hội chủ nghĩa theo mô hình hai phe đã tan rã. Vì vậy sự lớn mạnh của hệ thống ấy không thể là nhân tố hình thành trật tự mới."
     },
     {
-      "number": 25,
+      "number": 199,
       "section": "Trắc nghiệm bổ sung",
       "type": "single",
       "prompt": "Những quyết định của Hội nghị I-an-ta cùng những thỏa thuận của Liên Xô, Mỹ, Anh ở Hội nghị Pốt-xđam (1945) đã trở thành khuôn khổ của một trật tự thế giới mới, vì",
@@ -2854,10 +2854,203 @@ window.QUIZ_TOPICS.push({
         "mở đầu quá trình giải thể của chủ nghĩa thực dân mới ở các nước thuộc địa.",
         "khép lại trật tự thế giới cũ và xác lập trật tự thế giới “hai cực” đối lập."
       ],
-      "answer": 1,
+      "answer": 3,
       "keywords": ["I-an-ta", "Pốt-xđam", "khuôn khổ mới"],
       "recap": "Các thỏa thuận về khu vực đóng quân và phạm vi ảnh hưởng đặt cơ sở cho sự phân chia thế giới thành hai cực.",
-      "explanation": "Việc xác định vùng đóng quân và phạm vi ảnh hưởng tạo cơ sở cụ thể để hình thành khuôn khổ quyền lực giữa các nước thắng trận."
+      "explanation": "D bao quát sự thay đổi của cả trật tự thế giới. Những thỏa thuận năm 1945 đặt nền móng cho hai cực do Mỹ và Liên Xô đứng đầu. B nói đến việc phân chia phạm vi ảnh hưởng, nhưng cụm “đã phân chia xong” dễ làm ta hiểu rằng mọi ranh giới đã được ấn định dứt điểm ngay năm 1945.",
+      "note": "Bản khoanh tay chọn B. Ở câu 180, phương án gần giống B là lựa chọn phù hợp nhất trong bốn ý của riêng câu đó. Ở câu 199 có thêm D nêu sự chuyển đổi trật tự. Lời giải đối chiếu chọn nội dung này ở vị trí B, tương ứng với D trong tài liệu.",
+      "source": ["Tuyensinh247 · Câu 720534, thứ tự lựa chọn khác đề", "https://tuyensinh247.com/bai-tap-720534.html"]
+    },
+    {
+      "number": 200,
+      "section": "Trắc nghiệm bổ sung",
+      "type": "single",
+      "prompt": "Đọc tư liệu và chọn một nhận định đúng.",
+      "options": [
+        "Đoạn tư liệu thể hiện mục tiêu hoạt động cơ bản của Liên hợp quốc là các quốc gia làm tròn nghĩa vụ đối với tổ chức này.",
+        "Đoạn tư liệu cho thấy một trong những nguyên tắc hoạt động của Liên hợp quốc là các quốc gia thành viên thực hiện những nghĩa vụ đảm nhận theo Hiến chương Liên hợp quốc.",
+        "Đoạn tư liệu là văn bản pháp lí giúp Liên hợp quốc ngăn chặn mọi xung đột giữa các thành viên từ khi tổ chức này thành lập.",
+        "Đoạn tư liệu trên khẳng định Việt Nam trở thành thành viên chính thức của Liên hợp quốc và đảm nhận vai trò thường trực hội đồng bảo an Liên hợp quốc"
+      ],
+      "answer": 1,
+      "keywords": [
+        "Điều 2",
+        "Hiến chương Liên hợp quốc"
+      ],
+      "recap": "Điều 2 nêu các nguyên tắc hoạt động. Điều 1 nêu mục đích của tổ chức.",
+      "explanation": "Cụm “làm tròn những nghĩa vụ” chỉ trách nhiệm của thành viên. Tư liệu không khẳng định mọi xung đột đều được ngăn chặn.",
+      "passage": "“Tất cả các quốc gia thành viên Liên hợp quốc đều phải làm tròn những nghĩa vụ mà họ phải đảm nhận theo Hiến chương này để được bảo đảm hưởng toàn bộ các quyền và ưu đãi do tư cách thành viên mà có: Tất cả các thành viên của Liên hợp quốc giải quyết các tranh chấp quốc tế của họ bằng biện pháp hoà bình, sao cho không tổn hại đến hoà bình, an ninh quốc tế và công lí\".\n(Trích: Điều 2, Hiến chương Liên hợp quốc, ngày 24-10-1945)",
+      "source": [
+        "Liên hợp quốc · Hiến chương",
+        "https://www.un.org/en/about-us/un-charter/full-text"
+      ]
+    },
+    {
+      "number": 201,
+      "section": "Trắc nghiệm bổ sung",
+      "type": "single",
+      "prompt": "Đọc tư liệu và chọn một nhận định không đúng.",
+      "options": [
+        "Liên hợp quốc đã đưa ra văn bản quan trọng nhằm thủ tiêu hệ thống thuộc địa của chủ nghĩa thực dân trên thế giới.",
+        "Bản Tuyên ngôn của Liên hợp quốc đã có tác động tiêu cực đến phong trào đấu tranh giải phóng ở các nước thuộc địa và phụ thuộc trên thế giới.",
+        "Tuyên ngôn về thủ tiêu hoàn toàn chủ nghĩa thực dân, trao trả độc lập cho các quốc gia và dân tộc thuộc địa. Đó là một sự kiện chính trị quan trọng.",
+        "Đây là một trong những văn bản quan trọng thể hiện vai trò và đóng góp của Liên hợp quốc vì sự tiến bộ của nhân loại."
+      ],
+      "answer": 1,
+      "keywords": [
+        "Năm 1960",
+        "Phi thực dân hóa"
+      ],
+      "recap": "Nghị quyết 1514 (XV) khẳng định quyền tự quyết và yêu cầu trao độc lập cho các nước và dân tộc thuộc địa.",
+      "explanation": "Đề hỏi nhận định sai. Việc xác lập cơ sở pháp lí quốc tế đã ủng hộ phong trào giải phóng dân tộc.",
+      "passage": "[Năm 1960] \"Đại hội đồng Liên hợp quốc đã thông qua bản Tuyên ngôn về thủ tiêu hoàn toàn chủ nghĩa thực dân, trao trả độc lập cho các quốc gia và dân tộc thuộc địa. Đó là một sự kiện chính trị quan trọng. Như thế, Tuyên ngôn đã khẳng định các nước thực dân đã vi phạm nguyên tắc quan trọng nhất của luật pháp quốc tế; khẳng định rõ ràng cơ sở pháp lí quốc tế của cuộc đấu tranh giành độc lập của các dân tộc bị áp bức\".\n(Nguyễn Quốc Hùng, Nguyễn Hồng Quân, Liên hợp quốc và Lực lượng gìn giữ hoà bình Liên hợp quốc, NXB Chính trị Quốc gia, Hà Nội, 2008, tr.46)",
+      "source": [
+        "Liên hợp quốc · Tuyên ngôn năm 1960",
+        "https://www.un.org/zh/events/decolonization50/pdf/Decolonization_brochure.pdf#page=6"
+      ]
+    },
+    {
+      "number": 202,
+      "section": "Trắc nghiệm bổ sung",
+      "type": "single",
+      "prompt": "Việt Nam đã vận dụng nguyên tắc nào sau đây của Hiến chương Liên hợp quốc để giải quyết vấn đề phức tạp ở Biển Đông hiện nay?",
+      "options": [
+        "Tôn trọng chủ quyền và quyền tự quyết của các nước lớn.",
+        "Chủ động thương lượng, nhân nhượng để bảo đảm hoà bình.",
+        "Không cần sự hỗ trợ của các tổ chức ở khu vực và quốc tế.",
+        "Giải quyết các tranh chấp quốc tế bằng biện pháp hoà bình."
+      ],
+      "answer": 3,
+      "keywords": [
+        "Điều 2",
+        "Hiến chương Liên hợp quốc"
+      ],
+      "recap": "Điều 2 nêu các nguyên tắc hoạt động. Điều 1 nêu mục đích của tổ chức.",
+      "explanation": "Thương lượng và các biện pháp hòa bình khác giúp giải quyết tranh chấp trên cơ sở luật pháp quốc tế. Không có yêu cầu phải nhân nhượng.",
+      "source": [
+        "Liên hợp quốc · Hiến chương",
+        "https://www.un.org/en/about-us/un-charter/full-text"
+      ]
+    },
+    {
+      "number": 203,
+      "section": "Trắc nghiệm bổ sung",
+      "type": "single",
+      "prompt": "Trong bối cảnh thế giới phân chia thành “hai cực”, “hai phe” (1945 – 1991), nguyên tắc hoạt động nào sau đây đang được xem là có ý nghĩa thực tiễn đối với Liên hợp quốc?",
+      "options": [
+        "Chung sống hoà bình và cần có sự nhất trí của 5 cường quốc.",
+        "Ra nghị quyết yêu cầu các nước dừng việc chạy đua vũ trang.",
+        "Không can thiệp vào công việc nội bộ của các cường quốc.",
+        "Bình đẳng chủ quyền và quyền tự quyết của các cường quốc."
+      ],
+      "answer": 0,
+      "keywords": [
+        "Điều 2",
+        "Hiến chương Liên hợp quốc"
+      ],
+      "recap": "Điều 2 nêu các nguyên tắc hoạt động. Điều 1 nêu mục đích của tổ chức.",
+      "explanation": "Trong thế đối đầu, sự nhất trí của các nước lớn giúp Hội đồng Bảo an thông qua quyết định thực chất. Theo Điều 27, phiếu chống của một ủy viên thường trực có thể ngăn quyết định đó.",
+      "note": "A là phương án sát nhất theo cách diễn đạt của đề. Quy tắc biểu quyết này áp dụng ở Hội đồng Bảo an cho vấn đề không thuộc thủ tục. Phiếu trắng của ủy viên thường trực không phải là phủ quyết.",
+      "source": [
+        "Liên hợp quốc · Hiến chương",
+        "https://www.un.org/en/about-us/un-charter/full-text"
+      ]
+    },
+    {
+      "number": 204,
+      "section": "Trắc nghiệm bổ sung",
+      "type": "single",
+      "prompt": "Đoạn tư liệu trên phản ánh vai trò của tổ chức Liên hợp quốc trên lĩnh vực nào sau đây?",
+      "options": [
+        "Thúc đẩy phát triển kinh tế, tài chính quốc tế.",
+        "Đảm bảo các quyền cơ bản của con người.",
+        "Thúc đẩy quá trình phi thực dân hóa trên thế giới.",
+        "Phát triển văn hóa, xã hội các nước thành viên."
+      ],
+      "answer": 2,
+      "keywords": [
+        "Năm 1960",
+        "Phi thực dân hóa"
+      ],
+      "recap": "Nghị quyết 1514 (XV) khẳng định quyền tự quyết và yêu cầu trao độc lập cho các nước và dân tộc thuộc địa.",
+      "explanation": "Dấu hiệu trực tiếp là “thủ tiêu hoàn toàn chủ nghĩa thực dân” và “trao trả độc lập”. Quyền con người là phạm vi rộng hơn.",
+      "passage": "“[Năm 1960] Đại hội đồng Liên hợp quốc đã thông qua bản Tuyên ngôn về thủ tiêu hoàn toàn chủ nghĩa thực dân, trao trả độc lập cho các quốc gia và dân tộc thuộc địa. Đó là một sự kiện chính trị quan trọng. Tuyên ngôn đã khẳng định các nước thực dân đã vi phạm nguyên tắc quan trọng nhất của pháp luật quốc tế; khẳng định rõ ràng cơ sở pháp lí quốc tế của cuộc đấu tranh giành độc lập dân tộc bị áp bức”.\n(Nguyễn Quốc Hùng, Nguyễn Hồng Quân, Liên hợp quốc và lực lượng giữ gìn hòa bình Liên hợp quốc NXB Chính trị quốc gia, Hà Nội, 2008, tr.46)",
+      "source": [
+        "Liên hợp quốc · Tuyên ngôn năm 1960",
+        "https://www.un.org/zh/events/decolonization50/pdf/Decolonization_brochure.pdf#page=6"
+      ]
+    },
+    {
+      "number": 205,
+      "section": "Trắc nghiệm bổ sung",
+      "type": "single",
+      "prompt": "Tuyên ngôn về thủ tiêu hoàn toàn chủ nghĩa thực dân là một trong những văn kiện quan trọng của Liên hợp quốc nhằm",
+      "options": [
+        "ngăn chặn nguy cơ chiến tranh thế giới mới.",
+        "xóa bỏ hoàn toàn vũ khí hóa học và hạt nhân.",
+        "duy trì nền hòa bình và an ninh thế giới.",
+        "phát triển văn hóa, xã hội các nước thành viên."
+      ],
+      "answer": 2,
+      "keywords": [
+        "Năm 1960",
+        "Phi thực dân hóa"
+      ],
+      "recap": "Nghị quyết 1514 (XV) khẳng định quyền tự quyết và yêu cầu trao độc lập cho các nước và dân tộc thuộc địa.",
+      "explanation": "Trong bốn lựa chọn, duy trì hòa bình và an ninh phù hợp nhất. Tuyên ngôn coi việc tiếp tục chế độ thuộc địa là mối đe dọa đối với hòa bình thế giới.",
+      "passage": "“Năm 1960, Đại hội đồng Liên hợp quốc đã thông qua bản Tuyên ngôn về thủ tiêu hoàn toàn chủ nghĩa thực dân, trao trả độc lập cho các quốc gia và dân tộc thuộc địa. Đó là một sự kiện chính trị quan trọng”.\n(Nguyễn Quốc Hùng, Nguyễn Hồng Quân, Liên hợp quốc và Lực lượng gìn giữ hòa bình Liên hợp quốc, NXB Chính trị quốc gia, Hà Nội, 2008, tr.46).",
+      "note": "Đề không có phương án nêu mục tiêu trực tiếp là phi thực dân hóa. C là mục tiêu chung phù hợp nhất trong các lựa chọn.",
+      "source": [
+        "Liên hợp quốc · Tuyên ngôn năm 1960",
+        "https://www.un.org/zh/events/decolonization50/pdf/Decolonization_brochure.pdf#page=6"
+      ]
+    },
+    {
+      "number": 206,
+      "section": "Trắc nghiệm bổ sung",
+      "type": "single",
+      "prompt": "Đoạn trích trên thuộc văn kiện nào sau đây?",
+      "options": [
+        "Điều 1 Hiến chương Liên hợp quốc.",
+        "Tuyên ngôn nhân quyền và dân quyền của Pháp 1789.",
+        "Tuyên ngôn Quốc tế Nhân quyền của Liên hợp quốc 1948."
+      ],
+      "answer": 2,
+      "keywords": [
+        "Quyền con người",
+        "Năm 1948"
+      ],
+      "recap": "Đại hội đồng Liên hợp quốc thông qua Tuyên ngôn Quốc tế Nhân quyền tại Paris. Điều 1 nói về tự do, bình đẳng, lí trí và lương tâm.",
+      "explanation": "Cụm “lí trí và lương tâm” và lời kêu gọi đối xử như anh em nằm trong Điều 1 Tuyên ngôn Quốc tế Nhân quyền, thông qua ngày 10-12-1948.",
+      "passage": "“Mọi người sinh ra đều được tự do và bình đẳng về nhân quyền và các quyền. Mọi người đều được tạo hóa ban cho lí trí và lương tâm và cần phải đối xử với nhau bằng tình anh em.”",
+      "note": "Cả hai bản tài liệu chỉ có ba phương án A, B, C.",
+      "source": [
+        "Liên hợp quốc · Tuyên ngôn Quốc tế Nhân quyền",
+        "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+      ]
+    },
+    {
+      "number": 207,
+      "section": "Trắc nghiệm bổ sung",
+      "type": "single",
+      "prompt": "Nhận xét nào sau đây về sự thành lập tổ chức Liên hợp quốc là không đúng?",
+      "options": [
+        "Phù hợp với khát vọng hòa bình chung của nhân dân thế giới.",
+        "Quá trình hình thành trải qua nhiều hội nghị quốc tế khác nhau.",
+        "Các cường quốc Đồng minh giữ vai trò chủ đạo trong việc thành lập.",
+        "Quá trình thành lập lâu dài và chịu ảnh hưởng của chiến tranh lạnh."
+      ],
+      "answer": 3,
+      "keywords": [
+        "Thành lập Liên hợp quốc",
+        "Năm 1945"
+      ],
+      "recap": "Hiến chương được kí ngày 26-6-1945 tại San Francisco và có hiệu lực ngày 24-10 cùng năm.",
+      "explanation": "Các nước Đồng minh đã chuẩn bị thành lập tổ chức ngay trong Chiến tranh thế giới thứ hai. Hiến chương có hiệu lực ngày 24-10-1945, trước khi Chiến tranh lạnh bùng nổ.",
+      "source": [
+        "Liên hợp quốc · Hiến chương",
+        "https://www.un.org/en/about-us/un-charter/full-text"
+      ]
     }
   ]
 });

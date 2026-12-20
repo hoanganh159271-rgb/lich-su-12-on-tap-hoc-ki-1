@@ -2170,7 +2170,7 @@ window.QUIZ_TOPICS.push({
       "passage": "“Thúc đẩy sự tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hoá trong khu vực thông qua những nỗ lực hợp tác chung trên tinh thần bình đẳng và hợp tác nhằm tăng cường cơ sở cho một cộng đồng các nước Đông Nam Á hoà bình và thịnh vượng.\n\nThúc đẩy hoà bình ổn định khu vực bằng việc tôn trọng pháp lí và nguyên tắc luật pháp trong quan hệ giữa các nước trong khu vực và tuân thủ các nguyên tắc của Hiến chương Liên hợp quốc.\n\nThúc đẩy sự cộng tác tích cực và giúp đỡ lẫn nhau trong các vấn đề cùng quan tâm trên các lĩnh vực kinh tế, xã hội, văn hoá, khoa học - kĩ thuật và hành chính”.\n\n(Lịch sử thế giới hiện đại, NXB Giáo dục, Hà Nội, 1998, tr. 358.)"
     },
     {
-      "number": 1,
+      "number": 150,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Ý tưởng xây dựng cộng đồng ASEAN xuất hiện từ",
@@ -2186,7 +2186,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Tuyên bố Băng Cốc năm 1967 đã nêu đích đến là một cộng đồng các nước Đông Nam Á hòa bình và thịnh vượng."
     },
     {
-      "number": 2,
+      "number": 151,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Ý tưởng thành lập Cộng đồng ASEAN được các nước chính thức khẳng định tại hội nghị nào?",
@@ -2203,7 +2203,7 @@ window.QUIZ_TOPICS.push({
       "note": "Đề gốc dùng cụm “chính thức được xây dựng từ”. Câu dẫn đã được làm rõ để phân biệt mốc khẳng định ý tưởng với mốc thành lập."
     },
     {
-      "number": 3,
+      "number": 152,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Một trong những văn kiện được các nước ASEAN thông qua nhằm định hướng cho sự phát triển trong tương lai của tổ chức là",
@@ -2219,7 +2219,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Năm 1997, các nhà lãnh đạo thông qua Tầm nhìn ASEAN 2020 tại Ma-lai-xi-a, chính thức khẳng định ý tưởng về một cộng đồng và định hướng tương lai của ASEAN."
     },
     {
-      "number": 4,
+      "number": 153,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Một trong những nội dung phản ánh nguyện vọng của các nước Đông Nam Á khi xây dựng Cộng đồng ASEAN là",
@@ -2235,7 +2235,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Các nước mong muốn xây dựng Đông Nam Á thành khu vực gắn kết, hữu nghị và hợp tác. Các cam kết được cụ thể hóa theo ba trụ cột."
     },
     {
-      "number": 5,
+      "number": 154,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Lĩnh vực nào sau đây là một trong ba trụ cột của Cộng đồng ASEAN?",
@@ -2252,7 +2252,7 @@ window.QUIZ_TOPICS.push({
       "note": "Đã làm rõ cụm “một trong những nội dung hợp tác” của đề gốc. Các nước còn hợp tác về đối ngoại và nhiều vấn đề khác."
     },
     {
-      "number": 6,
+      "number": 155,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Mục tiêu xây dựng cộng đồng ASEAN là",
@@ -2268,7 +2268,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Các nước đặt mục tiêu tăng mức độ liên kết và ràng buộc trong ba trụ cột trên cơ sở pháp lý là Hiến chương ASEAN."
     },
     {
-      "number": 7,
+      "number": 156,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Đâu là cơ sở pháp lý để các nước Đông Nam Á xây dựng Cộng đồng ASEAN?",
@@ -2284,7 +2284,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Các nhà lãnh đạo ASEAN ký Hiến chương năm 2007. Văn kiện có hiệu lực năm 2008, xác lập tư cách pháp nhân và quy định cơ cấu tổ chức của ASEAN."
     },
     {
-      "number": 8,
+      "number": 157,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Một trong những văn kiện đã nêu rõ kế hoạch xây dựng Cộng đồng ASEAN là",
@@ -2300,7 +2300,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Tại Hội nghị cấp cao ASEAN lần thứ 14 ở Thái Lan năm 2009, các nước thông qua Lộ trình xây dựng Cộng đồng ASEAN giai đoạn 2009–2015."
     },
     {
-      "number": 9,
+      "number": 158,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Kế hoạch xây dựng Cộng đồng ASEAN được thông qua tại",
@@ -2316,7 +2316,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Tại Hội nghị cấp cao ASEAN lần thứ 14 ở Thái Lan năm 2009, các nước thông qua Lộ trình xây dựng Cộng đồng ASEAN giai đoạn 2009–2015."
     },
     {
-      "number": 10,
+      "number": 159,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Ngày 22-11-2015, Tuyên bố Cua-la Lăm-pơ được ký kết đã đánh dấu",
@@ -2332,7 +2332,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Các nhà lãnh đạo ký Tuyên bố Kuala Lumpur ngày 22-11-2015. Tuyên bố ấn định ngày chính thức thành lập Cộng đồng ASEAN là 31-12-2015."
     },
     {
-      "number": 11,
+      "number": 160,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Cộng đồng ASEAN có bao nhiêu trụ cột?",
@@ -2348,7 +2348,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Ba trụ cột là Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC)."
     },
     {
-      "number": 12,
+      "number": 162,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Đâu không phải là một trong những trụ cột của Cộng đồng ASEAN?",
@@ -2364,7 +2364,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Ba trụ cột là Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC)."
     },
     {
-      "number": 13,
+      "number": 163,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Hợp tác kinh tế giữa các nước ASEAN tăng lên nhanh chóng từ khi",
@@ -2380,7 +2380,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Cộng đồng Kinh tế ASEAN (AEC) kế thừa các chương trình như AFTA và đưa hợp tác kinh tế lên mức cao hơn, với các cam kết về thương mại, đầu tư và dịch vụ."
     },
     {
-      "number": 14,
+      "number": 164,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Một trong những thách thức mà Cộng đồng ASEAN phải đối mặt trong quá trình xây dựng và phát triển là",
@@ -2401,7 +2401,7 @@ window.QUIZ_TOPICS.push({
       "note": "Đề gốc không giới hạn ở thách thức chính trị, nên cả thách thức chính trị và khí hậu đều được tính đúng."
     },
     {
-      "number": 15,
+      "number": 165,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Một trong những thách thức về kinh tế mà Cộng đồng ASEAN phải đối mặt trong quá trình xây dựng và phát triển là",
@@ -2417,7 +2417,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Khác biệt về năng suất, thu nhập và năng lực cạnh tranh khiến các thành viên hưởng lợi từ hội nhập ở mức khác nhau."
     },
     {
-      "number": 17,
+      "number": 166,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Vấn đề Biển Đông có tác động như thế nào đến sự hợp tác và phát triển của Cộng đồng ASEAN?",
@@ -2433,7 +2433,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Tranh chấp ở Biển Đông có thể làm căng thẳng quan hệ và gây khó khăn cho việc thống nhất lập trường giữa các thành viên."
     },
     {
-      "number": 18,
+      "number": 167,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Một trong những khó khăn mà các nước Đông Nam Á phải đương đầu khi quyết định xây dựng Cộng đồng chính trị - an ninh (APSC) là",
@@ -2449,7 +2449,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Sự nghi kỵ và cạnh tranh giữa các cường quốc ảnh hưởng đến lòng tin và môi trường an ninh của khu vực. Nguyên tắc của APSC là tôn trọng chủ quyền quốc gia, nên không thể coi việc ảnh hưởng đến chủ quyền là hệ quả tất yếu của hợp tác."
     },
     {
-      "number": 19,
+      "number": 168,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Tính chất của Cộng đồng Chính trị - An ninh ASEAN (APSC) là",
@@ -2465,7 +2465,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "APSC không phải một liên minh quân sự hay cơ chế phòng thủ tập thể. “Phi hạt nhân” đề cập mục tiêu khu vực không có vũ khí hạt nhân, không thể hiện đầy đủ tính chất hợp tác của APSC."
     },
     {
-      "number": 20,
+      "number": 169,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Trong quan hệ giữa các quốc gia, nguyên tắc nào sau đây đặt nền tảng pháp lý cho hoạt động của Cộng đồng Chính trị – An ninh ASEAN (APSC)?",
@@ -2482,7 +2482,7 @@ window.QUIZ_TOPICS.push({
       "note": "Đã sắp xếp lại tên đầy đủ của APSC và làm rõ phạm vi pháp lý. Câu gốc đặt sai vị trí từ “an ninh” và dùng cụm “quan trọng nhất”."
     },
     {
-      "number": 21,
+      "number": 170,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Hiện nay, mối đe dọa tiềm tàng đến an ninh của các quốc gia Đông Nam Á là",
@@ -2503,7 +2503,7 @@ window.QUIZ_TOPICS.push({
       "note": "Đề gốc hỏi về an ninh nói chung, nên tranh chấp trên biển và xung đột biên giới trên bộ đều là mối đe dọa."
     },
     {
-      "number": 22,
+      "number": 171,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Trong những năm gần đây, nguyên nhân chủ yếu nào sau đây khiến cho tình hình Biển Đông trở nên căng thẳng?",
@@ -2519,7 +2519,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Trong phán quyết ngày 12-7-2016, hội đồng trọng tài theo Phụ lục VII UNCLOS kết luận một số hành vi của Trung Quốc đã xâm phạm quyền chủ quyền của Phi-líp-pin. Đây là một nguồn căng thẳng cụ thể trong các phương án được nêu."
     },
     {
-      "number": 23,
+      "number": 172,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Văn bản đầu tiên đưa ra ý tưởng xây dựng Cộng đồng ASEAN có nhận thức về các mối quan hệ lịch sử là",
@@ -2535,7 +2535,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Tầm nhìn ASEAN 2020 (1997) hình dung một cộng đồng nhận thức được các mối liên hệ lịch sử, văn hóa và bản sắc khu vực."
     },
     {
-      "number": 24,
+      "number": 173,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Nội dung nào sau đây là mục tiêu hướng tới của các nước Đông Nam Á khi xây dựng Cộng đồng kinh tế ASEAN?",
@@ -2551,7 +2551,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Phát triển đồng đều là một mục tiêu của Cộng đồng Kinh tế. Hội nhập và các chương trình hỗ trợ giúp giảm nghèo, thu hẹp khoảng cách phát triển giữa các thành viên."
     },
     {
-      "number": 25,
+      "number": 174,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Nội dung nào sau đây là mục tiêu hướng tới của các nước Đông Nam Á khi xây dựng Cộng đồng Văn hóa - Xã hội ASEAN?",
@@ -2567,7 +2567,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "ASCC hướng tới một cộng đồng đoàn kết, có bản sắc chung và lấy người dân làm trung tâm. Hợp tác giáo dục, mở rộng cơ hội học tập cũng góp phần thu hẹp khoảng cách phát triển con người."
     },
     {
-      "number": 26,
+      "number": 175,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Nội dung nào sau đây là thách thức chung mà Cộng đồng ASEAN đang phải tìm ra giải pháp ứng phó?",
@@ -2583,7 +2583,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Ô nhiễm xuyên biên giới, nước biển dâng và các hiện tượng thời tiết cực đoan tác động đến nhiều nước cùng lúc, đòi hỏi hợp tác khu vực."
     },
     {
-      "number": 27,
+      "number": 176,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Nhận định nào sau đây đúng khi đánh giá về triển vọng của Cộng đồng ASEAN",
@@ -2599,7 +2599,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Hội nhập kinh tế và mở rộng quan hệ đối tác tạo điều kiện để Đông Nam Á tiếp tục phát triển năng động. Đây là một triển vọng, không phải kết quả tất yếu."
     },
     {
-      "number": 28,
+      "number": 177,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Tham gia vào Cộng đồng ASEAN sẽ đem lại những cơ hội nào cho Việt Nam để tiến hành xây dựng kinh tế đất nước?",
@@ -2615,7 +2615,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Liên kết thị trường và đầu tư tạo cơ hội cho Việt Nam thu hút vốn, tham gia chuỗi sản xuất và tiếp nhận công nghệ."
     },
     {
-      "number": 29,
+      "number": 178,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Nội dung nào sau đây là thách thức Việt Nam phải ứng phó khi tham gia vào Cộng đồng ASEAN?",
@@ -2631,7 +2631,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Hàng hóa, dịch vụ và doanh nghiệp Việt Nam phải cạnh tranh trực tiếp hơn với các đối tác trong khu vực khi thị trường mở rộng."
     },
     {
-      "number": 30,
+      "number": 179,
       "section": "Cộng đồng ASEAN",
       "type": "single",
       "prompt": "Nội dung nào sau đây là những việc mà Cộng đồng ASEAN cần thực hiện để đạt được những mục tiêu đề ra?",
@@ -2647,7 +2647,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Lợi ích và ưu tiên của các thành viên khác nhau. Đối thoại, xây dựng lòng tin và hài hòa lợi ích giúp đạt đồng thuận để thực hiện mục tiêu chung."
     },
     {
-      "number": 11,
+      "number": 180,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Cộng đồng ASEAN được thành lập gồm 3 trụ cột hợp tác nào sau đây?",
@@ -2663,7 +2663,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Ba trụ cột là Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC)."
     },
     {
-      "number": 12,
+      "number": 181,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Kế hoạch xây dựng Cộng đồng ASEAN dựa trên cơ sở nào sau đây?",
@@ -2684,7 +2684,7 @@ window.QUIZ_TOPICS.push({
       "note": "Đề gốc không nói rõ đang hỏi căn cứ lập kế hoạch hay cơ sở pháp lý. Hai cách hiểu dẫn tới hai phương án phù hợp."
     },
     {
-      "number": 13,
+      "number": 182,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "“Nhằm đưa ASEAN trở thành cộng đồng gắn kết hơn về kinh tế, chính trị - an ninh có trách nhiệm về xã hội đối với người dân”. Kế hoạch nêu mục tiêu này được thông qua tại hội nghị nào?",
@@ -2701,7 +2701,7 @@ window.QUIZ_TOPICS.push({
       "note": "Đề gốc hỏi tên văn kiện nhưng các phương án lại nêu hội nghị. Câu dẫn đã được chỉnh để khớp với phương án."
     },
     {
-      "number": 14,
+      "number": 183,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Tuyên bố ký tại Cua-la Lăm-pơ ngày 22-11-2015 ấn định sự kiện nào diễn ra ngày 31-12-2015?",
@@ -2718,7 +2718,7 @@ window.QUIZ_TOPICS.push({
       "note": "Đã phân biệt ngày ký tuyên bố và ngày chính thức thành lập Cộng đồng. Đề gốc gắn ngày 31-12 với Tuyên bố tại Cua-la Lăm-pơ."
     },
     {
-      "number": 17,
+      "number": 184,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Chủ trương xây dựng Tầm nhìn Cộng đồng ASEAN sau năm 2025 được nêu tại hội nghị nào?",
@@ -2735,7 +2735,7 @@ window.QUIZ_TOPICS.push({
       "note": "Đã làm rõ cụm “xây dựng tầm nhìn… được thông qua” để phân biệt chủ trương khởi động với sự kiện thông qua văn kiện hoàn chỉnh."
     },
     {
-      "number": 18,
+      "number": 185,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Nội dung nào sau đây không phải là thách thức của Cộng đồng ASEAN?",
@@ -2751,7 +2751,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Quan hệ đối tác rộng mở tạo cơ hội hợp tác. Khác biệt về thể chế, chênh lệch phát triển và cạnh tranh xuất khẩu mới là những thách thức được liệt kê."
     },
     {
-      "number": 19,
+      "number": 186,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Nội dung nào sau đây là triển vọng của Cộng đồng ASEAN?",
@@ -2767,7 +2767,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Vai trò trong các diễn đàn khu vực và mạng lưới đối tác giúp ASEAN có triển vọng nâng cao vị thế. Cạnh tranh nước lớn, tranh chấp và biến đổi khí hậu là các thách thức."
     },
     {
-      "number": 20,
+      "number": 187,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Một trong những thách thức về chính trị của Cộng đồng ASEAN là",
@@ -2783,7 +2783,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Các thành viên có thể chế và ưu tiên chính trị khác nhau, nên việc phối hợp chính sách và đạt đồng thuận có thể mất nhiều thời gian."
     },
     {
-      "number": 21,
+      "number": 188,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Một trong những thách thức về kinh tế của Cộng đồng ASEAN là",
@@ -2799,7 +2799,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Chênh lệch thu nhập và trình độ phát triển giữa các thành viên gây khó khăn cho mục tiêu phát triển kinh tế đồng đều."
     },
     {
-      "number": 22,
+      "number": 189,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Nội dung nào sau đây không phải là ba trụ cột của Cộng đồng ASEAN?",
@@ -2815,7 +2815,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "Ba trụ cột là Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC)."
     },
     {
-      "number": 23,
+      "number": 190,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Cộng đồng Chính trị - An ninh ASEAN được xây dựng nhằm mục tiêu nào sau đây?",
@@ -2831,7 +2831,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "APSC thúc đẩy đối thoại, ngăn ngừa xung đột và giải quyết bất đồng bằng biện pháp hòa bình nhằm xây dựng môi trường an ninh ổn định."
     },
     {
-      "number": 24,
+      "number": 191,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Cộng đồng Chính trị - An ninh ASEAN được xây dựng nhằm mục tiêu là",
@@ -2847,7 +2847,7 @@ window.QUIZ_TOPICS.push({
       "explanation": "APSC kế thừa hợp tác chính trị – an ninh đã có và đặt mục tiêu tổ chức sự hợp tác ấy chặt chẽ hơn, trên cơ sở các nguyên tắc chung của ASEAN."
     },
     {
-      "number": 27,
+      "number": 192,
       "section": "Cộng đồng ASEAN · phần tiếp",
       "type": "single",
       "prompt": "Một trong những nội dung trong Kế hoạch Tổng thể xây dựng Cộng đồng Văn hoá - xã hội ASEAN là",
@@ -2861,6 +2861,256 @@ window.QUIZ_TOPICS.push({
       "keywords": ["ASCC", "kế hoạch", "vấn đề xã hội"],
       "recap": "Bảo đảm quyền và công bằng xã hội gắn với đời sống con người, an sinh và bảo vệ nhóm dễ bị tổn thương.",
       "explanation": "Kế hoạch tổng thể ASCC chú trọng quyền, công bằng xã hội, phúc lợi và bảo vệ người dân, nhất là các nhóm dễ bị tổn thương."
+    },
+    {
+      "number": 193,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "Điểm chung trong nguyên tắc hoạt động của tổ chức Liên hợp quốc (1945) và Hiệp ước Bali (2/1976) là gì?",
+      "options": [
+        "Thúc đẩy nhanh việc hợp tác về kinh tế, văn hoá, giáo dục.",
+        "Duy trì nền hoà bình và an ninh trên phạm vi toàn thế giới.",
+        "Tăng cường hỗ trợ nhân đạo cho các nước đang phát triển.",
+        "Giải quyết các tranh chấp thông qua biện pháp hoà bình."
+      ],
+      "answer": 3,
+      "keywords": [
+        "ASEAN",
+        "An ninh khu vực"
+      ],
+      "recap": "Tuyên bố Băng Cốc năm 1967 đề cao hợp tác phát triển và ổn định khu vực. Hiệp ước Bali năm 1976 đặt ra các nguyên tắc trong quan hệ giữa các nước.",
+      "explanation": "Điều 2 của cả Hiến chương Liên hợp quốc và Hiệp ước Bali đều yêu cầu giải quyết tranh chấp bằng biện pháp hòa bình.",
+      "source": [
+        "ASEAN · Hiệp ước Thân thiện và Hợp tác",
+        "https://asean.org/our-communities/asean-political-security-community/outward-looking-community/treaty-of-amity-and-cooperation-in-southeast-asia-tac/"
+      ]
+    },
+    {
+      "number": 194,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "Nhận định nào dưới đây phản ánh đúng về Hiệp hội các quốc gia Đông Nam Á (ASEAN)?",
+      "options": [
+        "Quá trình mở rộng thành viên diễn ra lâu dài, liên tục trong thời gian tồn tại.",
+        "Hợp tác có hiệu quả cao từ khi ra đời, tạo vị thế quan trọng trên trường quốc tế.",
+        "Được thành lập nhằm đối phó với những thách thức về an ninh và kinh tế.",
+        "Làm thất bại mưu đồ của các cường quốc muốn gia tăng ảnh hưởng ở khu vực."
+      ],
+      "answer": 2,
+      "keywords": [
+        "ASEAN",
+        "An ninh khu vực"
+      ],
+      "recap": "Tuyên bố Băng Cốc năm 1967 đề cao hợp tác phát triển và ổn định khu vực. Hiệp ước Bali năm 1976 đặt ra các nguyên tắc trong quan hệ giữa các nước.",
+      "explanation": "Các nước sáng lập cần hợp tác phát triển và giữ ổn định trong bối cảnh Chiến tranh lạnh. Việc kết nạp thành viên diễn ra theo từng đợt."
+    },
+    {
+      "number": 195,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "Vì sao ASEAN được đánh giá như một “điều kì diệu”?",
+      "options": [
+        "ASEAN đã có nhiều nỗ lực trong việc kiến tạo hòa bình và thịnh vượng cho một khu vực từng gặp nhiều mất mát, đau thương do sự nô dịch và thống trị của chủ nghĩa thực dân.",
+        "Vai trò và vị thế quốc tế của tổ chức ASEAN bắt đầu được nâng cao kể từ khi tổ chức này thành lập cho đến khi phát triển thành Cộng đồng ASEAN.",
+        "Trải qua 50 năm thành lập và phát triển (1967 – 2017), ASEAN đã thực sự trở thành một cộng đồng vững mạnh và nhất thể hóa tất cả các quốc gia trong khu vực.",
+        "Sự phát triển của ASEAN cũng đóng vai trò như một chất xúc tác quan trọng, góp phần làm gia tăng những ảnh hưởng của các nước lớn vào khu vực Đông Nam Á."
+      ],
+      "answer": 0,
+      "keywords": [
+        "ASEAN",
+        "An ninh khu vực"
+      ],
+      "recap": "Tuyên bố Băng Cốc năm 1967 đề cao hợp tác phát triển và ổn định khu vực. Hiệp ước Bali năm 1976 đặt ra các nguyên tắc trong quan hệ giữa các nước.",
+      "explanation": "Tác giả nhấn mạnh khả năng chuyển từ chia rẽ và xung đột sang hợp tác vì hòa bình, thịnh vượng. ASEAN vẫn tôn trọng chủ quyền từng nước.",
+      "passage": "Trong cuốn sách Kì diệu ASEAN – Chất xúc tác cho hoà bình (The ASEAN miracle, A Catalyst for Peace), xuất bản vào dịp kỉ niệm 50 năm thành lập tổ chức ASEAN (1967-2017), các tác giả cho rằng thành công của ASEAN là một điều kì diệu và thế giới sẽ trở nên tốt đẹp hơn khi các khu vực đang phát triển khác noi gương sự thành công của ASEAN để tạo ra hoà bình, thịnh vượng."
+    },
+    {
+      "number": 196,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "Có ý kiến cho rằng: Đóng góp quan trọng nhất của ASEAN trong quá trình thành lập và phát triển hơn 50 năm qua là xây dựng được môi trường hoà bình, ổn định ở Đông Nam Á. Em có đồng ý với ý kiến này không? Vì sao?",
+      "options": [
+        "Có, vì ASEAN đã xây dựng và duy trì được môi trường khu vực hòa bình, ổn định và an ninh trong nhiều thập kỷ.",
+        "Không, vì ASEAN chỉ tập trung vào phát triển kinh tế để đưa Đông Nam Á thành khu vực giàu có, thịnh vượng.",
+        "Có, vì mục tiêu hoạt động duy nhất của ASEAN ngay từ khi ra đời là duy trì hòa bình, ổn định và an ninh ở khu vực.",
+        "Không, vì ASEAN chưa soạn thảo và xây dựng được một hệ thống các tuyên bố, hiệp định về vấn đề hòa bình ở khu vực."
+      ],
+      "answer": 0,
+      "keywords": [
+        "ASEAN",
+        "An ninh khu vực"
+      ],
+      "recap": "Tuyên bố Băng Cốc năm 1967 đề cao hợp tác phát triển và ổn định khu vực. Hiệp ước Bali năm 1976 đặt ra các nguyên tắc trong quan hệ giữa các nước.",
+      "explanation": "Đối thoại và các cam kết như Hiệp ước Bali giúp khu vực duy trì ổn định. Phương án C sai ở chữ “duy nhất” vì ASEAN còn hợp tác kinh tế, văn hóa.",
+      "source": [
+        "ASEAN · Hiệp ước Thân thiện và Hợp tác",
+        "https://asean.org/our-communities/asean-political-security-community/outward-looking-community/treaty-of-amity-and-cooperation-in-southeast-asia-tac/"
+      ]
+    },
+    {
+      "number": 197,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "Kể từ khi kết nạp vào tổ chức ASEAN đến nay, Việt Nam được đánh giá là thành viên",
+      "options": [
+        "có trách nhiệm, tích cực, chủ động với nhiều đóng góp quan trọng cho tổ chức.",
+        "đầu tiên tham gia và giữ vai trò chủ đạo, lãnh đạo quan trọng nhất của tổ chức.",
+        "đóng vai trò nòng cốt trong việc mở rộng thành viên từ ASEAN 5 đến ASEAN 10.",
+        "chưa sẵn lòng tham gia vào xây dựng cộng đồng ASEAN vững mạnh về mọi mặt."
+      ],
+      "answer": 0,
+      "keywords": [
+        "Việt Nam",
+        "Hội nhập"
+      ],
+      "recap": "Việt Nam gia nhập ASEAN ngày 28-7-1995, là thành viên thứ bảy và đã nhiều lần đảm nhiệm vai trò Chủ tịch ASEAN.",
+      "explanation": "Việt Nam thúc đẩy mở rộng thành viên và xây dựng Cộng đồng. Khi Việt Nam gia nhập, Brunei đã là thành viên thứ sáu."
+    },
+    {
+      "number": 198,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "“Xây dựng ASEAN thành Cộng đồng gắn kết về chính trị, hợp tác kinh tế và có trách nhiệm xã hội với người dân” là",
+      "options": [
+        "kế hoạch của Cộng đồng ASEAN.",
+        "nguyên tắc thực hiện của Cộng đồng ASEAN.",
+        "mục tiêu đối ngoại giữa ASEAN với các đối tác.",
+        "cơ chế hoạt động của cộng đồng."
+      ],
+      "answer": 0,
+      "keywords": [
+        "Cộng đồng ASEAN",
+        "Ba trụ cột"
+      ],
+      "recap": "Ba trụ cột là Chính trị – An ninh, Kinh tế và Văn hóa – Xã hội. Cộng đồng chính thức hình thành ngày 31-12-2015.",
+      "explanation": "Ba vế mô tả định hướng trong kế hoạch xây dựng Cộng đồng. Các phương án còn lại chỉ nói về cách vận hành hoặc quan hệ đối ngoại.",
+      "note": "Đề dùng “kế hoạch” theo nghĩa định hướng xây dựng cộng đồng. Câu trích mô tả mục tiêu chung của cả ba trụ cột."
+    },
+    {
+      "number": 199,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "Điểm khác biệt cơ bản giữa Cộng đồng ASEAN so với Liên minh Châu Âu là",
+      "options": [
+        "Cộng đồng ASEAN chú trọng nguyên tắc bỏ phiếu theo đa số.",
+        "Cộng đồng ASEAN nhấn mạnh sự đồng thuận.",
+        "ASEAN có cơ cấu chính trị tập trung, nhất thể hóa.",
+        "Cộng đồng ASEAN chỉ tập trung liên minh chính trị, kinh tế."
+      ],
+      "answer": 1,
+      "keywords": [
+        "Cộng đồng ASEAN",
+        "Ba trụ cột"
+      ],
+      "recap": "Ba trụ cột là Chính trị – An ninh, Kinh tế và Văn hóa – Xã hội. Cộng đồng chính thức hình thành ngày 31-12-2015.",
+      "explanation": "Điều 20 Hiến chương ASEAN lấy tham vấn và đồng thuận làm nguyên tắc cơ bản để ra quyết định. EU có nhiều lĩnh vực biểu quyết theo đa số đủ điều kiện.",
+      "source": [
+        "ASEAN · Hiến chương, Điều 20",
+        "https://www.asean.org/wp-content/uploads/2024/09/The-ASEAN-Charter-30th-Reprint-September-2024-font-is-not-converted.pdf#page=27"
+      ]
+    },
+    {
+      "number": 200,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "Hiểu thế nào là một Cộng đồng kinh tế ASEAN (AEC)?",
+      "options": [
+        "Là khuôn khổ hợp tác xây dựng ASEAN thành thị trường, hệ thống sản xuất thống nhất.",
+        "Là khuôn khổ hợp tác an ninh, chính trị toàn diện hướng tới mục tiêu xây dựng một môi trường hòa bình và an ninh.",
+        "Xây dựng một ASEAN lấy con người làm trung tâm có trách nhiệm xã hội, xây dựng tình đoàn kết, thống nhất bền lâu.",
+        "Nhằm thành lập một cộng đồng thịnh vượng và hòa bình ở Đông Nam Á."
+      ],
+      "answer": 0,
+      "keywords": [
+        "Cộng đồng ASEAN",
+        "Ba trụ cột"
+      ],
+      "recap": "Ba trụ cột là Chính trị – An ninh, Kinh tế và Văn hóa – Xã hội. Cộng đồng chính thức hình thành ngày 31-12-2015.",
+      "explanation": "Dấu hiệu của AEC là thị trường và cơ sở sản xuất thống nhất. B nêu nội dung an ninh, C nhấn mạnh trách nhiệm xã hội."
+    },
+    {
+      "number": 201,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "Sau khi thành lập năm 2015, Cộng đồng ASEAN có thể liên kết sâu rộng, chặt chẽ trên cả 3 trụ cột (APSC, AEC, ASCC), do nhiều yếu tố mang lại, ngoại trừ?",
+      "options": [
+        "Sức vươn lớn mạnh mẽ của khu vực Châu Á – TBD, và Đông Nam Á.",
+        "Cộng đồng ASEAN ngày càng hoàn thiện thể chế, chính sách, cơ chế hợp tác.",
+        "Vị thế ASEAN ngày càng nâng cao trên trường quốc tế.",
+        "Sự giúp đỡ của các cường quốc lớn trên thế giới."
+      ],
+      "answer": 3,
+      "keywords": [
+        "Cộng đồng ASEAN",
+        "Ba trụ cột"
+      ],
+      "recap": "Ba trụ cột là Chính trị – An ninh, Kinh tế và Văn hóa – Xã hội. Cộng đồng chính thức hình thành ngày 31-12-2015.",
+      "explanation": "Câu hỏi yêu cầu tìm ngoại lệ. Thể chế, vị thế của ASEAN và sự phát triển của khu vực tạo điều kiện gắn kết. Viện trợ của cường quốc không phải tiền đề chung."
+    },
+    {
+      "number": 202,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "Thành tựu đối ngoại nào trong thập niên 2020 đã góp phần nâng cao vị thế và uy tín của Việt Nam trong khu vực và trên thế giới?",
+      "options": [
+        "Trở thành đối tác chiến lược toàn diện với Mĩ năm 2023.",
+        "Trong bài viết đăng tải trên trang finance.yahoo.com (Mỹ) ngày 04/4 năm 2024: Việt Nam lọt Top 20 nền kinh tế có tốc độ tăng trưởng nhanh nhất Châu Á (đứng thứ 6 khu vực).",
+        "Theo dự báo của IMF, quy mô GDP Việt Nam đứng thứ 5 khu vực vào năm 2024 (465,81 tỷ USD).",
+        "Việt Nam tiếp tục được bầu làm Uỷ viên không thường trực của Hội Đồng Bảo An Liên Hợp Quốc nhiệm kì thứ 2."
+      ],
+      "answer": 0,
+      "keywords": [
+        "Việt Nam",
+        "Hội nhập"
+      ],
+      "recap": "Việt Nam gia nhập ASEAN ngày 28-7-1995, là thành viên thứ bảy và đã nhiều lần đảm nhiệm vai trò Chủ tịch ASEAN.",
+      "explanation": "Việt Nam và Hoa Kỳ nâng cấp quan hệ tháng 9-2023. Cuộc bầu cử cho nhiệm kì Hội đồng Bảo an 2020–2021 diễn ra từ tháng 6-2019.",
+      "source": [
+        "Báo Chính phủ · Quan hệ Việt Nam – Hoa Kỳ",
+        "https://baochinhphu.vn/thuc-day-hop-tac-phat-trien-ben-vung-quan-he-viet-nam-hoa-ky-102231202105523593.htm"
+      ]
+    },
+    {
+      "number": 203,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "“Xây dựng một ASEAN lấy con người làm trung tâm và có trách nhiệm xã hội, nhằm xây dựng tình đoàn kết và thống nhất bền lâu giữa các quốc gia và dân tộc ASEAN bằng cách tạo dựng bản sắc chung, xây dựng một xã hội chia sẻ, đùm bọc, hoà thuận và rộng mở\" là một trong những mục tiêu của",
+      "options": [
+        "Cộng đồng Kinh tế ASEAN.",
+        "Cộng đồng Văn hoá - Xã hội ASEAN.",
+        "Cộng đồng Hợp tác - Chia sẻ ASEAN.",
+        "Cộng đồng Chính trị - An ninh ASEAN."
+      ],
+      "answer": 1,
+      "keywords": [
+        "Cộng đồng ASEAN",
+        "Ba trụ cột"
+      ],
+      "recap": "Ba trụ cột là Chính trị – An ninh, Kinh tế và Văn hóa – Xã hội. Cộng đồng chính thức hình thành ngày 31-12-2015.",
+      "explanation": "“Lấy con người làm trung tâm”, “trách nhiệm xã hội” và “bản sắc chung” là các dấu hiệu của ASCC."
+    },
+    {
+      "number": 204,
+      "section": "Cộng đồng ASEAN · phần tiếp",
+      "type": "single",
+      "prompt": "“Toàn bộ Đông Nam Á sẽ là một cộng đồng ASEAN, nhận thức được các mối liên hệ lịch sử của mình, hiểu rõ di sản văn hoá của mình và gắn bó với nhau bằng một bản sắc chung của khu vực” là một trong những nội dung quan trọng của văn kiện nào sau đây?",
+      "options": [
+        "Tầm nhìn ASEAN 2020.",
+        "Hiệp ước Ba-li.",
+        "Tuyên bố về sự hoà hợp ASEAN.",
+        "Tuyên bố Băng Cốc."
+      ],
+      "answer": 0,
+      "keywords": [
+        "Cộng đồng ASEAN",
+        "Ba trụ cột"
+      ],
+      "recap": "Ba trụ cột là Chính trị – An ninh, Kinh tế và Văn hóa – Xã hội. Cộng đồng chính thức hình thành ngày 31-12-2015.",
+      "explanation": "Đoạn trích mô tả cộng đồng tương lai gắn bó bằng bản sắc chung. Các nhà lãnh đạo thông qua Tầm nhìn ASEAN 2020 tại Kuala Lumpur năm 1997.",
+      "source": [
+        "ASEAN · Tầm nhìn 2020",
+        "https://asean.org/asean-vision-2020/"
+      ]
     }
   ]
 });

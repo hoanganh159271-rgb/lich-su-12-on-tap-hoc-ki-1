@@ -81,17 +81,69 @@ function refreshNav(isReview) {
   document.getElementById('wrong-count').textContent = wrong ? String(wrong) : '';
 }
 
+const topicNames = {1:'Thế giới', 2:'ASEAN', 3:'Việt Nam'};
+const lessonTitles = {
+  6:'Cách mạng tháng Tám', 7:'Kháng chiến chống Pháp',
+  8:'Kháng chiến chống Mỹ', 9:'Bảo vệ Tổ quốc'
+};
+const lessonYears = {6:'1945', 7:'1945–1954', 8:'1954–1975', 9:'Sau tháng 4-1975'};
+
+// Giữ nguyên khóa theo vị trí trong chủ đề. Số in trên đề có thể lặp hoặc nhảy.
+function groupIndexes(topic,section) {
+  return topic.questions.flatMap((q,i)=>q.section===section?[i]:[]);
+}
+function studyGroup(topic,section) {
+  const ids=groupIndexes(topic,section);
+  const done=ids.filter(i=>answerAt(topic,i)!==null).length;
+  const last=progress.last['lesson-'+topic.questions[ids[0]].lesson];
+  const start=ids.includes(last) ? ids.indexOf(last) : 0;
+  const next=[...ids.slice(start),...ids.slice(0,start)].find(i=>answerAt(topic,i)===null);
+  return {ids,done,next:next??ids[0]};
+}
+function lessonCard(topic) {
+  const {questions}=topic;
+  const done=questions.length-stats(topic).new;
+  const groups=[...new Set(questions.map(q=>q.section))];
+  const links=groups.map(section=>{
+    const {ids,done,next}=studyGroup(topic,section);
+    const {lesson}=questions[next];
+    const total=ids.length;
+    const action=done===total?'Xem lại':done?'Tiếp tục từ':'Bắt đầu từ';
+    return `<a class="lesson" data-lesson="${lesson}" href="${quizLink(topic,next)}" aria-label="Bài ${lesson} · ${lessonTitles[lesson]} · ${action} câu ${questions[next].number} · Đã làm ${done} trên ${total} câu">
+      <span class="lesson-id">Bài ${lesson}</span>
+      <span class="lesson-title">${lessonTitles[lesson]}</span>
+      <span class="lesson-year">${lessonYears[lesson]}</span>
+      <span class="lesson-count">${done ? done+'/'+total : total} câu ${icon(done===total?'checkCircle':'right')}</span>
+      ${done?`<progress aria-label="Tiến độ bài ${lesson}" value="${done}" max="${total}"></progress>`:''}
+    </a>`;
+  }).join('');
+  const last=lastIndex(topic);
+  const resume=done && done<questions.length ? studyGroup(topic,questions[last].section) : null;
+  return `<article class="topic-card topic-3">
+    <div class="lesson-heading"><div><p class="kicker">Chủ đề 03 <span>${done?done+'/':''}${questions.length} câu</span></p>
+      <h3>${esc(topic.title)}</h3></div>
+      <div class="lesson-actions">
+        <a class="topic-results" href="#ket-qua/3">Tiến độ ${icon('right')}</a>
+        ${resume && resume.done<resume.ids.length ? `<a class="btn topic-btn" href="${quizLink(topic,resume.next)}">Tiếp bài ${questions[last].lesson} · Câu ${questions[resume.next].number} ${icon('right')}</a>` : ''}
+      </div>
+    </div>
+    <div class="lesson-grid">${links}</div>
+  </article>`;
+}
 function topicCard(topic) {
+  if(topic.id===3) return lessonCard(topic);
   const count = topic.questions.length;
   const done = count - stats(topic).new;
   const doneAll = done === count;
+  const added=topic.questions.findIndex(q=>q.number===(topic.id===1?200:193));
+  const bonus=added<0?'':`<a class="bonus" href="${quizLink(topic,added)}"><span>Bổ sung</span> Câu ${topic.questions[added].number}–${topic.questions[count-1].number} ${icon('right')}</a>`;
   const art = topic.id === 1 ? 'world.webp' : 'asean.webp';
   return `<article class="topic-card topic-${topic.id}">
     <div class="card-main"><div class="card-map" style="background-image:url('./${art}')" aria-hidden="true"></div>
       <div class="card-text"><p class="kicker">Chủ đề ${String(topic.id).padStart(2,'0')}</p>
       <h3>${esc(topic.title)}</h3><p class="card-meta">${icon('stack')} ${count} câu hỏi</p></div></div>
     <div class="card-base"><div class="card-progress"><span>${done ? `${done}/${count} câu đã làm` : 'Chưa bắt đầu'}</span><progress value="${done}" max="${count}" aria-label="Tiến độ chủ đề ${topic.id}"></progress></div>
-    <a class="btn topic-btn" href="${doneAll ? '#ket-qua/'+topic.id : quizLink(topic,lastIndex(topic))}">${doneAll ? 'Xem kết quả' : done ? 'Tiếp tục ôn' : 'Vào ôn tập'}</a></div></article>`;
+    <a class="btn topic-btn" href="${doneAll ? '#ket-qua/'+topic.id : quizLink(topic,lastIndex(topic))}">${doneAll ? 'Xem kết quả' : done ? 'Tiếp tục ôn' : 'Vào ôn tập'}</a></div>${bonus}</article>`;
 }
 
 function showHome() {
@@ -99,10 +151,9 @@ function showHome() {
   main.innerHTML = `<section class="hero"><div class="hero-map" aria-hidden="true"></div><div class="hero-text">
     <p class="kicker light"><span></span> Ôn tập học kì I</p>
     <h1>Trắc nghiệm <em>Lịch sử 12</em></h1>
-    <p class="intro">Từ trật tự hai cực I-an-ta đến những chặng đường lịch sử của ASEAN.</p>
-    <div class="hero-meta"><span>${icon('book')} 2 chủ đề</span><i></i><span>${icon('stack')} ${total} câu hỏi</span></div></div></section>
-    <section class="library"><div class="section-title"><div><p class="kicker">Thư viện ôn tập</p><h2>Chọn chủ đề</h2></div><a class="cue-link" href="#tu-khoa">${icon('book')} Sổ từ khóa</a></div>
-    <div class="cards">${topics.map(topicCard).join('')}</div></section>`;
+    <div class="hero-meta"><span>${icon('book')} ${topics.length} chủ đề</span><i></i><span>${icon('stack')} ${total} câu hỏi</span></div></div></section>
+    <section class="library"><div class="section-title"><h2>Chọn chủ đề</h2><a class="cue-link" href="#tu-khoa">${icon('book')} Sổ từ khóa</a></div>
+    <div class="cards">${[...topics.filter(t=>t.id===3),...topics.filter(t=>t.id!==3)].map(topicCard).join('')}</div></section>`;
 }
 
 function showReview() {
@@ -123,10 +174,15 @@ function showResult(topic) {
   const count = topic.questions.length;
   const done = count - st.new;
   const next = topic.questions.findIndex((_,i)=>answerAt(topic,i)===null);
+  const breakdown = topic.id===3 ? `<div class="breakdown">${[...new Set(topic.questions.map(q=>q.section))].map(section=>{
+    const {ids,done,next}=studyGroup(topic,section);
+    const correct=ids.filter(i=>statusAt(topic,i)==='correct').length;
+    return `<a href="${quizLink(topic,next)}"><strong>${esc(section)}</strong><span>${correct} đúng · ${done-correct} sai · ${ids.length-done} chưa làm ${icon('right')}</span></a>`;
+  }).join('')}</div>` : '';
   main.innerHTML = `<a class="back" href="#chu-de">${icon('left')} Chủ đề</a><section class="result"><p class="kicker">Kết quả · Chủ đề ${topic.id}</p><h1>${esc(topic.title)}</h1>
     <p>Đã làm ${done} trên ${count} câu.</p><progress max="${count}" value="${done}" aria-label="Tiến độ"></progress>
     <div class="scoreboard"><div><strong>${st.correct}</strong>Đúng</div><div><strong>${st.wrong}</strong>Sai</div><div><strong>${st.new}</strong>Chưa làm</div></div>
-    <div class="actions"><a class="btn" href="${quizLink(topic,next===-1 ? 0 : next)}">${next===-1 ? 'Xem lại bài' : 'Làm tiếp câu chưa trả lời'}</a>${st.wrong ? '<a class="btn ghost" href="#cau-sai">Mở sổ câu sai</a>' : ''}</div></section>`;
+    ${breakdown}<div class="actions"><a class="btn" href="${quizLink(topic,next===-1 ? 0 : next)}">${next===-1 ? 'Xem lại bài' : 'Làm tiếp câu chưa trả lời'}</a>${st.wrong ? '<a class="btn ghost" href="#cau-sai">Mở sổ câu sai</a>' : ''}</div></section>`;
 }
 
 function getRoute() {
@@ -146,7 +202,7 @@ function memoryBox(q) {
 }
 
 function markedPrompt(q) {
-  return esc(q.prompt).replace(/không (?:phải|đúng|phản ánh|thuộc|tham gia|bao gồm|gặp trở ngại|thông qua)|ngoại trừ/giu,
+  return esc(q.prompt).replace(/không (?:phải|đúng|phản ánh|thuộc|tham gia|bao gồm|gặp trở ngại|thông qua|có|được|là|thể hiện)|ngoại trừ/giu,
     piece=>`<mark class="qualifier">${piece}</mark>`);
 }
 
@@ -158,21 +214,21 @@ function foldText(value) {
 
 function showKeywords(chosenTopic) {
   const rows=topics.flatMap(t=>t.questions.map((q,index)=>({
-    t,q,index, text:foldText([t.title,q.section,q.prompt,q.keywords.join(' '),q.recap,q.passage||''].join(' '))
+    t,q,index, text:foldText([t.title,q.section,q.prompt,q.keywords.join(' '),q.recap,q.options.join(' '),q.explanation,q.passage||''].join(' '))
   })));
   const scope=Array.from(new Set(rows.map(({t,q})=>t.id+'-'+q.section)));
   const query=new URLSearchParams(location.hash.split('?')[1] || '');
   const division=scope[Number(query.get('s'))-1];
   let statePage=Math.max(1,parseInt(query.get('p'),10)||1);
   const limit=12;
-  const allChoices=[['','Tất cả câu hỏi'],['1','Thế giới · Tất cả'],['2','ASEAN · Tất cả'],
-    ...scope.map((id,i)=>['s'+(i+1), (id.startsWith('1-')?'Thế giới · ':'ASEAN · ')+id.slice(2)])];
+  const allChoices=[['','Tất cả câu hỏi'],...topics.map(t=>[String(t.id),topicNames[t.id]+' · Tất cả']),
+    ...scope.map((id,i)=>['s'+(i+1), (id.startsWith('3-')?'':topicNames[id[0]]+' · ')+id.slice(2)])];
   main.innerHTML=`<section class="page-title keywords-head">
       <p class="kicker">Ôn nhanh theo câu</p><h1>Sổ từ khóa</h1>
-      <p>Tra theo từ khóa, số câu hoặc khoảng số trên đề. Chọn “Mở câu” để luyện ngay.</p>
+      <p>Tìm không dấu, theo số câu hoặc theo bài. Ví dụ “Bài 7 câu 65–67” hoặc “ASEAN 193–204”.</p>
     </section>
     <div class="finder" role="search">
-      <label>Từ khóa hoặc số câu<input type="search" id="terms" maxlength="100" autocomplete="off" placeholder="Thử “ASEAN 78–127”, “I-an-ta”…"></label>
+      <label>Từ khóa hoặc số câu<input type="search" id="terms" maxlength="100" autocomplete="off" placeholder="Thử “Bài 8 câu 67”, “Gạc Ma”…"></label>
       <label>Phạm vi<select id="group">${allChoices.map(([k,label])=>`<option value="${k}">${esc(label)}</option>`).join('')}</select></label>
       <button class="btn ghost" id="clear-search">Xóa lọc</button>
     </div>
@@ -191,11 +247,15 @@ function showKeywords(chosenTopic) {
     const group=filter.value;
     const selected=group.startsWith('s')?scope[Number(group.slice(1))-1]:null;
     const normalized=foldText(terms.value.replace(/(\d)\s*[-–—]\s*(?=\d)/g,'$1 den '));
-    const match=normalized.match(/^(?:(asean|the gioi) )?(?:cau )?(\d{1,3})(?: den (\d{1,3}))?$/);
-    const tokens=normalized.split(' ').filter(Boolean);
+    const scoped=normalized.match(/^(bai [6-9]|asean|the gioi|viet nam)(?: (.+))?$/);
+    const byLesson=scoped?.[1].startsWith('bai ');
+    const search=byLesson ? scoped[2]||'' : normalized;
+    const match=search.match(/^(?:(asean|the gioi|viet nam) )?(?:cau )?(\d{1,3})(?: den (\d{1,3}))?$/);
+    const tokens=search.split(' ').filter(Boolean);
     const result=rows.filter(({t,q,text})=>{
       if (selected ? selected!==t.id+'-'+q.section : group && group!==String(t.id)) return false;
-      if(match) return (!match[1] || t.id===(match[1]==='asean'?2:1)) && q.number>=Number(match[2]) && q.number<=Number(match[3]||match[2]);
+      if(byLesson && q.lesson!==Number(scoped[1].slice(-1))) return false;
+      if(match) return (!match[1] || foldText(topicNames[t.id])===match[1]) && q.number>=Number(match[2]) && q.number<=Number(match[3]||match[2]);
       return tokens.every(term=>text.includes(term));
     });
     const nPages=Math.max(1,Math.ceil(result.length/limit));
@@ -205,7 +265,7 @@ function showKeywords(chosenTopic) {
     status.textContent=result.length===1?'Tìm thấy 1 câu':result.length?`${start+1}–${start+visible.length} trong ${result.length} câu`:'Không tìm thấy câu phù hợp';
     buttons.innerHTML=nPages===1?'':`<button aria-label="Trang trước" data-step="-1" class="iconbtn" ${statePage===1?'disabled':''}>${icon('left')}</button><span>${statePage} / ${nPages}</span><button aria-label="Trang sau" data-step="1" class="iconbtn" ${statePage===nPages?'disabled':''}>${icon('right')}</button>`;
     grid.innerHTML=visible.length ? visible.map(({t,q,index})=>
-      `<article class="cue-card"><header><small>${t.id===1?'Thế giới':'ASEAN'} · ${esc(q.section)} · Vị trí ${index+1}</small>
+      `<article class="cue-card"><header><small>${q.lesson ? esc(q.section) : topicNames[t.id]+' · '+esc(q.section)}</small>
          <a href="${quizLink(t,index)}" aria-label="Mở câu ${q.number}, chủ đề ${t.id}, vị trí ${index+1}">Mở câu ${icon('right')}</a></header>
          <h2><span>Câu ${q.number}</span> ${markedPrompt(q)}</h2>
          ${memoryBox(q)}</article>`
@@ -301,30 +361,38 @@ function helpPanel() {
   const correct=correctOptions(q);
   const verdict=correct.map(i=>`<p class="answer-line"><b>${letters[i]}</b><span>${esc(q.options[i])}</span></p>`).join('');
   const detail=locked ? `<section class="answer-key"><h3>${correct.length>1?'Các đáp án được tính đúng':'Đáp án đúng'}${!correct.includes(picked)?' · Bạn chọn '+letters[picked]:''}</h3>${verdict}</section>`:'';
+  const source=q.source ? `<a class="reference" href="${esc(q.source[1])}" target="_blank" rel="noopener noreferrer">${icon('book')}${esc(q.source[0])} ↗</a>`:'';
   const solution=locked ? `<section class="solution"><h3>${correct.length>1?'Vì sao có hai đáp án?':'Giải thích'}</h3>
-      <p>${esc(q.explanation)}</p>${q.note?`<p class="note"><b>Đề gốc</b> ${esc(q.note)}</p>`:''}</section>`:'';
-  panel('study-help', (locked?'Lời giải':'Từ khóa')+' · Câu '+q.number, `${detail}${memoryBox(q)}${solution}`);
+      <p>${esc(q.explanation)}</p>${q.note?`<p class="note"><b>Đề gốc</b> ${esc(q.note)}</p>`:''}${source}</section>`:'';
+  panel('study-help', (locked?'Lời giải':'Từ khóa')+(q.lesson?' · Bài '+q.lesson:'')+' · Câu '+q.number, `${detail}${memoryBox(q)}${solution}`);
 }
 function sourcePanel() {
   const {q}=practice;
   panel('study-source','Tư liệu · Câu '+q.number,`<p class="passage-text">${esc(q.passage)}</p><p class="source-prompt">${markedPrompt(q)}</p>`);
 }
-function positionButton(topic,index) {
-  return `<button id="open-index" class="position-button" aria-haspopup="dialog" aria-label="Danh sách câu hỏi, vị trí ${index+1} trên ${topic.questions.length}">${icon('grid')} <span>${index+1} / ${topic.questions.length}</span></button>`;
+// Vị trí trong bài và số in trên đề có thể lệch khi tài liệu nhảy số.
+function questionPosition(topic,index) {
+  const q=topic.questions[index];
+  if(!q.lesson) return {position:index+1,total:topic.questions.length};
+  const ids=groupIndexes(topic,q.section);
+  return {position:ids.indexOf(index)+1,total:ids.length};
+}
+function positionButton(position,total) {
+  return `<button id="open-index" class="position-button" aria-haspopup="dialog" aria-label="Danh sách câu hỏi, vị trí ${position} trên ${total}">${icon('grid')} <span>${position} / ${total}</span></button>`;
 }
 function practiceHeader(topic,index,review,repeat) {
   const q=topic.questions[index];
-  const title=review?'Sổ câu sai':topic.id===1?'Thế giới':'ASEAN';
-  const total=topic.questions.length;
+  const title=review?'Sổ câu sai':q.lesson?'Bài '+q.lesson:topicNames[topic.id];
+  const {position,total}=questionPosition(topic,index);
   return `<header class="study-header"><div class="study-toolbar">
       <a class="study-return" href="${review?'#cau-sai':'#chu-de'}" aria-label="${review?'Về sổ câu sai':'Về trang chủ đề'}">${icon('left')}<span class="mark" aria-hidden="true">✦</span><span class="practice-brand">Sử ký</span></a>
-      <h1><span class="short-title">${title}</span><span class="full-title">${review?'Ôn câu sai · ':''}${esc(topic.title)}</span><span class="compact-title">Câu ${q.number}${repeat?'*':''}</span></h1>
+      <h1><span class="short-title">${title}</span><span class="full-title">${review?'Ôn câu sai · ':''}${esc(q.lesson?q.section:topic.title)}</span><span class="compact-title">Câu ${q.number}${repeat?'*':''}</span></h1>
       ${q.passage?`<button class="compact-source" aria-haspopup="dialog" aria-label="Đọc tư liệu">${icon('book')} Tư liệu</button>`:''}
       <a class="study-nav" href="#tu-khoa/${topic.id}">Sổ từ khóa</a>
       <a class="study-nav" href="#cau-sai">Sổ câu sai</a>
       <button class="type-control" id="open-size" aria-haspopup="dialog" aria-label="Cỡ chữ và hiển thị"><span aria-hidden="true">Aa</span><span class="type-caption">Cỡ chữ</span></button>
-      ${positionButton(topic,index)}
-    </div><div class="location-track" aria-hidden="true"><span style="width:${100*(index+1)/total}%"></span></div></header>`;
+      ${positionButton(position,total)}
+    </div><div class="location-track" aria-hidden="true"><span style="width:${100*position/total}%"></span></div></header>`;
 }
 function drawChoices(q,picked,locked) {
   const accepted=correctOptions(q);
@@ -359,9 +427,10 @@ function reviewNeighbors(topic,index) {
 function footerControls(state) {
   const {topic,index,review,locked,picked,q}=state;
   const last=index+1===topic.questions.length;
+  const nextLesson=!last && q.lesson && topic.questions[index+1].lesson!==q.lesson ? topic.questions[index+1].lesson : null;
   const neighbors=review?reviewNeighbors(topic,index):null;
   const dest=review?(neighbors.next||'#cau-sai'):last?'#ket-qua/'+topic.id:quizLink(topic,index+1);
-  const action=review?(neighbors.next?'Câu tiếp':'Về sổ sai'):last?'Kết quả':'Câu tiếp';
+  const action=review?(neighbors.next?'Câu tiếp':'Về sổ sai'):last?'Kết quả':nextLesson?'Bài '+nextLesson:'Câu tiếp';
   const prev=review?neighbors.prev:index>0?quizLink(topic,index-1):null;
   const left=prev?`<a class="step-link" id="prev-question" href="${prev}" aria-label="Câu trước">${icon('left')}<span>Trước</span></a>`:
     `<button class="step-link" disabled aria-label="Câu trước">${icon('left')}<span>Trước</span></button>`;
@@ -383,25 +452,37 @@ function listContents() {
   const {topic,index}=practice;
   const current=topic.questions[index].section;
   const groups=[...new Set(topic.questions.map(q=>q.section))];
-  const group=topic.questions.map((q,i)=>q.section===current?i:-1).filter(i=>i>=0);
+  const group=groupIndexes(topic,current);
   const total=Math.ceil(group.length/pageSize);
   const visible=group.slice(page*pageSize,(page+1)*pageSize);
   const statuses={new:'Chưa làm',correct:'Đúng',wrong:'Sai',read:'Đã xem'};
   const cells=visible.map(i=>{
     const num=topic.questions[i].number, status=statusAt(topic,i);
+    const rank=topic.questions[i].lesson?group.indexOf(i)+1:i+1;
     const repeated=group.some(j=>j<i&&topic.questions[j].number===num);
-    return `<a class="jump ${status} ${i===index?'current':''}" ${i===index?'aria-current="step"':''} href="${quizLink(topic,i)}" aria-label="Câu gốc ${num}, vị trí ${i+1}, ${statuses[status]}" title="Câu ${num} · Vị trí ${i+1}">${num}${repeated?'*':''}</a>`;
+    return `<a class="jump ${status} ${i===index?'current':''}" ${i===index?'aria-current="step"':''} href="${quizLink(topic,i)}" aria-label="Câu gốc ${num}, vị trí ${rank}, ${statuses[status]}" title="Câu ${num} · Vị trí ${rank}">${num}${repeated?'*':''}</a>`;
   }).join('');
   const options=groups.map(s=>`<option value="${topic.questions.findIndex(q=>q.section===s)}" ${s===current?'selected':''}>${esc(s)}</option>`).join('');
-  const count=stats(topic);
+  const lesson=topic.questions[index].lesson;
+  const count=lesson ? {correct:0,wrong:0,new:0} : stats(topic);
+  if(lesson) group.forEach(i=>count[statusAt(topic,i)]++);
+  const rangeLabel=n=>{
+    const slice=group.slice(n*pageSize,(n+1)*pageSize);
+    const first=topic.questions[slice[0]].number, last=topic.questions[slice[slice.length-1]].number;
+    return first===last?'Câu '+first:`Câu ${first}–${last}`;
+  };
+  const firstNew=group.find(i=>statusAt(topic,i)==='new');
   return `<div class="list-controls">
     <select id="section" aria-label="Nhóm câu">${options}</select>
     <div class="list-paging">
       <button class="tool-button" id="prev-page" aria-label="Trang trước" ${page===0?'disabled':''}>${icon('left')}</button>
-      <select aria-label="Trang câu hỏi" id="jump-page">${Array.from({length:total},(_,n)=>`<option value="${n}" ${page===n?'selected':''}>Trang ${n+1} / ${total}</option>`).join('')}</select>
+      <select aria-label="Trang câu hỏi" id="jump-page">${Array.from({length:total},(_,n)=>`<option value="${n}" ${page===n?'selected':''}>${rangeLabel(n)}</option>`).join('')}</select>
       <button class="tool-button" id="next-page" aria-label="Trang sau" ${page+1===total?'disabled':''}>${icon('right')}</button>
     </div>
     <div class="jump-grid">${cells}</div></div>
+    <div class="group-status">${lesson?'Bài '+lesson:'Chủ đề '+topic.id} · ${count.correct+count.wrong}/${count.correct+count.wrong+count.new} đã làm
+      ${firstNew!=null && firstNew!==index ? `<a class="first-new" href="${quizLink(topic,firstNew)}">Câu chưa làm ${icon('right')}</a>` : ''}
+    </div>
     <div class="list-stats">
       <span><b>${count.correct}</b> Đúng</span><span><b>${count.wrong}</b> Sai</span><span><b>${count.new}</b> Chưa làm</span>
     </div>
@@ -439,7 +520,8 @@ function mountIndex() {
   if(sheet.open && sheet.classList.contains('study-list')) sheet.close();
   aside.replaceChildren();
   if(wideRoom.matches){
-    aside.innerHTML=`<header><h2>Danh sách câu</h2><span>${practice.index+1} / ${practice.topic.questions.length}</span></header><div class="index-body"></div>`;
+    const {position,total}=questionPosition(practice.topic,practice.index);
+    aside.innerHTML=`<header><h2>Danh sách câu</h2><span>${position} / ${total}</span></header><div class="index-body"></div>`;
     fillList(aside.querySelector('.index-body'));
   }
 }
@@ -534,7 +616,11 @@ function showQuestion(route) {
   const earlier=topic.questions.slice(0,index).filter(item=>item.section===q.section);
   page=Math.floor(earlier.length/pageSize);
   const repeat=earlier.some(x=>x.number===q.number);
-  if(!review){ progress.last[topic.id]=index; saveProgress(); }
+  if(!review){
+    progress.last[topic.id]=index;
+    if(q.lesson) progress.last['lesson-'+q.lesson]=index;
+    saveProgress();
+  }
   document.body.classList.add('in-practice');
   document.body.dataset.readsize=preferences.size;
   const picked=review?null:answerAt(topic,index);
@@ -545,7 +631,7 @@ function showQuestion(route) {
           <div class="question-block">
             <div class="question-top">
               <span class="serial">Câu ${q.number}${repeat?'*':''}</span>
-              <span class="group-label">${repeat?'Lần 2 trong nhóm':esc(q.section)}</span>
+              <span class="group-label">${repeat?'Lần 2 trong nhóm':q.lesson?lessonYears[q.lesson]:esc(q.section)}</span>
               ${q.passage?`<button id="read-source" aria-haspopup="dialog">${icon('book')} Đọc tư liệu</button>`:''}
             </div>
             <h2 class="prompt" id="prompt">${markedPrompt(q)}</h2>
@@ -604,7 +690,7 @@ function render() {
   else if (view==='ket-qua' && topic) showResult(topic);
   else if ((view==='luyen'||review) && topic?.questions[index]) showQuestion(route);
   else showHome();
-  document.title = (practice ? 'Câu '+practice.q.number+' · '+practice.topic.title : main.querySelector('h1')?.textContent || 'Ôn tập Lịch sử 12')+' · Sử ký';
+  document.title = (practice ? 'Câu '+practice.q.number+' · '+(practice.q.lesson?practice.q.section:practice.topic.title) : main.querySelector('h1')?.textContent || 'Ôn tập Lịch sử 12')+' · Sử ký';
   window.scrollTo(0,0);
 }
 
