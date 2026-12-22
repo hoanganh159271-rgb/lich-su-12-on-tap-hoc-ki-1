@@ -2854,12 +2854,12 @@ window.QUIZ_TOPICS.push({
         "mở đầu quá trình giải thể của chủ nghĩa thực dân mới ở các nước thuộc địa.",
         "khép lại trật tự thế giới cũ và xác lập trật tự thế giới “hai cực” đối lập."
       ],
-      "answer": 3,
+      "answer": 1,
       "keywords": ["I-an-ta", "Pốt-xđam", "khuôn khổ mới"],
       "recap": "Các thỏa thuận về khu vực đóng quân và phạm vi ảnh hưởng đặt cơ sở cho sự phân chia thế giới thành hai cực.",
-      "explanation": "D bao quát sự thay đổi của cả trật tự thế giới. Những thỏa thuận năm 1945 đặt nền móng cho hai cực do Mỹ và Liên Xô đứng đầu. B nói đến việc phân chia phạm vi ảnh hưởng, nhưng cụm “đã phân chia xong” dễ làm ta hiểu rằng mọi ranh giới đã được ấn định dứt điểm ngay năm 1945.",
-      "note": "Bản khoanh tay chọn B. Ở câu 180, phương án gần giống B là lựa chọn phù hợp nhất trong bốn ý của riêng câu đó. Ở câu 199 có thêm D nêu sự chuyển đổi trật tự. Lời giải đối chiếu chọn nội dung này ở vị trí B, tương ứng với D trong tài liệu.",
-      "source": ["Tuyensinh247 · Câu 720534, thứ tự lựa chọn khác đề", "https://tuyensinh247.com/bai-tap-720534.html"]
+      "explanation": "Từ “vì” yêu cầu tìm cơ sở hình thành trật tự mới. Các nước thắng trận thỏa thuận về nơi đóng quân và phạm vi ảnh hưởng ở châu Âu, châu Á. B nêu nội dung thỏa thuận, còn D mô tả kết quả là sự hình thành hai cực.",
+      "note": "Bản sửa của lớp đánh dấu B bằng chữ đỏ. Cụm “phân chia xong” ở đây chỉ những thỏa thuận lớn năm 1945. Trật tự hai cực còn tiếp tục hình thành sau chiến tranh.",
+      "source": ["THPT Thủ Đức · Trật tự thế giới hai cực I-an-ta", "https://filethpt.hcm.edu.vn/data/doc/2025/thptthuduc/tosu/2025_3/23/de-cuong-on-tn-su-12-24-25_233202513.pdf#page=4"]
     },
     {
       "number": 200,

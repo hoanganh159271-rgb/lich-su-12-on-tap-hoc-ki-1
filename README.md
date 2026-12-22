@@ -29,7 +29,11 @@ Bạn cũng có thể mở `index.html` trên máy. Tiến độ và **Sổ câu
 
 ## Đáp án và đề gốc
 
-Bản cập nhật bổ sung 415 câu từ tài liệu cuối kì I. Đáp án và lời giải được biên soạn để ôn tập. Những câu cần phân biệt giữa nhiều cách hiểu có ghi chú trong **Xem lời giải**. Một số câu có liên kết tới văn kiện, tư liệu lịch sử hoặc lời giải đối chiếu.
+Đã đối chiếu **305 câu** với bản sửa của lớp, gồm câu 199–207 của chủ đề 1, câu 192–204 của chủ đề 2, câu 114–130 của Bài 6 và toàn bộ Bài 7, 8, 9. Với 11 câu có cả chữ đỏ và tô vàng ở hai phương án khác nhau, trang chấm theo chữ đỏ.
+
+Sáu câu đổi đáp án và lời giải gồm [Chủ đề 1 câu 199](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/1/178), [Bài 7 câu 9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/138), [Bài 7 câu 40](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/169), [Bài 8 câu 62](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/268), [Bài 8 câu 67](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/273) và [Bài 9 câu 40](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/372). Trang giữ các lựa chọn đã lưu và tính lại kết quả cùng Sổ câu sai theo đáp án mới.
+
+Những câu cần phân biệt giữa nhiều cách hiểu có ghi chú trong **Xem lời giải**. Một số câu có liên kết tới văn kiện, tư liệu lịch sử hoặc lời giải đối chiếu.
 
 - Giữ số câu của tài liệu, kể cả chỗ lặp và nhảy số. Bài 6 chuyển từ 25 sang 27. Câu 206 chủ đề 1 có ba lựa chọn.
 - Trong các câu có hiệu đính nội dung, xem ghi chú **Đề gốc** để đối chiếu. Ví dụ, [câu 32 Bài 8](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/238) làm rõ thuật ngữ về thành phần kinh tế. [Câu 33 Bài 9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/365) dùng [Điều 1 Luật Biển Việt Nam năm 2012](https://vanban.chinhphu.vn/?docid=163056&pageid=27160) để xác định văn bản nêu tên hai quần đảo.

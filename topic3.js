@@ -2850,17 +2850,17 @@ window.QUIZ_TOPICS.push({
         "bảo vệ vững chắc nền độc lập non trẻ của Việt Nam.",
         "tạo tiền đề cho cuộc trường kì kháng chiến của dân tộc."
       ],
-      "answer": 3,
+      "answer": 2,
       "keywords": [
         "Nam Bộ",
         "23-9-1945"
       ],
       "recap": "Pháp mở cuộc xâm lược lần thứ hai tại Sài Gòn. Nhân dân Nam Bộ kháng chiến, cả nước chi viện qua phong trào Nam tiến.",
-      "explanation": "Quân dân Nam Bộ kìm chân Pháp, giúp cả nước có thêm thời gian chuẩn bị. Cuộc xâm lược vẫn tiếp diễn nên chưa thể nói độc lập được bảo vệ vững chắc.",
+      "explanation": "Ngày 23-9-1945, quân dân Sài Gòn đứng lên chống Pháp, góp phần giữ chính quyền cách mạng và nền độc lập vừa giành được. Lớp chọn C vì phương án này nhấn mạnh việc bảo vệ thành quả Cách mạng tháng Tám. D nói đến tác dụng lâu dài của việc kìm chân quân Pháp.",
       "lesson": 7,
       "source": [
-        "VietJack · Cuộc chiến đấu ở Nam Bộ",
-        "https://khoahoc.vietjack.com/question/1528286/cuoc-chien-dau-cua-nhan-dan-nam-bo-trong-nhung-ngay-dau-thuc-dan-phap-ilg0b"
+        "Nhân Dân · Nam Bộ kháng chiến",
+        "https://nhandan.vn/nam-bo-khang-chien-post592884.html"
       ]
     },
     {
@@ -3517,14 +3517,18 @@ window.QUIZ_TOPICS.push({
         "Đã giải quyết vấn đề dân tộc trong khuôn khổ từng nước Đông Dương.",
         "Đã đưa Đảng ra hoạt động công khai, tiếp tục nắm quyền lãnh đạo cách mạng Việt Nam."
       ],
-      "answer": 1,
+      "answer": 3,
       "keywords": [
         "Đại hội II",
         "Tháng 2-1951"
       ],
       "recap": "Đại hội tại Chiêm Hóa, Tuyên Quang quyết định đưa Đảng ra hoạt động công khai tại Việt Nam với tên Đảng Lao động Việt Nam.",
-      "explanation": "B giải thích ý nghĩa đối với năng lực lãnh đạo, bao quát hơn việc đổi tên hoặc chuyển sang hoạt động công khai.",
-      "lesson": 7
+      "explanation": "Điểm mới của Đại hội II là đưa Đảng ra hoạt động công khai với tên Đảng Lao động Việt Nam. D nêu cả thay đổi về tổ chức lẫn việc Đảng tiếp tục lãnh đạo cách mạng. A chỉ nêu vai trò đã có từ trước.",
+      "lesson": 7,
+      "source": [
+        "Thông tấn xã Việt Nam · Đại hội Đảng lần thứ II",
+        "https://daihoidang.vn/dai-hoi-dang-ii-khang-chien-kien-quoc-post5461.html"
+      ]
     },
     {
       "number": 41,
@@ -5618,17 +5622,18 @@ window.QUIZ_TOPICS.push({
         "buộc Mỹ tuyên bố “phi Mỹ hóa” chiến tranh xâm lược.",
         "mở ra bước ngoặt mới cho cuộc kháng chiến."
       ],
-      "answer": 3,
+      "answer": 1,
       "keywords": [
         "Mậu Thân",
         "Xuân 1968"
       ],
       "recap": "Đòn tiến công làm lung lay ý chí xâm lược, buộc Mỹ xuống thang, chấp nhận đàm phán và tuyên bố “phi Mỹ hóa” chiến tranh.",
-      "explanation": "D khái quát sự thay đổi của cả cuộc kháng chiến. Xuống thang, đàm phán và “phi Mỹ hóa” là các biểu hiện của bước ngoặt.",
+      "explanation": "Sau đòn tiến công Mậu Thân, Mỹ chấp nhận đàm phán với Việt Nam Dân chủ Cộng hòa tại Paris. Từ đây, ta kết hợp đấu tranh trên chiến trường với đấu tranh tại bàn đàm phán, mở ra cục diện “vừa đánh vừa đàm”.",
       "lesson": 8,
+      "note": "Bản sửa của lớp chọn B, nhấn mạnh kết quả ngoại giao cụ thể. D khái quát bước ngoặt của cuộc kháng chiến.",
       "source": [
-        "Quân đội nhân dân · Mậu Thân 1968",
-        "https://media.qdnd.vn/long-form/cuoc-tong-tien-cong-va-noi-day-tet-mau-than-1968-tam-voc-va-y-nghia-lich-su-56412"
+        "Quân đội nhân dân · Từ Mậu Thân đến bàn đàm phán Paris",
+        "https://www.qdnd.vn/tu-lieu-ho-so/ngay-nay-nam-xua/ngay-30-1-1968-la-ngay-mo-man-cuoc-tong-tien-cong-va-noi-day-xuan-mau-than-1968-682464"
       ]
     },
     {
@@ -5726,17 +5731,17 @@ window.QUIZ_TOPICS.push({
         "Việt Nam hóa chiến tranh",
         "Đông Dương hóa chiến tranh."
       ],
-      "answer": 0,
+      "answer": 1,
       "keywords": [
-        "Miền Bắc",
-        "Chiến tranh phá hoại"
+        "Chiến tranh phá hoại",
+        "1965–1968"
       ],
-      "recap": "Lần thứ nhất diễn ra năm 1965–1968, lần thứ hai năm 1972. Miền Bắc vừa chiến đấu, vừa sản xuất và chi viện tiền tuyến.",
-      "explanation": "Ngày 7-2-1965, Mỹ chính thức mở chiến tranh phá hoại lần thứ nhất. Khi đó miền Nam vẫn ở cuối giai đoạn Chiến tranh đặc biệt, trước khi quân chiến đấu Mỹ đổ bộ Đà Nẵng tháng 3.",
+      "recap": "Trong giai đoạn 1965–1968, Mỹ đưa quân chiến đấu vào miền Nam, đồng thời dùng không quân và hải quân đánh phá miền Bắc.",
+      "explanation": "Đáp án của lớp chọn B vì việc đưa quân Mỹ vào trực tiếp tham chiến là đặc điểm của “Chiến tranh cục bộ”. Dễ nhầm với A vì đầu năm 1965 là lúc chuyển chiến lược. Mỹ mở cuộc đánh phá miền Bắc ngày 7-2-1965, trước khi quân chiến đấu Mỹ đổ bộ vào Đà Nẵng tháng 3.",
       "lesson": 8,
       "source": [
-        "Quân đội nhân dân · Mốc ngày 7-2-1965",
-        "https://www.qdnd.vn/tu-lieu-ho-so/ngay-nay-nam-xua/ngay-7-2-1963-thanh-lap-bo-doi-bien-phong-lai-chau-dien-bien-683205"
+        "Quân đội nhân dân · Chiến tranh phá hoại miền Bắc lần thứ nhất",
+        "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/quan-va-dan-mien-bac-danh-thang-chien-tranh-pha-hoai-lan-thu-nhat-cua-de-quoc-my-1965-1968-801443"
       ]
     },
     {
@@ -7856,14 +7861,18 @@ window.QUIZ_TOPICS.push({
         "nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội.",
         "không ngừng củng cố và tăng cường khối đoàn kết dân tộc."
       ],
-      "answer": 1,
+      "answer": 3,
       "keywords": [
         "Bài học",
         "Đại đoàn kết"
       ],
       "recap": "Lòng yêu nước và khối đại đoàn kết là nguồn sức mạnh trong nước. Kết hợp với sức mạnh thời đại giúp phát huy nguồn lực quốc tế.",
-      "explanation": "Đề nhấn mạnh nhân tố quyết định về lãnh đạo. Đảng xác định đường lối và tổ chức phối hợp các nguồn sức mạnh qua từng thời kì.",
-      "lesson": 9
+      "explanation": "Đáp án của lớp chọn D, nhấn mạnh sức mạnh của toàn dân. Chẳng hạn, khi Nam Bộ kháng chiến năm 1945, các địa phương cùng chi viện người và của cho tiền tuyến. Đó là biểu hiện cụ thể của đại đoàn kết dân tộc. B nói về vai trò lãnh đạo của Đảng.",
+      "lesson": 9,
+      "source": [
+        "Nhân Dân · Sức mạnh đại đoàn kết dân tộc",
+        "https://nhandan.vn/chu-tich-nuoc-luong-cuong-moi-thang-loi-cua-dan-toc-deu-bat-nguon-tu-suc-manh-dai-doan-ket-post903184.html"
+      ]
     },
     {
       "number": 41,

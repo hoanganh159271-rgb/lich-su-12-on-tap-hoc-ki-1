@@ -26,25 +26,32 @@ for (const q of bank) {
 }
 assert.equal(bank.filter(q=>q.passage).length,40);
 assert.equal(asean.filter(q=>q.accepted).length,6);
-assert.equal(world.at(-9).number,199);
-assert.equal(world.at(-9).answer,3);
 assert.equal(world.at(-2).number,206);
 const range = (start,end)=>Array.from({length:end-start+1},(_,k)=>k+start);
-// Chuỗi đáp án được lưu theo vị trí của bản đề, kể cả khi số câu bị nhảy.
-const blocks = [
-  [world.slice(178), range(200,207), undefined, 'BBDACCCD'],
-  [asean.slice(176), range(193,204), undefined, 'DCAAAABADABA'],
-  [vietnam.slice(0,129), range(1,130).filter(n=>n!==26), 6, 'ABDADAADCCADACDADAADBCAACDDCADBBCADCDDCABBAABCAAABCBCDDABACACAACDDAACBBBCACDABAACADBDCDADAABBABADCCADCCADAACAAADDADCADADABBABCACD'],
-  [vietnam.slice(129,206), range(1,77), 7, 'CCACADADDCCABBBDDBADBCDCCBDBCDCBBCCCBADBDCBBCDCBCCDADBCACCAABADBBADACBACBACBC'],
-  [vietnam.slice(206,332), range(1,126), 8, 'ACBBCABAAADACDBABCABBDADAACBACAAAACAAABABBBDDDBAABDBAACCDCCBCDCDCCADBACDBABCBACCCADDDACADCDDABCABBDDCADBABDDDBDBBBABABCDDBBBAC'],
-  [vietnam.slice(332), range(1,63), 9, 'CDBCDADDBBAACDBADADDAAAADDCBBAABCABACAABCDCCCBCCABBCDBABBAADDBB'],
-];
-let count=0;
-for (const [rows,numbers,lesson,answers] of blocks) {
+function checkBlock(rows, numbers, lesson, answers) {
   assert.deepEqual(rows.map(q=>q.number),numbers);
-  assert.ok(rows.every(q=>q.lesson===lesson));
-  assert.equal(rows.map(q=>'ABCD'[q.answer]).join(''),answers);
-  count+=rows.length;
+  assert.equal(answers.length,rows.length);
+  rows.forEach((q,i)=>{
+    const label = q.section+' / '+q.number;
+    assert.equal(q.lesson,lesson,label);
+    assert.equal('ABCD'[q.answer],answers[i],label);
+    assert.deepEqual(q.accepted || [q.answer],[q.answer],label);
+  });
+  return rows.length;
 }
-assert.equal(count,415);
-console.log('Đạt kiểm tra dữ liệu cho '+bank.length+' câu, gồm '+count+' câu mới.');
+// Bài 6 nhảy số từ 25 sang 27. Giữ kiểm tra cho cả phần trước bản sửa.
+checkBlock(vietnam.slice(0,112),range(1,113).filter(n=>n!==26),6,
+  'ABDADAADCCADACDADAADBCAACDDCADBBCADCDDCABBAABCAAABCBCDDABACACAACDDAACBBBCACDABAACADBDCDADAABBABADCCADCCADAACAAAD');
+
+// Đáp án theo từng nhóm trong bản sửa của lớp. Chữ đỏ được ưu tiên khi có cả hai màu.
+const blocks = [
+  [world.slice(177), range(199,207), undefined, 'BBBDACCCD'],
+  [asean.slice(175), range(192,204), undefined, 'ADCAAAABADABA'],
+  [vietnam.slice(112,129), range(114,130), 6, 'DADCADADABBABCACD'],
+  [vietnam.slice(129,206), range(1,77), 7, 'CCACADADCCCABBBDDBADBCDCCBDBCDCBBCCCBADDDCBBCDCBCCDADBCACCAABADBBADACBACBACBC'],
+  [vietnam.slice(206,332), range(1,126), 8, 'ACBBCABAAADACDBABCABBDADAACBACAAAACAAABABBBDDDBAABDBAACCDCCBCBCDCCBDBACDBABCBACCCADDDACADCDDABCABBDDCADBABDDDBDBBBABABCDDBBBAC'],
+  [vietnam.slice(332), range(1,63), 9, 'CDBCDADDBBAACDBADADDAAAADDCBBAABCABACAADCDCCCBCCABBCDBABBAADDBB'],
+];
+const count = blocks.reduce((sum,block)=>sum+checkBlock(...block),0);
+assert.equal(count,305);
+console.log('Đã kiểm tra '+bank.length+' câu, trong đó có '+count+' câu đối chiếu với đáp án của lớp.');
