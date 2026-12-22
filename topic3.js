@@ -2568,7 +2568,10 @@ window.QUIZ_TOPICS.push({
       ],
       "recap": "Giành độc lập là nhiệm vụ hàng đầu. Lật đổ quân chủ, đưa nhân dân lên làm chủ và tham gia chống phát xít thể hiện tính dân chủ.",
       "explanation": "Tham gia đấu tranh chống phát xít gắn độc lập của Việt Nam với sự nghiệp dân chủ, tiến bộ trên thế giới. Nhiệm vụ ruộng đất chưa hoàn thành.",
-      "lesson": 6
+      "lesson": 6,
+      "note": "B dùng từ “hoàn toàn”, trong khi nhiều tàn tích của chế độ cũ vẫn tồn tại. C và D đều giả định rằng vấn đề ruộng đất đã được giải quyết trên cả nước vào tháng 8-1945.",
+      "source": ["VietJack · Tính dân chủ của Cách mạng tháng Tám", "https://khoahoc.vietjack.com/question/1477991/ve-tinh-chat-cach-mang-thang-tam-nam-1945-o-viet-nam-duoc-danh-gia-la-cuoc-cach-mang-giai-phong-dan"],
+      "reviewFlag": true
     },
     {
       "number": 126,
@@ -2843,25 +2846,28 @@ window.QUIZ_TOPICS.push({
       "number": 9,
       "section": "Bài 7 · Kháng chiến chống Pháp (1945–1954)",
       "type": "single",
-      "prompt": "Cuộc chiến đấu của nhân dân Nam bộ trong những ngày đầu thực dân Pháp quay lại xâm lược Việt Nam đã",
+      "prompt": "Cuộc chiến đấu của nhân dân Nam Bộ trong những ngày đầu thực dân Pháp quay lại xâm lược Việt Nam đã",
       "options": [
         "ngăn chặn hoàn toàn cuộc chiến với thực dân Pháp.",
         "khắc phục được nhiều khó khăn do chế độ cũ để lại.",
         "bảo vệ vững chắc nền độc lập non trẻ của Việt Nam.",
         "tạo tiền đề cho cuộc trường kì kháng chiến của dân tộc."
       ],
-      "answer": 2,
+      "answer": 3,
       "keywords": [
         "Nam Bộ",
-        "23-9-1945"
+        "23-9-1945",
+        "Kìm chân quân Pháp"
       ],
-      "recap": "Pháp mở cuộc xâm lược lần thứ hai tại Sài Gòn. Nhân dân Nam Bộ kháng chiến, cả nước chi viện qua phong trào Nam tiến.",
-      "explanation": "Ngày 23-9-1945, quân dân Sài Gòn đứng lên chống Pháp, góp phần giữ chính quyền cách mạng và nền độc lập vừa giành được. Lớp chọn C vì phương án này nhấn mạnh việc bảo vệ thành quả Cách mạng tháng Tám. D nói đến tác dụng lâu dài của việc kìm chân quân Pháp.",
+      "recap": "Ngày 23-9-1945, quân dân Sài Gòn đứng lên chống thực dân Pháp. Cả nước chi viện cho Nam Bộ qua phong trào Nam tiến.",
+      "explanation": "Quân dân Nam Bộ kìm chân quân Pháp, giúp cả nước có thêm thời gian củng cố lực lượng và chuẩn bị kháng chiến lâu dài. Đó là ý D. C dùng cụm “bảo vệ vững chắc” quá sớm vì lúc này nền độc lập vẫn bị đe dọa.",
       "lesson": 7,
       "source": [
-        "Nhân Dân · Nam Bộ kháng chiến",
-        "https://nhandan.vn/nam-bo-khang-chien-post592884.html"
-      ]
+        "Quân đội nhân dân · Nam Bộ kháng chiến",
+        "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/nam-bo-khang-chien-bai-hoc-ve-xay-dung-nen-quoc-phong-toan-dan-va-the-tran-chien-tranh-nhan-dan-644426"
+      ],
+      "otherSources": [["VietJack · Đối chiếu câu về Nam Bộ", "https://khoahoc.vietjack.com/question/1528286/cuoc-chien-dau-cua-nhan-dan-nam-bo-trong-nhung-ngay-dau-thuc-dan-phap-ilg0b"]],
+      "previousAnswer": "C"
     },
     {
       "number": 10,
@@ -3059,9 +3065,11 @@ window.QUIZ_TOPICS.push({
       "explanation": "Trong các lựa chọn, B nêu mục đích của việc giam chân địch. Giành quyền chủ động trên chiến trường chính gắn với năm 1950.",
       "lesson": 7,
       "source": [
-        "Quân đội nhân dân · Kháng chiến chống Pháp",
-        "https://www.qdnd.vn/chinh-tri/cac-van-de/dang-lanh-dao-khang-chien-chong-thuc-dan-phap-giai-doan-1945-1954-812316"
-      ]
+        "Lời Giải Hay · Nhiệm vụ của quân dân ở các đô thị",
+        "https://loigiaihay.com/cau-hoi-98311.html"
+      ],
+      "note": "Đề thiếu lựa chọn nêu trực tiếp nhiệm vụ giam chân quân Pháp tại các đô thị. B nêu mục đích lâu dài. Ở câu 27 cùng bài, D nêu đúng nhiệm vụ trực tiếp.",
+      "reviewFlag": true
     },
     {
       "number": 19,
@@ -3517,18 +3525,24 @@ window.QUIZ_TOPICS.push({
         "Đã giải quyết vấn đề dân tộc trong khuôn khổ từng nước Đông Dương.",
         "Đã đưa Đảng ra hoạt động công khai, tiếp tục nắm quyền lãnh đạo cách mạng Việt Nam."
       ],
-      "answer": 3,
+      "answer": 1,
       "keywords": [
         "Đại hội II",
-        "Tháng 2-1951"
+        "Tháng 2-1951",
+        "Đường lối kháng chiến"
       ],
-      "recap": "Đại hội tại Chiêm Hóa, Tuyên Quang quyết định đưa Đảng ra hoạt động công khai tại Việt Nam với tên Đảng Lao động Việt Nam.",
-      "explanation": "Điểm mới của Đại hội II là đưa Đảng ra hoạt động công khai với tên Đảng Lao động Việt Nam. D nêu cả thay đổi về tổ chức lẫn việc Đảng tiếp tục lãnh đạo cách mạng. A chỉ nêu vai trò đã có từ trước.",
+      "recap": "Đại hội II hoàn chỉnh đường lối cách mạng và quyết định đưa Đảng ra hoạt động công khai với tên Đảng Lao động Việt Nam.",
+      "explanation": "Đề hỏi vì sao Đại hội II đánh dấu bước trưởng thành của Đảng. B giải thích sự phát triển về đường lối và vai trò lãnh đạo kháng chiến. D cũng nêu một quyết định có thật của Đại hội, tập trung vào hình thức hoạt động của Đảng.",
       "lesson": 7,
       "source": [
-        "Thông tấn xã Việt Nam · Đại hội Đảng lần thứ II",
-        "https://daihoidang.vn/dai-hoi-dang-ii-khang-chien-kien-quoc-post5461.html"
-      ]
+        "Tư liệu Văn kiện Đảng · Đại hội II",
+        "https://tulieuvankien.dangcongsan.vn/upload/3000006/20251024/2aef4b85e835d9c2b85efe8fe9933040cac-dai-hoi-va-hoi-nghi-tw-cua-dcsvn-1930-2018.pdf#page=76"
+      ],
+      "provisional": true,
+      "note": "Bản lớp và Tuyển Sinh 247 chọn D. Lời Giải Hay chọn B. Trang tạm chấm B vì tư liệu của Đảng nhấn mạnh sự trưởng thành về tư tưởng và đường lối chính trị.",
+      "otherSources": [["Lời Giải Hay · Chọn B", "https://loigiaihay.com/de-kiem-tra-hoc-ki-1-de-so-21659665858-a115015.html"], ["Tuyển Sinh 247 · Chọn D", "https://tuyensinh247.com/bai-tap-722273.html"]],
+      "previousAnswer": "D",
+      "reviewFlag": true
     },
     {
       "number": 41,
@@ -4940,7 +4954,9 @@ window.QUIZ_TOPICS.push({
       "recap": "Sau năm 1954 đất nước tạm thời chia cắt. Miền Bắc xây dựng chủ nghĩa xã hội, miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân.",
       "explanation": "A nêu đủ đặc điểm tạm thời của giới tuyến quân sự và sự khác nhau về chế độ chính trị. C thiếu yếu tố tạm thời.",
       "lesson": 8,
-      "note": "Câu dẫn ban đầu là “Thực tiễn lịch sử nào là yếu tố quyết định nhân dân Việt Nam phải tiến hành đồng thời hai nhiệm vụ cách mạng trong thời kì 1954 - 1975?”. Bản luyện đã làm rõ phạm vi để chọn được một đáp án."
+      "note": "Câu dẫn ban đầu là “Thực tiễn lịch sử nào là yếu tố quyết định nhân dân Việt Nam phải tiến hành đồng thời hai nhiệm vụ cách mạng trong thời kì 1954 - 1975?”. Bản luyện đã làm rõ phạm vi để chọn được một đáp án.",
+      "source": ["SGK Lịch sử 12 · Tình hình hai miền sau năm 1954", "https://sgkvn.com/lop-12-15/giao-duc-viet-nam-5/chuong-iv-viet-nam-tu-nam-1954-den-nam-1975-658/bai-21-xay-dung-cnxh-o-mien-bac-dau-tranh-chong-de-quoc-mi-va-chinh-quyen-sai-gon-o-mien-nam-1954-1965-3040.html"],
+      "reviewFlag": true
     },
     {
       "number": 30,
@@ -5615,26 +5631,28 @@ window.QUIZ_TOPICS.push({
       "number": 62,
       "section": "Bài 8 · Kháng chiến chống Mỹ (1954–1975)",
       "type": "single",
-      "prompt": "Ý nghĩa lớn nhất cuộc Tổng tiến công và nổi dậy Mậu thân 1968 là",
+      "prompt": "Ý nghĩa lớn nhất của cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 là",
       "options": [
         "buộc Mỹ chấm dứt chiến tranh phá hoại miền Bắc.",
         "buộc Mỹ ngồi vào bàn đàm phán với ta tại hội nghị Pari.",
         "buộc Mỹ tuyên bố “phi Mỹ hóa” chiến tranh xâm lược.",
         "mở ra bước ngoặt mới cho cuộc kháng chiến."
       ],
-      "answer": 1,
+      "answer": 3,
       "keywords": [
-        "Mậu Thân",
-        "Xuân 1968"
+        "Mậu Thân 1968",
+        "Ý nghĩa lớn nhất"
       ],
-      "recap": "Đòn tiến công làm lung lay ý chí xâm lược, buộc Mỹ xuống thang, chấp nhận đàm phán và tuyên bố “phi Mỹ hóa” chiến tranh.",
-      "explanation": "Sau đòn tiến công Mậu Thân, Mỹ chấp nhận đàm phán với Việt Nam Dân chủ Cộng hòa tại Paris. Từ đây, ta kết hợp đấu tranh trên chiến trường với đấu tranh tại bàn đàm phán, mở ra cục diện “vừa đánh vừa đàm”.",
+      "recap": "Sau Mậu Thân 1968, Mỹ phải xuống thang chiến tranh, tuyên bố “phi Mỹ hóa” và chấp nhận đàm phán tại Paris.",
+      "explanation": "Câu hỏi nhấn mạnh “lớn nhất”. D bao quát bước chuyển của cả cuộc kháng chiến. Việc Mỹ chấp nhận đàm phán ở Paris là một kết quả cụ thể về ngoại giao, nên B phù hợp với câu 60 khi đề chỉ hỏi “một trong những ý nghĩa”.",
       "lesson": 8,
-      "note": "Bản sửa của lớp chọn B, nhấn mạnh kết quả ngoại giao cụ thể. D khái quát bước ngoặt của cuộc kháng chiến.",
+      "note": "Bản lớp chọn B. Hãy phân biệt yêu cầu của câu 60 và câu 62 cùng bài.",
       "source": [
-        "Quân đội nhân dân · Từ Mậu Thân đến bàn đàm phán Paris",
-        "https://www.qdnd.vn/tu-lieu-ho-so/ngay-nay-nam-xua/ngay-30-1-1968-la-ngay-mo-man-cuoc-tong-tien-cong-va-noi-day-xuan-mau-than-1968-682464"
-      ]
+        "Quân đội nhân dân · Bước ngoặt Mậu Thân 1968",
+        "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/tong-tien-cong-va-noi-day-tet-mau-than-1968-tong-dien-tap-cho-tong-tien-cong-va-noi-day-mua-xuan-1975-802555"
+      ],
+      "otherSources": [["VietJack · Ý nghĩa lớn nhất của Mậu Thân 1968", "https://khoahoc.vietjack.com/question/361645/y-nghia-lon-nhat-cua-cuoc-tong-tien-cong-va-noi-day-xuan-mau-than-1968-la-evhsg"]],
+      "previousAnswer": "B"
     },
     {
       "number": 63,
@@ -5731,18 +5749,20 @@ window.QUIZ_TOPICS.push({
         "Việt Nam hóa chiến tranh",
         "Đông Dương hóa chiến tranh."
       ],
-      "answer": 1,
+      "answer": 0,
       "keywords": [
-        "Chiến tranh phá hoại",
-        "1965–1968"
+        "Chiến tranh phá hoại lần thứ nhất",
+        "7-2-1965"
       ],
-      "recap": "Trong giai đoạn 1965–1968, Mỹ đưa quân chiến đấu vào miền Nam, đồng thời dùng không quân và hải quân đánh phá miền Bắc.",
-      "explanation": "Đáp án của lớp chọn B vì việc đưa quân Mỹ vào trực tiếp tham chiến là đặc điểm của “Chiến tranh cục bộ”. Dễ nhầm với A vì đầu năm 1965 là lúc chuyển chiến lược. Mỹ mở cuộc đánh phá miền Bắc ngày 7-2-1965, trước khi quân chiến đấu Mỹ đổ bộ vào Đà Nẵng tháng 3.",
+      "recap": "Ngày 7-2-1965, Mỹ chính thức mở cuộc chiến tranh phá hoại miền Bắc lần thứ nhất. Tháng 3-1965, quân chiến đấu Mỹ đổ bộ vào Đà Nẵng.",
+      "explanation": "Hãy xác định chiến lược ở miền Nam đúng lúc Mỹ bắt đầu đánh phá miền Bắc. Ngày 7-2-1965 vẫn thuộc giai đoạn “Chiến tranh đặc biệt”, nên chọn A. B dễ gây nhầm vì “Chiến tranh cục bộ” bắt đầu sau đó, cũng trong năm 1965.",
       "lesson": 8,
       "source": [
-        "Quân đội nhân dân · Chiến tranh phá hoại miền Bắc lần thứ nhất",
+        "Quân đội nhân dân · Mốc 7-2-1965",
         "https://www.qdnd.vn/vung-buoc-duoi-quan-ky-quyet-thang/lich-su-quan-doi-nhan-dan-viet-nam/quan-va-dan-mien-bac-danh-thang-chien-tranh-pha-hoai-lan-thu-nhat-cua-de-quoc-my-1965-1968-801443"
-      ]
+      ],
+      "otherSources": [["VietJack · Chiến lược ở miền Nam, câu 1", "https://vietjack.com/giai-bai-tap-lich-su-9/word/trac-nghiem-lich-su-9-bai-29.pdf#page=1"]],
+      "previousAnswer": "B"
     },
     {
       "number": 68,
@@ -7723,7 +7743,8 @@ window.QUIZ_TOPICS.push({
       "source": [
         "Cổng thông tin Chính phủ · Luật Biển Việt Nam, Điều 1",
         "https://vanban.chinhphu.vn/?docid=163056&pageid=27160"
-      ]
+      ],
+      "reviewFlag": true
     },
     {
       "number": 34,
@@ -7861,18 +7882,20 @@ window.QUIZ_TOPICS.push({
         "nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội.",
         "không ngừng củng cố và tăng cường khối đoàn kết dân tộc."
       ],
-      "answer": 3,
+      "answer": 1,
       "keywords": [
-        "Bài học",
-        "Đại đoàn kết"
+        "Nhân tố cơ bản nhất",
+        "Vai trò lãnh đạo của Đảng"
       ],
-      "recap": "Lòng yêu nước và khối đại đoàn kết là nguồn sức mạnh trong nước. Kết hợp với sức mạnh thời đại giúp phát huy nguồn lực quốc tế.",
-      "explanation": "Đáp án của lớp chọn D, nhấn mạnh sức mạnh của toàn dân. Chẳng hạn, khi Nam Bộ kháng chiến năm 1945, các địa phương cùng chi viện người và của cho tiền tuyến. Đó là biểu hiện cụ thể của đại đoàn kết dân tộc. B nói về vai trò lãnh đạo của Đảng.",
+      "recap": "Đường lối đúng đắn của Đảng giúp xác định mục tiêu, tập hợp lực lượng và lựa chọn cách đấu tranh phù hợp với từng giai đoạn.",
+      "explanation": "Cụm “nhân tố cơ bản nhất quyết định thắng lợi” hướng tới sự lãnh đạo đúng đắn của Đảng, nên chọn B. Đại đoàn kết dân tộc ở D là nguồn sức mạnh. Câu 47 cùng bài hỏi trực tiếp về nguồn sức mạnh ấy và đặt ý này ở C.",
       "lesson": 9,
       "source": [
-        "Nhân Dân · Sức mạnh đại đoàn kết dân tộc",
-        "https://nhandan.vn/chu-tich-nuoc-luong-cuong-moi-thang-loi-cua-dan-toc-deu-bat-nguon-tu-suc-manh-dai-doan-ket-post903184.html"
-      ]
+        "Quân đội nhân dân · Vai trò lãnh đạo của Đảng",
+        "https://www.qdnd.vn/ho-so-su-kien/ky-niem-85-nam-ngay-thanh-lap-dang-cong-san-viet-nam/thang-loi-cua-cach-mang-viet-nam-gan-lien-voi-vai-tro-lanh-dao-cua-dang-259668"
+      ],
+      "otherSources": [["VietJack · Đối chiếu câu 13 và câu 20", "https://vietjack.com/lich-su-12-cd/trac-nghiem-bai-9-dau-tranh-bao-ve-to-quoc-tu-sau-thang-4.jsp"]],
+      "previousAnswer": "D"
     },
     {
       "number": 41,
@@ -8033,7 +8056,9 @@ window.QUIZ_TOPICS.push({
       "recap": "Xu thế hòa hoãn Đông – Tây xuất hiện từ đầu thập niên 1970, trong khi quan hệ giữa các nước lớn và tình hình khu vực vẫn phức tạp.",
       "explanation": "Hòa hoãn Đông – Tây là một đặc điểm của bối cảnh sau tháng 4-1975, nhất là nửa sau thập niên 1970. Không nên coi xu thế này kéo dài liên tục từ 1945 đến nay.",
       "lesson": 9,
-      "note": "Câu dẫn ban đầu là “Yếu tố nào sau đây tác động đến công cuộc đấu tranh bảo vệ Tổ quốc từ 1945 đến nay?”. Bản luyện đã làm rõ phạm vi để chọn được một đáp án."
+      "note": "Câu dẫn ban đầu là “Yếu tố nào sau đây tác động đến công cuộc đấu tranh bảo vệ Tổ quốc từ 1945 đến nay?”. Bản luyện đã làm rõ phạm vi để chọn được một đáp án.",
+      "source": ["VietJack · Bối cảnh quốc tế, câu 21", "https://vietjack.com/lich-su-12-cd/trac-nghiem-bai-9-dau-tranh-bao-ve-to-quoc-tu-sau-thang-4.jsp"],
+      "reviewFlag": true
     },
     {
       "number": 49,

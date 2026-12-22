@@ -29,11 +29,20 @@ Bạn cũng có thể mở `index.html` trên máy. Tiến độ và **Sổ câu
 
 ## Đáp án và đề gốc
 
-Đã đối chiếu **305 câu** với bản sửa của lớp, gồm câu 199–207 của chủ đề 1, câu 192–204 của chủ đề 2, câu 114–130 của Bài 6 và toàn bộ Bài 7, 8, 9. Với 11 câu có cả chữ đỏ và tô vàng ở hai phương án khác nhau, trang chấm theo chữ đỏ.
+[Bảng đối chiếu 305 câu](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#doi-chieu) lấy đáp án trực tiếp từ phần làm bài. Bảng gồm câu 199–207 của Chủ đề 1, câu 192–204 của Chủ đề 2, câu 114–130 của Bài 6 và toàn bộ Bài 7, 8, 9. Bấm số câu để mở bài tập. Chọn **Chỉ xem 8 câu có lưu ý** để tra nhanh những câu cần đọc kĩ.
 
-Sáu câu đổi đáp án và lời giải gồm [Chủ đề 1 câu 199](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/1/178), [Bài 7 câu 9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/138), [Bài 7 câu 40](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/169), [Bài 8 câu 62](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/268), [Bài 8 câu 67](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/273) và [Bài 9 câu 40](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/372). Trang giữ các lựa chọn đã lưu và tính lại kết quả cùng Sổ câu sai theo đáp án mới.
+| Câu | Bản lớp | Bản đã đối chiếu |
+| --- | :---: | :---: |
+| [Chủ đề 1 · Câu 199](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/1/178) | B | D |
+| [Bài 7 · Câu 9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/138) | C | D |
+| [Bài 7 · Câu 40](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/169) | D | B (tạm chọn) |
+| [Bài 8 · Câu 62](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/268) | B | D |
+| [Bài 8 · Câu 67](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/273) | B | A |
+| [Bài 9 · Câu 40](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/372) | D | B |
 
-Những câu cần phân biệt giữa nhiều cách hiểu có ghi chú trong **Xem lời giải**. Một số câu có liên kết tới văn kiện, tư liệu lịch sử hoặc lời giải đối chiếu.
+Ở câu 40 Bài 7, [Lời Giải Hay](https://loigiaihay.com/de-kiem-tra-hoc-ki-1-de-so-21659665858-a115015.html) chọn B và [Tuyển Sinh 247](https://tuyensinh247.com/bai-tap-722273.html) chọn D. Trang tạm chấm B. Trong bảng đối chiếu, dấu * đánh dấu 8 câu có lưu ý. Mở **Xem lời giải** sau khi chấm để đọc ghi chú và nguồn tham khảo.
+
+Trang giữ nguyên các lựa chọn đã lưu. Điểm và **Sổ câu sai** tự cập nhật theo đáp án mới.
 
 - Giữ số câu của tài liệu, kể cả chỗ lặp và nhảy số. Bài 6 chuyển từ 25 sang 27. Câu 206 chủ đề 1 có ba lựa chọn.
 - Trong các câu có hiệu đính nội dung, xem ghi chú **Đề gốc** để đối chiếu. Ví dụ, [câu 32 Bài 8](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/238) làm rõ thuật ngữ về thành phần kinh tế. [Câu 33 Bài 9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/365) dùng [Điều 1 Luật Biển Việt Nam năm 2012](https://vanban.chinhphu.vn/?docid=163056&pageid=27160) để xác định văn bản nêu tên hai quần đảo.

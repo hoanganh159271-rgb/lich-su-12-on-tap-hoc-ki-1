@@ -2854,12 +2854,13 @@ window.QUIZ_TOPICS.push({
         "mở đầu quá trình giải thể của chủ nghĩa thực dân mới ở các nước thuộc địa.",
         "khép lại trật tự thế giới cũ và xác lập trật tự thế giới “hai cực” đối lập."
       ],
-      "answer": 1,
-      "keywords": ["I-an-ta", "Pốt-xđam", "khuôn khổ mới"],
-      "recap": "Các thỏa thuận về khu vực đóng quân và phạm vi ảnh hưởng đặt cơ sở cho sự phân chia thế giới thành hai cực.",
-      "explanation": "Từ “vì” yêu cầu tìm cơ sở hình thành trật tự mới. Các nước thắng trận thỏa thuận về nơi đóng quân và phạm vi ảnh hưởng ở châu Âu, châu Á. B nêu nội dung thỏa thuận, còn D mô tả kết quả là sự hình thành hai cực.",
-      "note": "Bản sửa của lớp đánh dấu B bằng chữ đỏ. Cụm “phân chia xong” ở đây chỉ những thỏa thuận lớn năm 1945. Trật tự hai cực còn tiếp tục hình thành sau chiến tranh.",
-      "source": ["THPT Thủ Đức · Trật tự thế giới hai cực I-an-ta", "https://filethpt.hcm.edu.vn/data/doc/2025/thptthuduc/tosu/2025_3/23/de-cuong-on-tn-su-12-24-25_233202513.pdf#page=4"]
+      "answer": 3,
+      "keywords": ["I-an-ta", "Pốt-xđam", "Trật tự hai cực"],
+      "recap": "Năm 1945, các thỏa thuận ở I-an-ta và Pốt-xđam đặt nền móng cho trật tự hai cực do Mỹ và Liên Xô đứng đầu.",
+      "explanation": "D nêu được sự thay đổi của trật tự thế giới sau chiến tranh. B nói “đã phân chia xong”, trong khi các thỏa thuận năm 1945 mới định hình phạm vi ảnh hưởng của các cường quốc.",
+      "note": "Ở đề đối chiếu, ý “khép lại trật tự thế giới cũ và xác lập trật tự thế giới hai cực” nằm ở B. Trong đề này, ý đó nằm ở D.",
+      "source": ["VietJack · Cùng câu hỏi, khác thứ tự phương án", "https://khoahoc.vietjack.com/question/1477681/nhung-quyet-dinh-cua-hoi-nghi-i-an-ta-cung-su-thoa-thuan-cua-lien-xo-my-va-anh-o-hoi-nghi-pot-xdam-1"],
+      "previousAnswer": "B"
     },
     {
       "number": 200,
@@ -3023,11 +3024,12 @@ window.QUIZ_TOPICS.push({
       "recap": "Đại hội đồng Liên hợp quốc thông qua Tuyên ngôn Quốc tế Nhân quyền tại Paris. Điều 1 nói về tự do, bình đẳng, lí trí và lương tâm.",
       "explanation": "Cụm “lí trí và lương tâm” và lời kêu gọi đối xử như anh em nằm trong Điều 1 Tuyên ngôn Quốc tế Nhân quyền, thông qua ngày 10-12-1948.",
       "passage": "“Mọi người sinh ra đều được tự do và bình đẳng về nhân quyền và các quyền. Mọi người đều được tạo hóa ban cho lí trí và lương tâm và cần phải đối xử với nhau bằng tình anh em.”",
-      "note": "Cả hai bản tài liệu chỉ có ba phương án A, B, C.",
+      "note": "Tài liệu chỉ có ba lựa chọn A, B, C. Trong bản dịch Điều 1, cụm “nhân quyền và các quyền” ở đề cần hiểu là “nhân phẩm và quyền”.",
       "source": [
-        "Liên hợp quốc · Tuyên ngôn Quốc tế Nhân quyền",
-        "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
-      ]
+        "Liên hợp quốc · Điều 1, bản tiếng Việt",
+        "https://searchlibrary.ohchr.org/nanna/record/5984/files/vietnam.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=77"
+      ],
+      "reviewFlag": true
     },
     {
       "number": 207,

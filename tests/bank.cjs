@@ -17,7 +17,11 @@ for (const q of bank) {
   const accepted = q.accepted || [q.answer];
   assert.ok(accepted.includes(q.answer) && accepted.every(i=>Number.isInteger(i) && q.options[i]),label);
   if (q.passage) assert.ok(validText(q.passage),label);
-  if (q.source) assert.ok(validText(q.source[0]) && new URL(q.source[1]).protocol==='https:',label);
+  for (const [title,url] of [q.source,...(q.otherSources||[])].filter(Boolean)) {
+    assert.ok(validText(title) && new URL(url).protocol==='https:',label);
+  }
+  if (q.reviewFlag) assert.ok(validText(q.note),label);
+  if (q.previousAnswer) assert.ok(q.options['ABCD'.indexOf(q.previousAnswer)] && q.previousAnswer!=='ABCD'[q.answer] && q.source,label);
   // Cùng câu dẫn và cùng lựa chọn thì đáp án phải trùng nội dung, kể cả khi đảo thứ tự.
   const id = JSON.stringify([q.prompt,q.passage||'',q.options.slice().sort()]);
   const correct = accepted.map(i=>q.options[i]).sort();
@@ -43,15 +47,19 @@ function checkBlock(rows, numbers, lesson, answers) {
 checkBlock(vietnam.slice(0,112),range(1,113).filter(n=>n!==26),6,
   'ABDADAADCCADACDADAADBCAACDDCADBBCADCDDCABBAABCAAABCBCDDABACACAACDDAACBBBCACDABAACADBDCDADAABBABADCCADCCADAACAAAD');
 
-// Đáp án theo từng nhóm trong bản sửa của lớp. Chữ đỏ được ưu tiên khi có cả hai màu.
+// Đáp án theo từng nhóm trong bảng đối chiếu 305 câu, kể cả câu 40 Bài 7 tạm chọn B.
 const blocks = [
-  [world.slice(177), range(199,207), undefined, 'BBBDACCCD'],
+  [world.slice(177), range(199,207), undefined, 'DBBDACCCD'],
   [asean.slice(175), range(192,204), undefined, 'ADCAAAABADABA'],
   [vietnam.slice(112,129), range(114,130), 6, 'DADCADADABBABCACD'],
-  [vietnam.slice(129,206), range(1,77), 7, 'CCACADADCCCABBBDDBADBCDCCBDBCDCBBCCCBADDDCBBCDCBCCDADBCACCAABADBBADACBACBACBC'],
-  [vietnam.slice(206,332), range(1,126), 8, 'ACBBCABAAADACDBABCABBDADAACBACAAAACAAABABBBDDDBAABDBAACCDCCBCBCDCCBDBACDBABCBACCCADDDACADCDDABCABBDDCADBABDDDBDBBBABABCDDBBBAC'],
-  [vietnam.slice(332), range(1,63), 9, 'CDBCDADDBBAACDBADADDAAAADDCBBAABCABACAADCDCCCBCCABBCDBABBAADDBB'],
+  [vietnam.slice(129,206), range(1,77), 7, 'CCACADADDCCABBBDDBADBCDCCBDBCDCBBCCCBADBDCBBCDCBCCDADBCACCAABADBBADACBACBACBC'],
+  [vietnam.slice(206,332), range(1,126), 8, 'ACBBCABAAADACDBABCABBDADAACBACAAAACAAABABBBDDDBAABDBAACCDCCBCDCDCCADBACDBABCBACCCADDDACADCDDABCABBDDCADBABDDDBDBBBABABCDDBBBAC'],
+  [vietnam.slice(332), range(1,63), 9, 'CDBCDADDBBAACDBADADDAAAADDCBBAABCABACAABCDCCCBCCABBCDBABBAADDBB'],
 ];
 const count = blocks.reduce((sum,block)=>sum+checkBlock(...block),0);
 assert.equal(count,305);
-console.log('Đã kiểm tra '+bank.length+' câu, trong đó có '+count+' câu đối chiếu với đáp án của lớp.');
+const matched=blocks.flatMap(([rows])=>rows);
+assert.deepEqual(bank.filter(q=>q.previousAnswer),[world[177],vietnam[137],vietnam[168],vietnam[267],vietnam[272],vietnam[371]]);
+assert.deepEqual(matched.filter(q=>q.provisional),[vietnam[168]]);
+assert.equal(matched.filter(q=>q.reviewFlag).length,8);
+console.log('Đã kiểm tra '+bank.length+' câu, trong đó có '+count+' câu khớp với bảng đối chiếu cuối học kì I.');

@@ -2983,8 +2983,10 @@ window.QUIZ_TOPICS.push({
         "Ba trụ cột"
       ],
       "recap": "Ba trụ cột là Chính trị – An ninh, Kinh tế và Văn hóa – Xã hội. Cộng đồng chính thức hình thành ngày 31-12-2015.",
-      "explanation": "Ba vế mô tả định hướng trong kế hoạch xây dựng Cộng đồng. Các phương án còn lại chỉ nói về cách vận hành hoặc quan hệ đối ngoại.",
-      "note": "Đề dùng “kế hoạch” theo nghĩa định hướng xây dựng cộng đồng. Câu trích mô tả mục tiêu chung của cả ba trụ cột."
+      "explanation": "Cả ba vế cùng mô tả mục tiêu xây dựng Cộng đồng ASEAN. A gần nhất với ý này. B và D nói về cách vận hành, còn C chỉ đề cập quan hệ đối ngoại.",
+      "note": "Đề thiếu phương án “mục tiêu chung của Cộng đồng ASEAN”. Đề dùng từ “kế hoạch” ở A nên cách diễn đạt chưa thật chính xác.",
+      "source": ["Bộ Ngoại giao · Mục tiêu xây dựng Cộng đồng ASEAN", "https://vnembassy-oslo.mofa.gov.vn/vi/web/guest/tin-chi-tiet/chi-tiet/-phat-bieu-cua-pho-thu-tuong-pham-binh-minh-ve-cong-dong-asean-va-su-tham-gia-cua-viet-nam--139.html"],
+      "reviewFlag": true
     },
     {
       "number": 199,

@@ -152,8 +152,80 @@ function showHome() {
     <p class="kicker light"><span></span> Ôn tập học kì I</p>
     <h1>Trắc nghiệm <em>Lịch sử 12</em></h1>
     <div class="hero-meta"><span>${icon('book')} ${topics.length} chủ đề</span><i></i><span>${icon('stack')} ${total} câu hỏi</span></div></div></section>
-    <section class="library"><div class="section-title"><h2>Chọn chủ đề</h2><a class="cue-link" href="#tu-khoa">${icon('book')} Sổ từ khóa</a></div>
+    <section class="library"><div class="section-title"><h2>Chọn chủ đề</h2><div class="library-links">
+      <a class="cue-link" href="#doi-chieu">${icon('checkCircle')} Đáp án 305 câu</a>
+      <a class="cue-link" href="#tu-khoa">${icon('book')} Sổ từ khóa</a>
+    </div></div>
     <div class="cards">${[...topics.filter(t=>t.id===3),...topics.filter(t=>t.id!==3)].map(topicCard).join('')}</div></section>`;
+}
+
+// Tra theo số in trên đề, nhưng giữ nguyên vị trí dùng để chấm và lưu tiến độ.
+function showAnswerSheet() {
+  const limits = {1:[199,207],2:[192,204],6:[114,130],7:[1,77],8:[1,126],9:[1,63]};
+  const groups = new Map();
+  const changed = [];
+  let total = 0, flagged = 0;
+  for (const topic of topics) {
+    topic.questions.forEach((q,index)=>{
+      const range = limits[q.lesson || topic.id];
+      if (!range || q.number<range[0] || q.number>range[1]) return;
+      const label=q.lesson ? 'Bài '+q.lesson : 'Chủ đề '+topic.id;
+      if (!groups.has(label)) groups.set(label,{title:lessonTitles[q.lesson]||topicNames[topic.id],items:[]});
+      const row={q,label,url:quizLink(topic,index)};
+      groups.get(label).items.push(row);
+      total++;
+      if(q.reviewFlag) flagged++;
+      if(q.previousAnswer) changed.push(row);
+    });
+  }
+  const revisions=changed.map(({q,label,url})=>`
+    <details class="revision">
+      <summary><span><small>${label} · Câu ${q.number}${q.provisional?' · Tạm chọn':''}</small>${esc(q.keywords[0])}</span>
+        <span class="revision-key">${q.previousAnswer} → <b>${letters[q.answer]}</b></span>${icon('right')}</summary>
+      <div class="revision-info">
+        <strong>${esc(q.options[q.answer])}</strong>
+        <p>${esc(q.explanation)}</p>
+        ${q.provisional?`<p class="key-caution">${esc(q.note)}</p>`:''}
+        <a class="cue-link" href="${url}">Mở câu ${q.number} ${icon('right')}</a>
+      </div>
+    </details>`).join('');
+  const sections=Array.from(groups,([label,{title,items}])=>{
+    const cells=items.map(({q,url})=>`<a href="${url}" class="key-cell${q.previousAnswer?' updated':''}" ${q.reviewFlag?'data-flagged':''}
+      aria-label="${label}, câu ${q.number}, đáp án ${letters[q.answer]}${q.reviewFlag?', có lưu ý':''}">
+      ${q.number} <b>${letters[q.answer]}${q.reviewFlag?'*':''}</b></a>`).join('');
+    return `<details class="key-group">
+      <summary><span><small>${label} · Câu ${items[0].q.number}–${items.at(-1).q.number}</small>${esc(title)}</span>
+        <span class="key-total">${items.length} câu</span>${icon('right')}</summary>
+      <div class="key-cells">${cells}</div>
+    </details>`;
+  }).join('');
+  main.innerHTML=`<a class="back" href="#chu-de">${icon('left')} Chủ đề</a>
+    <div class="key-heading">
+      <section class="page-title"><p class="kicker">Ôn tập học kì I</p><h1>Đối chiếu ${total} câu</h1></section>
+    </div>
+    <div class="key-columns">
+      <section><h2>${changed.length} câu đổi đáp án</h2>
+        <p>Mở từng câu để xem lý do. Riêng câu 40 Bài 7 tạm chọn B vì các nguồn còn khác nhau.</p>
+        <div class="key-rows">${revisions}</div>
+      </section>
+      <section><h2>Tra theo bài</h2>
+        <p>Chọn số câu để làm bài. Chữ đậm màu nâu là đáp án đã đổi. Dấu * chỉ câu có lưu ý trong lời giải.</p>
+        <label class="key-filter"><input type="checkbox" id="flagged-only"> Chỉ xem ${flagged} câu có lưu ý</label>
+        <div class="key-rows">${sections}</div>
+      </section>
+    </div>`;
+  const filter=main.querySelector('#flagged-only');
+  const groupsOnPage=main.querySelectorAll('.key-group');
+  filter.onchange=()=>{
+    for(const group of groupsOnPage) {
+      const cells=group.querySelectorAll('.key-cell');
+      for(const cell of cells) cell.hidden=filter.checked && !cell.hasAttribute('data-flagged');
+      const count=group.querySelectorAll('.key-cell:not([hidden])').length;
+      group.hidden=count===0;
+      group.querySelector('.key-total').textContent=count+' câu';
+      group.open=filter.checked && count>0;
+    }
+  };
 }
 
 function showReview() {
@@ -360,10 +432,13 @@ function helpPanel() {
   const {q, locked, picked}=practice;
   const correct=correctOptions(q);
   const verdict=correct.map(i=>`<p class="answer-line"><b>${letters[i]}</b><span>${esc(q.options[i])}</span></p>`).join('');
-  const detail=locked ? `<section class="answer-key"><h3>${correct.length>1?'Các đáp án được tính đúng':'Đáp án đúng'}${!correct.includes(picked)?' · Bạn chọn '+letters[picked]:''}</h3>${verdict}</section>`:'';
-  const source=q.source ? `<a class="reference" href="${esc(q.source[1])}" target="_blank" rel="noopener noreferrer">${icon('book')}${esc(q.source[0])} ↗</a>`:'';
+  const verdictTitle=q.provisional?'Đáp án tham khảo':correct.length>1?'Các đáp án được tính đúng':'Đáp án đúng';
+  const detail=locked ? `<section class="answer-key"><h3>${verdictTitle}${!correct.includes(picked)?' · Bạn chọn '+letters[picked]:''}</h3>${verdict}</section>`:'';
+  const references=[q.source,...(q.otherSources||[])].filter(Boolean).map(([name,url])=>
+    `<a class="reference" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${icon('book')}${esc(name)} ↗</a>`).join('');
+  const source=references ? `<div class="references">${references}</div>` : '';
   const solution=locked ? `<section class="solution"><h3>${correct.length>1?'Vì sao có hai đáp án?':'Giải thích'}</h3>
-      <p>${esc(q.explanation)}</p>${q.note?`<p class="note"><b>Đề gốc</b> ${esc(q.note)}</p>`:''}${source}</section>`:'';
+      <p>${esc(q.explanation)}</p>${q.note?`<p class="note"><b>${q.reviewFlag?'Lưu ý':'Đề gốc'}</b> ${esc(q.note)}</p>`:''}${source}</section>`:'';
   panel('study-help', (locked?'Lời giải':'Từ khóa')+(q.lesson?' · Bài '+q.lesson:'')+' · Câu '+q.number, `${detail}${memoryBox(q)}${solution}`);
 }
 function sourcePanel() {
@@ -686,6 +761,7 @@ function render() {
   document.body.removeAttribute('data-readsize');
   refreshNav(view==='cau-sai'||review);
   if (view==='tu-khoa') showKeywords(topic);
+  else if (view==='doi-chieu') showAnswerSheet();
   else if (view==='cau-sai') showReview();
   else if (view==='ket-qua' && topic) showResult(topic);
   else if ((view==='luyen'||review) && topic?.questions[index]) showQuestion(route);
