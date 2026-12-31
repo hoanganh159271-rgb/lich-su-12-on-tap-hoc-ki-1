@@ -12,6 +12,17 @@ Chủ đề 3 có 129 câu về Cách mạng tháng Tám, 77 câu về kháng ch
 
 Bạn cũng có thể mở `index.html` trên máy. Tiến độ và **Sổ câu sai** được lưu trong trình duyệt đang dùng. Các câu đã có vẫn ở vị trí cũ để giữ nguyên lịch sử làm bài.
 
+## Làm lại và luyện nhanh
+
+- **Làm lại từ đầu** ở trang chủ cho phép chọn một bài, một nhóm câu, một chủ đề hoặc toàn bộ 769 câu. Kiểm tra số đáp án và số câu sai sẽ bị xóa trước khi xác nhận. Bạn cũng có thể vào **Tiến độ** hoặc mở lưới câu hỏi khi đang học để làm lại phần đang xem.
+- **Làm lại** sau khi chấm một câu sẽ bỏ đáp án của câu đó, kể cả khi tải lại trang. Trong Sổ câu sai, câu vẫn ở trong sổ cho tới khi bạn trả lời đúng. Trong lượt luyện nhanh, nút này chỉ bỏ lựa chọn trong lượt.
+- **Hoàn tác** khôi phục lần đặt lại gần nhất trong thẻ đang mở. Hãy bấm trước khi chấm câu tiếp theo, bắt đầu lượt mới, đặt lại lần nữa hoặc tải lại trang. Cỡ chữ và chế độ chấm luôn được giữ lại.
+- **Luyện nhanh** cho phép làm 10, 20, 40 câu hoặc tất cả, theo thứ tự đề hoặc trộn ngẫu nhiên. Chọn tất cả câu, câu chưa làm hoặc chỉ câu sai. Nếu số câu phù hợp ít hơn số đã chọn, lượt luyện dùng hết số câu hiện có và không lấy trùng vị trí.
+- Lượt mới ẩn đáp án cũ. Mỗi lần chấm sẽ cập nhật kết quả chung và Sổ câu sai. Câu bỏ qua giữ nguyên kết quả trước đó. Trang chủ cho phép tiếp tục lượt gần nhất, kể cả khi tải lại. Từ kết quả lượt luyện, bạn có thể làm nốt các câu đã bỏ qua, ôn riêng câu sai hoặc làm lại cả lượt.
+- Trong **Sổ từ khóa**, tìm một khoảng như “Bài 8 câu 60–70”, rồi chọn **Luyện các câu này**. Từ **Đối chiếu 305 câu**, có thể luyện cả 305 câu hoặc bật bộ lọc để luyện 8 câu có lưu ý.
+
+Trình duyệt lưu một lượt luyện nhanh gần nhất. Đặt lại một phần chỉ xóa đáp án thuộc phần đó. Nếu cả lượt nằm trong phần đã chọn, lượt đó cũng bị xóa. Liên kết đến lượt riêng chỉ dùng được trong trình duyệt đã lưu lượt ấy.
+
 ## Làm bài trên điện thoại và máy tính
 
 - Chọn một phương án rồi bấm **Kiểm tra**. Bật **Chấm ngay** nếu bạn muốn xem kết quả ngay khi chọn. Bấm **Làm lại** để đổi đáp án.
@@ -54,6 +65,6 @@ Có thể tra thêm [các mốc kết nạp thành viên ASEAN](https://asean.or
 
 ## Kiểm tra dữ liệu
 
-Chạy `node tests/bank.cjs` ở thư mục gốc để kiểm tra số lượng, thứ tự và vị trí đáp án, tư liệu, liên kết và các trường dữ liệu của từng câu. Bộ kiểm tra giúp phát hiện lỗi nhập liệu khi cập nhật.
+Chạy `node tests/bank.cjs` ở thư mục gốc để kiểm tra số lượng, thứ tự và vị trí đáp án, tư liệu, liên kết và các trường dữ liệu của từng câu. Chạy thêm `node tests/study.cjs` để kiểm tra cách chấm, khôi phục tiến độ cũ, đặt lại theo phạm vi và chọn câu cho lượt luyện nhanh.
 
 Dữ liệu địa lý minh họa thuộc phạm vi công cộng của [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/). Phông Spectral được phân phối theo [SIL Open Font License](./fonts/OFL.txt).

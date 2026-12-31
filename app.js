@@ -4,26 +4,30 @@ const topics = window.QUIZ_TOPICS || [];
 const main = document.getElementById('main');
 const storageKey = 'su-ky-12-hki-v1';
 const letters = 'ABCD';
-let progress = readProgress();
+const ready = typeof createStudyBank==='function' && [1,2,3].every(id=>
+  topics.some(topic=>topic.id===id && topic.questions?.length));
+const bank = ready ? createStudyBank(topics) : null;
 let page = 0;
 const pageSize = 20;
 let canSave = true;
+let undoReset = null;
+let progress = ready ? readProgress() : null;
 
-function readProgress() {
-  try {
-    const stored = JSON.parse(localStorage.getItem(storageKey) || '{}');
-    return { answers: stored?.answers || {}, last: stored?.last || {} };
-  } catch {
-    return { answers: {}, last: {} };
-  }
+function storageWarning() {
+  canSave = false;
+  document.getElementById('storage-note').textContent = 'Tiến độ chỉ được giữ trong phiên này.';
 }
-
+function readProgress() {
+  let raw;
+  try { raw=localStorage.getItem(storageKey); }
+  catch { storageWarning(); }
+  try { return bank.restore(JSON.parse(raw || '{}')); }
+  catch { return bank.restore(); }
+}
 function saveProgress() {
-  try { localStorage.setItem(storageKey, JSON.stringify(progress)); }
-  catch {
-    canSave = false;
-    document.getElementById('storage-note').textContent = 'Tiến độ chỉ được giữ trong phiên này.';
-  }
+  if (!canSave) return;
+  try { localStorage.setItem(storageKey,JSON.stringify(progress)); }
+  catch { storageWarning(); }
 }
 
 function esc(value) {
@@ -48,24 +52,10 @@ function icon(name) {
   return '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+paths[name]+'</svg>';
 }
 
-function key(topic, index) { return topic.id + '-' + index; }
-function answerAt(topic, index) {
-  const value = progress.answers[key(topic,index)];
-  return Number.isInteger(value) && value >= 0 && value < topic.questions[index].options.length ? value : null;
-}
-function correctOptions(q) { return q.accepted || [q.answer]; }
-function statusAt(topic, index) {
-  const answer = answerAt(topic,index);
-  if (answer === null) return 'new';
-  const q = topic.questions[index];
-  if (q.ungraded) return 'read';
-  return correctOptions(q).includes(answer) ? 'correct' : 'wrong';
-}
-function stats(topic) {
-  const totals = {new:0,correct:0,wrong:0,read:0};
-  topic.questions.forEach((_,index) => totals[statusAt(topic,index)]++);
-  return totals;
-}
+function topicScope(topic) { return bank.scopes.get('t'+topic.id); }
+function rowAt(topic,index) { return topicScope(topic).rows[index]; }
+function statusAt(topic,index) { return bank.status(rowAt(topic,index),progress.answers); }
+function stats(topic) { return bank.stats(topicScope(topic).rows,progress.answers); }
 function quizLink(topic,index,retry=false) { return '#' + (retry ? 'on-lai' : 'luyen') + '/' + topic.id + '/' + (index+1); }
 function lastIndex(topic) {
   const idx = progress.last[topic.id];
@@ -77,7 +67,7 @@ function refreshNav(isReview) {
   document.getElementById('keywords-nav').toggleAttribute('data-active',inCues);
   document.getElementById('topics-nav').toggleAttribute('data-active',!isReview && !inCues);
   document.getElementById('review-nav').toggleAttribute('data-active',isReview);
-  const wrong = topics.reduce((n,t) => n + stats(t).wrong,0);
+  const wrong = bank.stats(bank.all.rows,progress.answers).wrong;
   document.getElementById('wrong-count').textContent = wrong ? String(wrong) : '';
 }
 
@@ -89,25 +79,22 @@ const lessonTitles = {
 const lessonYears = {6:'1945', 7:'1945–1954', 8:'1954–1975', 9:'Sau tháng 4-1975'};
 
 // Giữ nguyên khóa theo vị trí trong chủ đề. Số in trên đề có thể lặp hoặc nhảy.
-function groupIndexes(topic,section) {
-  return topic.questions.flatMap((q,i)=>q.section===section?[i]:[]);
-}
 function studyGroup(topic,section) {
-  const ids=groupIndexes(topic,section);
-  const done=ids.filter(i=>answerAt(topic,i)!==null).length;
-  const last=progress.last['lesson-'+topic.questions[ids[0]].lesson];
-  const start=ids.includes(last) ? ids.indexOf(last) : 0;
-  const next=[...ids.slice(start),...ids.slice(0,start)].find(i=>answerAt(topic,i)===null);
-  return {ids,done,next:next??ids[0]};
+  const {rows}=bank.sections.get(topic.id).get(section);
+  const lesson=rows[0].q.lesson;
+  const last=progress.last[lesson?'lesson-'+lesson:topic.id];
+  const start=Math.max(0,rows.findIndex(row=>row.index===last));
+  const open=bank.nextOpen(rows,progress.answers,start);
+  const done=rows.length-bank.stats(rows,progress.answers).new;
+  return {total:rows.length,done,next:rows[Math.max(0,open)].index};
 }
 function lessonCard(topic) {
   const {questions}=topic;
   const done=questions.length-stats(topic).new;
-  const groups=[...new Set(questions.map(q=>q.section))];
+  const groups=Array.from(bank.sections.get(topic.id).keys());
   const links=groups.map(section=>{
-    const {ids,done,next}=studyGroup(topic,section);
+    const {total,done,next}=studyGroup(topic,section);
     const {lesson}=questions[next];
-    const total=ids.length;
     const action=done===total?'Xem lại':done?'Tiếp tục từ':'Bắt đầu từ';
     return `<a class="lesson" data-lesson="${lesson}" href="${quizLink(topic,next)}" aria-label="Bài ${lesson} · ${lessonTitles[lesson]} · ${action} câu ${questions[next].number} · Đã làm ${done} trên ${total} câu">
       <span class="lesson-id">Bài ${lesson}</span>
@@ -118,13 +105,15 @@ function lessonCard(topic) {
     </a>`;
   }).join('');
   const last=lastIndex(topic);
-  const resume=done && done<questions.length ? studyGroup(topic,questions[last].section) : null;
+  const group=studyGroup(topic,questions[last].section);
+  const resume=!done || done===questions.length ? -1 : group.done<group.total ?
+    group.next : bank.nextOpen(topicScope(topic).rows,progress.answers,last);
   return `<article class="topic-card topic-3">
     <div class="lesson-heading"><div><p class="kicker">Chủ đề 03 <span>${done?done+'/':''}${questions.length} câu</span></p>
       <h3>${esc(topic.title)}</h3></div>
       <div class="lesson-actions">
         <a class="topic-results" href="#ket-qua/3">Tiến độ ${icon('right')}</a>
-        ${resume && resume.done<resume.ids.length ? `<a class="btn topic-btn" href="${quizLink(topic,resume.next)}">Tiếp bài ${questions[last].lesson} · Câu ${questions[resume.next].number} ${icon('right')}</a>` : ''}
+        ${resume>=0 ? `<a class="btn topic-btn" href="${quizLink(topic,resume)}">Tiếp bài ${questions[resume].lesson} · Câu ${questions[resume].number} ${icon('right')}</a>` : ''}
       </div>
     </div>
     <div class="lesson-grid">${links}</div>
@@ -135,6 +124,7 @@ function topicCard(topic) {
   const count = topic.questions.length;
   const done = count - stats(topic).new;
   const doneAll = done === count;
+  const next = bank.nextOpen(topicScope(topic).rows,progress.answers,lastIndex(topic));
   const added=topic.questions.findIndex(q=>q.number===(topic.id===1?200:193));
   const bonus=added<0?'':`<a class="bonus" href="${quizLink(topic,added)}"><span>Bổ sung</span> Câu ${topic.questions[added].number}–${topic.questions[count-1].number} ${icon('right')}</a>`;
   const art = topic.id === 1 ? 'world.webp' : 'asean.webp';
@@ -142,8 +132,8 @@ function topicCard(topic) {
     <div class="card-main"><div class="card-map" style="background-image:url('./${art}')" aria-hidden="true"></div>
       <div class="card-text"><p class="kicker">Chủ đề ${String(topic.id).padStart(2,'0')}</p>
       <h3>${esc(topic.title)}</h3><p class="card-meta">${icon('stack')} ${count} câu hỏi</p></div></div>
-    <div class="card-base"><div class="card-progress"><span>${done ? `${done}/${count} câu đã làm` : 'Chưa bắt đầu'}</span><progress value="${done}" max="${count}" aria-label="Tiến độ chủ đề ${topic.id}"></progress></div>
-    <a class="btn topic-btn" href="${doneAll ? '#ket-qua/'+topic.id : quizLink(topic,lastIndex(topic))}">${doneAll ? 'Xem kết quả' : done ? 'Tiếp tục ôn' : 'Vào ôn tập'}</a></div>${bonus}</article>`;
+    <div class="card-base"><a class="card-progress" href="#ket-qua/${topic.id}" aria-label="Tiến độ chủ đề ${topic.id}, đã làm ${done} trên ${count} câu"><span>${done ? `${done}/${count} câu đã làm` : 'Tiến độ'} ${icon('right')}</span><progress value="${done}" max="${count}" aria-label="Tiến độ chủ đề ${topic.id}"></progress></a>
+    <a class="btn topic-btn" href="${doneAll ? '#ket-qua/'+topic.id : quizLink(topic,next)}">${doneAll ? 'Xem kết quả' : done ? 'Tiếp tục ôn' : 'Vào ôn tập'}</a></div>${bonus}</article>`;
 }
 
 function showHome() {
@@ -152,6 +142,7 @@ function showHome() {
     <p class="kicker light"><span></span> Ôn tập học kì I</p>
     <h1>Trắc nghiệm <em>Lịch sử 12</em></h1>
     <div class="hero-meta"><span>${icon('book')} ${topics.length} chủ đề</span><i></i><span>${icon('stack')} ${total} câu hỏi</span></div></div></section>
+    ${studyBar()}
     <section class="library"><div class="section-title"><h2>Chọn chủ đề</h2><div class="library-links">
       <a class="cue-link" href="#doi-chieu">${icon('checkCircle')} Đáp án 305 câu</a>
       <a class="cue-link" href="#tu-khoa">${icon('book')} Sổ từ khóa</a>
@@ -164,6 +155,7 @@ function showAnswerSheet() {
   const limits = {1:[199,207],2:[192,204],6:[114,130],7:[1,77],8:[1,126],9:[1,63]};
   const groups = new Map();
   const changed = [];
+  const matched = [];
   let total = 0, flagged = 0;
   for (const topic of topics) {
     topic.questions.forEach((q,index)=>{
@@ -173,6 +165,7 @@ function showAnswerSheet() {
       if (!groups.has(label)) groups.set(label,{title:lessonTitles[q.lesson]||topicNames[topic.id],items:[]});
       const row={q,label,url:quizLink(topic,index)};
       groups.get(label).items.push(row);
+      matched.push(rowAt(topic,index));
       total++;
       if(q.reviewFlag) flagged++;
       if(q.previousAnswer) changed.push(row);
@@ -202,6 +195,7 @@ function showAnswerSheet() {
   main.innerHTML=`<a class="back" href="#chu-de">${icon('left')} Chủ đề</a>
     <div class="key-heading">
       <section class="page-title"><p class="kicker">Ôn tập học kì I</p><h1>Đối chiếu ${total} câu</h1></section>
+      <button class="btn drill-button" id="drill-key" aria-haspopup="dialog">${icon('stack')} Luyện ${total} câu</button>
     </div>
     <div class="key-columns">
       <section><h2>${changed.length} câu đổi đáp án</h2>
@@ -216,7 +210,10 @@ function showAnswerSheet() {
     </div>`;
   const filter=main.querySelector('#flagged-only');
   const groupsOnPage=main.querySelectorAll('.key-group');
+  const drillKey=main.querySelector('#drill-key');
+  drillKey.onclick=()=>drillPanel(bank.all,'all',filter.checked?matched.filter(row=>row.q.reviewFlag):matched);
   filter.onchange=()=>{
+    drillKey.innerHTML=icon('stack')+' Luyện '+(filter.checked?flagged:total)+' câu';
     for(const group of groupsOnPage) {
       const cells=group.querySelectorAll('.key-cell');
       for(const cell of cells) cell.hidden=filter.checked && !cell.hasAttribute('data-flagged');
@@ -238,29 +235,44 @@ function showReview() {
     }).filter(Boolean);
     return rows.length ? `<section class="review-group"><h2>Chủ đề ${topic.id} · ${esc(topic.title)}</h2>${rows.join('')}</section>` : '';
   }).join('');
-  main.innerHTML = `<section class="page-title"><p class="kicker">Ôn tập cá nhân</p><h1>Sổ câu sai</h1><p>${count ? count + ' câu cần ôn lại. Trả lời đúng để đưa câu ra khỏi sổ.' : 'Những câu bạn trả lời sai sẽ xuất hiện ở đây để bạn làm lại.'}</p></section>${blocks || `<div class="empty">${icon('book')}<h2>Chưa có câu sai</h2><a class="btn" href="#chu-de">Chọn chủ đề ôn tập</a></div>`}`;
+  main.innerHTML = `<section class="page-title"><p class="kicker">Ôn tập cá nhân</p><h1>Sổ câu sai</h1><p>${count ? count + ' câu cần ôn lại. Trả lời đúng để đưa câu ra khỏi sổ.' : 'Những câu bạn trả lời sai sẽ xuất hiện ở đây để bạn làm lại.'}</p>${count?drillButton(bank.all,'wrong','Luyện lại '+count+' câu sai'):''}</section>${blocks || `<div class="empty">${icon('book')}<h2>Chưa có câu sai</h2><a class="btn" href="#chu-de">Chọn chủ đề ôn tập</a></div>`}`;
 }
 
 function showResult(topic) {
-  const st = stats(topic);
-  const count = topic.questions.length;
-  const done = count - st.new;
-  const next = topic.questions.findIndex((_,i)=>answerAt(topic,i)===null);
-  const breakdown = topic.id===3 ? `<div class="breakdown">${[...new Set(topic.questions.map(q=>q.section))].map(section=>{
-    const {ids,done,next}=studyGroup(topic,section);
-    const correct=ids.filter(i=>statusAt(topic,i)==='correct').length;
-    return `<a href="${quizLink(topic,next)}"><strong>${esc(section)}</strong><span>${correct} đúng · ${done-correct} sai · ${ids.length-done} chưa làm ${icon('right')}</span></a>`;
-  }).join('')}</div>` : '';
+  const scope=topicScope(topic);
+  const st=stats(topic);
+  const count=scope.rows.length;
+  const done=count-st.new;
+  const next=bank.nextOpen(scope.rows,progress.answers,lastIndex(topic));
+  const breakdown=Array.from(bank.sections.get(topic.id),([section,group])=>{
+    const {total,done,next}=studyGroup(topic,section);
+    const correct=bank.stats(group.rows,progress.answers).correct;
+    return `<div class="breakdown-row"><a href="${quizLink(topic,next)}"><strong>${esc(section)}</strong><span>${correct} đúng · ${done-correct} sai · ${total-done} chưa làm ${icon('right')}</span></a>
+      ${done?resetButton(group,group.rows[0].q.lesson?'Làm lại '+group.title.toLowerCase():'Làm lại nhóm'):''}</div>`;
+  }).join('');
   main.innerHTML = `<a class="back" href="#chu-de">${icon('left')} Chủ đề</a><section class="result"><p class="kicker">Kết quả · Chủ đề ${topic.id}</p><h1>${esc(topic.title)}</h1>
     <p>Đã làm ${done} trên ${count} câu.</p><progress max="${count}" value="${done}" aria-label="Tiến độ"></progress>
-    <div class="scoreboard"><div><strong>${st.correct}</strong>Đúng</div><div><strong>${st.wrong}</strong>Sai</div><div><strong>${st.new}</strong>Chưa làm</div></div>
-    ${breakdown}<div class="actions"><a class="btn" href="${quizLink(topic,next===-1 ? 0 : next)}">${next===-1 ? 'Xem lại bài' : 'Làm tiếp câu chưa trả lời'}</a>${st.wrong ? '<a class="btn ghost" href="#cau-sai">Mở sổ câu sai</a>' : ''}</div></section>`;
+    ${scoreboard(st)}
+    <div class="actions"><a class="btn" href="${quizLink(topic,next===-1 ? 0 : next)}">${next===-1 ? 'Xem lại bài' : 'Làm tiếp câu chưa trả lời'}</a>
+      ${st.wrong ? drillButton(scope,'wrong','Ôn lại '+st.wrong+' câu sai') : drillButton(scope)}
+      ${resetButton(scope,'Làm lại chủ đề')}</div>
+    <div class="breakdown">${breakdown}</div>
+    ${st.wrong?'<a class="cue-link" href="#cau-sai">Mở Sổ câu sai</a>':''}</section>`;
 }
 
 function getRoute() {
   const [view,id,pos] = location.hash.slice(1).split('?')[0].split('/');
-  const topic = topics.find(t => String(t.id)===id);
   const index = Number(pos)-1;
+  if (view==='luot' || view==='tong-ket') {
+    const round=progress.round;
+    if (round && round.id===id) {
+      if (view==='tong-ket') return {view};
+      const row=bank.byKey.get(round.keys[index]);
+      if (row) return {view,topic:row.topic,index:row.index,offset:index,review:false};
+    }
+    return {view:'expired'};
+  }
+  const topic = topics.find(t => String(t.id)===id);
   return {view,topic,index,review:view==='on-lai'};
 }
 
@@ -284,8 +296,9 @@ function foldText(value) {
     .replace(/([a-z])[-‐‑](?=[a-z])/g,'$1').replace(/[^a-z0-9]+/g,' ').trim();
 }
 
+let searchIndex;
 function showKeywords(chosenTopic) {
-  const rows=topics.flatMap(t=>t.questions.map((q,index)=>({
+  const rows=searchIndex ??= topics.flatMap(t=>t.questions.map((q,index)=>({
     t,q,index, text:foldText([t.title,q.section,q.prompt,q.keywords.join(' '),q.recap,q.options.join(' '),q.explanation,q.passage||''].join(' '))
   })));
   const scope=Array.from(new Set(rows.map(({t,q})=>t.id+'-'+q.section)));
@@ -305,7 +318,7 @@ function showKeywords(chosenTopic) {
       <button class="btn ghost" id="clear-search">Xóa lọc</button>
     </div>
     <div class="cue-results" id="cue-results">
-      <div class="cue-status"><span id="cue-count" role="status"></span><div id="cue-pages"></div></div>
+      <div class="cue-status"><span id="cue-count" role="status"></span><button class="btn ghost" id="drill-matches" aria-haspopup="dialog">${icon('stack')} Luyện các câu này</button><div id="cue-pages"></div></div>
       <div class="cue-grid"></div>
     </div>`;
   const terms=document.getElementById('terms');
@@ -330,6 +343,9 @@ function showKeywords(chosenTopic) {
       if(match) return (!match[1] || foldText(topicNames[t.id])===match[1]) && q.number>=Number(match[2]) && q.number<=Number(match[3]||match[2]);
       return tokens.every(term=>text.includes(term));
     });
+    const drill=main.querySelector('#drill-matches');
+    drill.hidden=!result.length;
+    drill.onclick=()=>drillPanel(bank.all,'all',result.map(({t,index})=>rowAt(t,index)));
     const nPages=Math.max(1,Math.ceil(result.length/limit));
     statePage=reset?1:Math.min(nPages,statePage);
     const start=(statePage-1)*limit;
@@ -391,10 +407,201 @@ function panel(name, title, body) {
       <button class="tool-button" id="close-sheet" aria-label="Đóng">${icon('cross')}</button></header>
     <div class="sheet-content">${body}</div></section>`;
   sheet.querySelector('#close-sheet').onclick = ()=>sheet.close();
-  sheet.showModal();
+  if (!sheet.open) sheet.showModal();
+  else sheet.querySelector('#close-sheet').focus({preventScroll:true});
 }
 sheet.addEventListener('click',e=>{if(e.target===sheet) sheet.close();});
 sheet.addEventListener('close',()=>{if(!sheet.open) sheet.replaceChildren();});
+
+function scopeLabel(scope) {
+  const {topic,q}=scope.rows[0];
+  if (scope===bank.all) return 'Toàn bộ câu hỏi';
+  if (scope===topicScope(topic)) return `${scope.title} · ${topicNames[topic.id]}`;
+  return q.lesson ? `Bài ${q.lesson} · ${lessonTitles[q.lesson]}` : `${topicNames[topic.id]} · ${scope.title}`;
+}
+function scopePicker(current) {
+  const options=Array.from(bank.scopes.values(),scope=>
+    `<option value="${scope.id}" ${current===scope?'selected':''}>${esc(scopeLabel(scope))} (${scope.rows.length})</option>`);
+  return `<label class="field-label">Phạm vi<select id="scope-choice">${options.join('')}</select></label>`;
+}
+function resetButton(scope,label) {
+  return `<button class="reset-button" data-reset="${scope.id}" aria-haspopup="dialog">${icon('retry')}${esc(label)}</button>`;
+}
+function drillButton(scope,filter='all',label='Luyện nhanh') {
+  return `<button class="btn drill-button" data-drill="${scope.id}" data-filter="${filter}" aria-haspopup="dialog">${icon('stack')}${esc(label)}</button>`;
+}
+function undoBanner() {
+  return undoReset ? `<div class="undo-banner" role="status"><span>Đã đặt lại ${esc(undoReset.name)}.</span><button data-undo>Hoàn tác</button></div>` : '';
+}
+function studyBar() {
+  const {rows}=bank.all;
+  const count=bank.stats(rows,progress.answers);
+  const done=rows.length-count.new;
+  const resume=resumeRound();
+  return `<section class="study-bar" aria-label="Tiến độ và luyện tập">
+    <div class="overview"><div><strong>${done}/${rows.length} câu đã làm</strong>
+      <span>${count.correct} đúng · ${count.wrong} sai</span></div>
+      <progress max="${rows.length}" value="${done}" aria-label="Tiến độ toàn bộ"></progress></div>
+    <div class="study-buttons">${drillButton(bank.all)}${resetButton(bank.all,'Làm lại từ đầu')}</div>
+    ${resume}</section>${undoBanner()}`;
+}
+function navigate(hash) {
+  if (sheet.open) sheet.close();
+  if (hash!==location.hash) location.hash=hash;
+  else { render(); main.focus({preventScroll:true}); }
+}
+function resetPanel(initial) {
+  panel('study-config','Làm lại từ đầu',`${scopePicker(initial)}
+    <div class="reset-summary" role="status"></div>
+    <p class="form-note">Giữ nguyên cỡ chữ và chế độ chấm. Bạn có thể hoàn tác trước khi chấm câu tiếp theo, bắt đầu lượt mới hoặc tải lại trang.</p>
+    <div class="form-actions"><button class="btn ghost" id="cancel-reset">Hủy</button>
+    <button class="btn confirm" id="confirm-reset">Xác nhận làm lại</button></div>`);
+  const select=sheet.querySelector('#scope-choice');
+  const summary=sheet.querySelector('.reset-summary');
+  const confirm=sheet.querySelector('#confirm-reset');
+  const cancel=sheet.querySelector('#cancel-reset');
+  function update() {
+    const scope=bank.scopes.get(select.value);
+    const count=bank.stats(scope.rows,progress.answers);
+    const done=scope.rows.length-count.new;
+    const full=scope===bank.all;
+    const {hasPosition,clearRound,partialRound}=bank.resetImpact(progress,scope);
+    summary.innerHTML=`<strong>${esc(scopeLabel(scope))}</strong>
+      <p>${done ? `Xóa ${done} đáp án đã lưu${count.wrong?`, gồm ${count.wrong} câu trong Sổ câu sai`:''}.` : 'Chưa có đáp án đã lưu trong phạm vi này.'}
+      ${clearRound?'Lượt luyện nhanh hiện tại cũng sẽ bị xóa.':partialRound?'Các câu thuộc phạm vi này trong lượt luyện nhanh sẽ được đặt lại.':''}
+      ${full?'':'Các phần khác vẫn giữ nguyên.'}</p>`;
+    confirm.disabled=!done && !hasPosition && !clearRound && !partialRound;
+  }
+  select.onchange=update;
+  cancel.onclick=()=>sheet.close();
+  confirm.onclick=()=>{
+    if (confirm.disabled) return;
+    const scope=bank.scopes.get(select.value);
+    const first=scope.rows[0];
+    undoReset={state:progress,hash:location.hash||'#chu-de',name:scope===bank.all?'toàn bộ tiến độ':scope.title};
+    progress=bank.reset(progress,scope);
+    saveProgress();
+    navigate(scope===bank.all?'#chu-de':quizLink(first.topic,first.index));
+  };
+  update();
+  cancel.focus({preventScroll:true});
+}
+
+// Lượt luyện nhanh có thứ tự và điểm riêng. Lần chấm gần nhất của mỗi câu
+// vẫn cập nhật tiến độ chung và Sổ câu sai, kể cả khi đang ôn một câu cũ.
+function roundRows() {
+  return progress.round.keys.map(key=>bank.byKey.get(key));
+}
+function roundLink(offset) { return `#luot/${progress.round.id}/${offset+1}`; }
+function summaryLink() { return '#tong-ket/'+progress.round.id; }
+function resumeRound() {
+  const round=progress.round;
+  if (!round) return '';
+  const rows=roundRows();
+  const open=bank.nextOpen(rows,round.answers,round.last);
+  const done=rows.length-bank.stats(rows,round.answers).new;
+  return `<a class="resume-round" href="${open===-1?summaryLink():roundLink(open)}">
+    <span>${open===-1?'Kết quả lượt vừa làm':'Tiếp tục luyện nhanh'} · ${done}/${rows.length} câu</span>${icon('right')}</a>`;
+}
+function startRound(scope,rows,retry=false) {
+  if (!rows.length) return;
+  undoReset=retry ? {state:progress,hash:location.hash,name:'lượt luyện'} : null;
+  const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  progress={...progress,round:{id,scope:scope.id,keys:rows.map(row=>row.key),answers:{},last:0}};
+  saveProgress();
+  navigate(roundLink(0));
+}
+function drillPanel(initial,filter='all',matches=null) {
+  const round=progress.round;
+  const pending=round && bank.nextOpen(roundRows(),round.answers)!==-1;
+  panel('study-config','Luyện nhanh',`
+    ${matches ? `<p class="match-label">Luyện trong ${matches.length} câu đã lọc</p>`:scopePicker(initial)}
+    <fieldset class="drill-options"><legend>Chọn câu</legend>
+      <div class="mode-options">${[['all','Tất cả'],['new','Chưa làm'],['wrong','Câu sai']].map(([id,label])=>
+        `<label><input type="radio" name="filter" value="${id}" ${filter===id?'checked':''}><span>${label}<b></b></span></label>`).join('')}</div>
+    </fieldset>
+    <fieldset class="drill-options"><legend>Số câu mỗi lượt</legend>
+      <div class="limit-options">${[10,20,40,0].map(n=>`<label><input type="radio" name="limit" value="${n}" ${n===(filter==='wrong'||matches?0:10)?'checked':''}><span>${n||'Tất cả'}</span></label>`).join('')}</div>
+    </fieldset>
+    <label class="shuffle-option"><input type="checkbox" id="shuffle" checked> Trộn thứ tự câu hỏi</label>
+    <p class="form-note" id="round-note">Đáp án cũ được ẩn. Chỉ những câu bạn chấm mới cập nhật tiến độ và Sổ câu sai.</p>
+    ${pending?`<div class="pending-round">${resumeRound()}<p>Bắt đầu lượt mới sẽ thay lượt đang làm.</p></div>`:''}
+    <button class="btn" id="start-round" aria-live="polite" aria-describedby="round-note"></button>`);
+  const select=sheet.querySelector('#scope-choice');
+  const scope=()=>select ? bank.scopes.get(select.value) : bank.all;
+  const rows=()=>matches||scope().rows;
+  const mode=()=>sheet.querySelector('[name=filter]:checked').value;
+  const limit=()=>Number(sheet.querySelector('[name=limit]:checked').value);
+  const start=sheet.querySelector('#start-round');
+  function update() {
+    const list=rows();
+    const counts={...bank.stats(list,progress.answers),all:list.length};
+    for (const input of sheet.querySelectorAll('[name=filter]')) {
+      const count=counts[input.value];
+      input.nextElementSibling.querySelector('b').textContent=count;
+      input.disabled=!count;
+    }
+    const size=counts[mode()];
+    start.disabled=!size;
+    start.textContent=size ? `Bắt đầu · ${Math.min(size,limit()||size)} câu` :
+      mode()==='wrong'?'Không có câu sai':'Không còn câu chưa làm';
+  }
+  sheet.querySelector('.sheet-content').onchange=update;
+  start.onclick=()=>startRound(scope(),bank.select(rows(),progress.answers,mode(),limit(),sheet.querySelector('#shuffle').checked));
+  update();
+}
+function scoreboard(st) {
+  return `<div class="scoreboard"><div><strong>${st.correct}</strong>Đúng</div><div><strong>${st.wrong}</strong>Sai</div><div><strong>${st.new}</strong>Chưa làm</div></div>`;
+}
+function showRoundResult() {
+  const {round}=progress;
+  const scope=bank.scopes.get(round.scope);
+  const rows=roundRows();
+  const st=bank.stats(rows,round.answers);
+  const done=rows.length-st.new;
+  const next=bank.nextOpen(rows,round.answers);
+  main.innerHTML=`<a class="back" href="#chu-de">${icon('left')} Chủ đề</a>
+    <section class="result"><p class="kicker">Luyện nhanh · ${rows.length} câu</p>
+      <h1>${next<0?'Kết quả lượt luyện':'Tiến độ lượt luyện'}</h1>
+      <p>Đã làm ${done}/${rows.length} câu${done?` · Đúng ${Math.round(100*st.correct/done)}% số câu đã làm`:''}.</p>
+      <progress value="${done}" max="${rows.length}" aria-label="Tiến độ lượt luyện"></progress>
+      ${scoreboard(st)}
+      <div class="actions">
+        ${next>=0?`<a class="btn" href="${roundLink(next)}">Làm tiếp ${st.new} câu chưa làm</a>`:''}
+        ${st.wrong?`<button class="btn ${next>=0?'ghost':''}" id="retry-missed">Ôn lại ${st.wrong} câu sai</button>`:''}
+        <button class="btn ghost" id="retry-round">${icon('retry')} Làm lại lượt này</button>
+        ${drillButton(scope,'all','Chọn lượt mới')}
+      </div>
+      <h2 class="round-review-title">Xem lại từng câu</h2>
+      <div class="round-review">${rows.map((row,i)=>{
+        const state=bank.status(row,round.answers);
+        return `<a href="${roundLink(i)}" class="jump ${state}" aria-label="${rowLabel(row,i,state)}">${i+1}</a>`;
+      }).join('')}</div>
+    </section>`;
+  main.querySelector('#retry-round').onclick=()=>startRound(scope,rows,true);
+  const missed=main.querySelector('#retry-missed');
+  if (missed) missed.onclick=()=>startRound(scope,bank.select(rows,round.answers,'wrong'),true);
+}
+function rowLabel(row,position,status) {
+  const names={new:'Chưa làm',correct:'Đúng',wrong:'Sai',read:'Đã xem'};
+  const unit=row.q.lesson?'Bài '+row.q.lesson:'Chủ đề '+row.topic.id;
+  return `${unit}, câu gốc ${row.q.number}, vị trí ${position+1}, ${names[status]}`;
+}
+document.addEventListener('click',event=>{
+  const button=event.target.closest('button');
+  if (!button || button.disabled) return;
+  if (button.hasAttribute('data-undo') && undoReset) {
+    const {state,hash}=undoReset;
+    undoReset=null;
+    progress=state;
+    saveProgress();
+    navigate(hash);
+  } else if (button.dataset.reset) {
+    resetPanel(bank.scopes.get(button.dataset.reset));
+  } else if (button.dataset.drill) {
+    drillPanel(bank.scopes.get(button.dataset.drill),button.dataset.filter);
+  }
+});
 
 function sizePanel() {
   const sizes=[['compact','Gọn'],['auto','Tự động'],['large','Lớn'],['xl','Rất lớn']];
@@ -445,29 +652,56 @@ function sourcePanel() {
   const {q}=practice;
   panel('study-source','Tư liệu · Câu '+q.number,`<p class="passage-text">${esc(q.passage)}</p><p class="source-prompt">${markedPrompt(q)}</p>`);
 }
-// Vị trí trong bài và số in trên đề có thể lệch khi tài liệu nhảy số.
-function questionPosition(topic,index) {
-  const q=topic.questions[index];
-  if(!q.lesson) return {position:index+1,total:topic.questions.length};
-  const ids=groupIndexes(topic,q.section);
-  return {position:ids.indexOf(index)+1,total:ids.length};
+// Trong một lượt trộn, số thứ tự dành cho điều hướng. Số câu trên đề
+// và vị trí dùng để lưu đáp án luôn thuộc ngân hàng gốc.
+function questionSet({topic,index,review,offset}) {
+  const row=rowAt(topic,index);
+  if (offset!==undefined) {
+    const rows=roundRows();
+    return {rows,position:offset,total:rows.length,current:offset,link:roundLink,
+      title:'Luyện nhanh',answers:progress.round.answers,summary:summaryLink(),numbered:true};
+  }
+  if (review) {
+    const rows=bank.all.rows.filter(item=>item===row || bank.status(item,progress.answers)==='wrong');
+    const current=rows.indexOf(row);
+    return {rows,current,position:current,total:rows.length,title:'Sổ câu sai',numbered:true,
+      link:i=>quizLink(rows[i].topic,rows[i].index,true),summary:'#cau-sai',answers:progress.answers};
+  }
+  const scope=row.q.lesson?row.group:topicScope(topic);
+  return {rows:row.group.rows,current:row.offset,position:row.q.lesson?row.offset:index,
+    total:scope.rows.length,title:scope.title,scope,answers:progress.answers,
+    link:i=>quizLink(topic,row.group.rows[i].index),summary:'#ket-qua/'+topic.id};
 }
 function positionButton(position,total) {
   return `<button id="open-index" class="position-button" aria-haspopup="dialog" aria-label="Danh sách câu hỏi, vị trí ${position} trên ${total}">${icon('grid')} <span>${position} / ${total}</span></button>`;
 }
-function practiceHeader(topic,index,review,repeat) {
+function practiceHeader(topic,index,set,repeat) {
   const q=topic.questions[index];
-  const title=review?'Sổ câu sai':q.lesson?'Bài '+q.lesson:topicNames[topic.id];
-  const {position,total}=questionPosition(topic,index);
+  const title=set.numbered?set.title:q.lesson?'Bài '+q.lesson:topicNames[topic.id];
+  const position=set.position+1;
+  const review=set.summary==='#cau-sai';
   return `<header class="study-header"><div class="study-toolbar">
       <a class="study-return" href="${review?'#cau-sai':'#chu-de'}" aria-label="${review?'Về sổ câu sai':'Về trang chủ đề'}">${icon('left')}<span class="mark" aria-hidden="true">✦</span><span class="practice-brand">Sử ký</span></a>
-      <h1><span class="short-title">${title}</span><span class="full-title">${review?'Ôn câu sai · ':''}${esc(q.lesson?q.section:topic.title)}</span><span class="compact-title">Câu ${q.number}${repeat?'*':''}</span></h1>
+      <h1><span class="short-title">${title}</span><span class="full-title">${set.numbered?title+' · ':''}${esc(q.lesson?q.section:topic.title)}</span><span class="compact-title">Câu ${q.number}${repeat?'*':''}</span></h1>
       ${q.passage?`<button class="compact-source" aria-haspopup="dialog" aria-label="Đọc tư liệu">${icon('book')} Tư liệu</button>`:''}
       <a class="study-nav" href="#tu-khoa/${topic.id}">Sổ từ khóa</a>
       <a class="study-nav" href="#cau-sai">Sổ câu sai</a>
       <button class="type-control" id="open-size" aria-haspopup="dialog" aria-label="Cỡ chữ và hiển thị"><span aria-hidden="true">Aa</span><span class="type-caption">Cỡ chữ</span></button>
-      ${positionButton(position,total)}
-    </div><div class="location-track" aria-hidden="true"><span style="width:${100*position/total}%"></span></div></header>`;
+      ${positionButton(position,set.total)}
+    </div><div class="location-track" aria-hidden="true"><span style="width:${100*position/set.total}%"></span></div>${undoBanner()}</header>`;
+}
+function destinations(state) {
+  const {topic,index,review,set,q}=state;
+  if (set.numbered) {
+    const {current,total,link,summary}=set;
+    const last=current+1===total;
+    return {prev:current?link(current-1):null,dest:last?summary:link(current+1),
+      action:last?(review?'Về sổ sai':'Kết quả'):'Câu tiếp', skip:last?(review?'Về sổ':'Kết quả'):'Bỏ qua'};
+  }
+  const last=index+1===topic.questions.length;
+  const nextLesson=!last && q.lesson && topic.questions[index+1].lesson!==q.lesson ? topic.questions[index+1].lesson : null;
+  return {prev:index>0?quizLink(topic,index-1):null,dest:last?set.summary:quizLink(topic,index+1),
+    action:last?'Kết quả':nextLesson?'Bài '+nextLesson:'Câu tiếp',skip:last?'Kết quả':'Bỏ qua'};
 }
 function drawChoices(q,picked,locked) {
   const accepted=correctOptions(q);
@@ -486,32 +720,14 @@ function resultBadge(q,picked) {
   return `<strong class="feedback ${ok||q.ungraded?'ok':'miss'}" role="status">${icon(ok?'check':'cross')}
     <span>${q.ungraded?'Câu tham khảo':(ok?'Đúng · ':'Sai · Đáp án ')+choices.map(i=>letters[i]).join('/')}</span></strong>`;
 }
-// Đi tiếp trong sổ theo đúng thứ tự các câu sai, kể cả khi vừa sửa đúng.
-function reviewNeighbors(topic,index) {
-  let prev=null, next=null, passed=false;
-  for(const t of topics) {
-    for(const [i] of t.questions.entries()) {
-      if(topic.id===t.id && i===index) { passed=true; continue; }
-      if(statusAt(t,i)!=='wrong') continue;
-      if(passed) { next=quizLink(t,i,true); return {prev,next}; }
-      prev=quizLink(t,i,true);
-    }
-  }
-  return {prev,next};
-}
 function footerControls(state) {
-  const {topic,index,review,locked,picked,q}=state;
-  const last=index+1===topic.questions.length;
-  const nextLesson=!last && q.lesson && topic.questions[index+1].lesson!==q.lesson ? topic.questions[index+1].lesson : null;
-  const neighbors=review?reviewNeighbors(topic,index):null;
-  const dest=review?(neighbors.next||'#cau-sai'):last?'#ket-qua/'+topic.id:quizLink(topic,index+1);
-  const action=review?(neighbors.next?'Câu tiếp':'Về sổ sai'):last?'Kết quả':nextLesson?'Bài '+nextLesson:'Câu tiếp';
-  const prev=review?neighbors.prev:index>0?quizLink(topic,index-1):null;
+  const {locked,picked,q}=state;
+  const {prev,dest,action,skip:skipText}=destinations(state);
   const left=prev?`<a class="step-link" id="prev-question" href="${prev}" aria-label="Câu trước">${icon('left')}<span>Trước</span></a>`:
     `<button class="step-link" disabled aria-label="Câu trước">${icon('left')}<span>Trước</span></button>`;
   const go=`<a class="study-primary" id="continue" href="${dest}">${action} ${icon('right')}</a>`;
   const check=`<button class="study-primary" id="grade" aria-label="Kiểm tra đáp án" ${picked===null?'disabled':''}>${icon('checkCircle')} Kiểm tra</button>`;
-  const skip=`<a class="step-link" id="skip-question" href="${dest}">${review&&!neighbors.next?'Về sổ':!review&&last?'Kết quả':'Bỏ qua'} ${icon('right')}</a>`;
+  const skip=`<a class="step-link" id="skip-question" href="${dest}">${skipText} ${icon('right')}</a>`;
   const redo=`<button class="step-link" id="redo">${icon('retry')} Làm lại</button>`;
   return `<footer class="study-footer">
     <div class="study-extras">
@@ -524,53 +740,55 @@ function footerControls(state) {
 }
 
 function listContents() {
-  const {topic,index}=practice;
-  const current=topic.questions[index].section;
-  const groups=[...new Set(topic.questions.map(q=>q.section))];
-  const group=groupIndexes(topic,current);
-  const total=Math.ceil(group.length/pageSize);
-  const visible=group.slice(page*pageSize,(page+1)*pageSize);
-  const statuses={new:'Chưa làm',correct:'Đúng',wrong:'Sai',read:'Đã xem'};
-  const cells=visible.map(i=>{
-    const num=topic.questions[i].number, status=statusAt(topic,i);
-    const rank=topic.questions[i].lesson?group.indexOf(i)+1:i+1;
-    const repeated=group.some(j=>j<i&&topic.questions[j].number===num);
-    return `<a class="jump ${status} ${i===index?'current':''}" ${i===index?'aria-current="step"':''} href="${quizLink(topic,i)}" aria-label="Câu gốc ${num}, vị trí ${rank}, ${statuses[status]}" title="Câu ${num} · Vị trí ${rank}">${num}${repeated?'*':''}</a>`;
+  const {topic,set,q,review}=practice;
+  const {rows,current,link,numbered,answers,scope}=set;
+  const total=Math.ceil(rows.length/pageSize);
+  const cells=rows.slice(page*pageSize,(page+1)*pageSize).map((row,i)=>{
+    const n=page*pageSize+i;
+    const status=bank.status(row,answers);
+    const label=rowLabel(row,numbered?n:row.q.lesson?row.offset:row.index,status);
+    const num=numbered?n+1:row.q.number+(row.repeated?'*':'');
+    return `<a class="jump ${status} ${n===current?'current':''}" ${n===current?'aria-current="step"':''} href="${link(n)}" aria-label="${label}" title="${label}">${num}</a>`;
   }).join('');
-  const options=groups.map(s=>`<option value="${topic.questions.findIndex(q=>q.section===s)}" ${s===current?'selected':''}>${esc(s)}</option>`).join('');
-  const lesson=topic.questions[index].lesson;
-  const count=lesson ? {correct:0,wrong:0,new:0} : stats(topic);
-  if(lesson) group.forEach(i=>count[statusAt(topic,i)]++);
+  const filter=numbered ? `<p class="set-caption">${set.title} · ${q.lesson?'Bài '+q.lesson:topicNames[topic.id]} · Câu ${q.number}</p>` :
+    `<select id="section" aria-label="Nhóm câu">${Array.from(bank.sections.get(topic.id),([name,section])=>
+      `<option value="${section.rows[0].index}" ${name===q.section?'selected':''}>${esc(name)}</option>`).join('')}</select>`;
+  const count=bank.stats(scope?scope.rows:rows,answers);
   const rangeLabel=n=>{
-    const slice=group.slice(n*pageSize,(n+1)*pageSize);
-    const first=topic.questions[slice[0]].number, last=topic.questions[slice[slice.length-1]].number;
+    const i=n*pageSize, j=Math.min(i+pageSize,rows.length)-1;
+    const first=numbered?i+1:rows[i].q.number, last=numbered?j+1:rows[j].q.number;
     return first===last?'Câu '+first:`Câu ${first}–${last}`;
   };
-  const firstNew=group.find(i=>statusAt(topic,i)==='new');
+  const firstNew=bank.nextOpen(rows,answers);
+  const status=review ? `Còn ${count.wrong} câu sai` : `${set.title} · ${set.total-count.new}/${set.total} đã làm`;
+  const endLabel=review?'Về Sổ câu sai':numbered?'Kết quả lượt luyện':'Kết quả chủ đề';
   return `<div class="list-controls">
-    <select id="section" aria-label="Nhóm câu">${options}</select>
+    ${filter}
     <div class="list-paging">
       <button class="tool-button" id="prev-page" aria-label="Trang trước" ${page===0?'disabled':''}>${icon('left')}</button>
       <select aria-label="Trang câu hỏi" id="jump-page">${Array.from({length:total},(_,n)=>`<option value="${n}" ${page===n?'selected':''}>${rangeLabel(n)}</option>`).join('')}</select>
       <button class="tool-button" id="next-page" aria-label="Trang sau" ${page+1===total?'disabled':''}>${icon('right')}</button>
     </div>
     <div class="jump-grid">${cells}</div></div>
-    <div class="group-status">${lesson?'Bài '+lesson:'Chủ đề '+topic.id} · ${count.correct+count.wrong}/${count.correct+count.wrong+count.new} đã làm
-      ${firstNew!=null && firstNew!==index ? `<a class="first-new" href="${quizLink(topic,firstNew)}">Câu chưa làm ${icon('right')}</a>` : ''}
+    <div class="group-status">${status}
+      ${firstNew>=0 && firstNew!==current && !review ? `<a class="first-new" href="${link(firstNew)}">Câu chưa làm ${icon('right')}</a>` : ''}
     </div>
-    <div class="list-stats">
+    ${review?'':`<div class="list-stats">
       <span><b>${count.correct}</b> Đúng</span><span><b>${count.wrong}</b> Sai</span><span><b>${count.new}</b> Chưa làm</span>
-    </div>
+    </div>`}
     <div class="list-tools">
+      <a class="list-summary" href="${set.summary}">${endLabel} ${icon('right')}</a>
+      ${scope?resetButton(scope,'Làm lại '+scope.title.toLowerCase()):''}
       <a href="#tu-khoa/${topic.id}">${icon('book')} Sổ từ khóa</a>
-      <a href="#cau-sai">${icon('retry')} Sổ câu sai</a>
-      <a class="list-summary" href="#ket-qua/${topic.id}">Kết quả chủ đề ${icon('right')}</a>
-    </div>`;
+      ${review?'':`<a href="#cau-sai">${icon('retry')} Sổ câu sai</a>`}
+    </div>
+    ${canSave?'':'<p class="session-only">Tiến độ chỉ được giữ trong phiên này.</p>'}`;
 }
 function fillList(el) {
   const {topic}=practice;
   el.innerHTML=listContents();
-  el.querySelector('#section').onchange=e=>{location.hash=quizLink(topic,Number(e.target.value));};
+  const section=el.querySelector('#section');
+  if(section) section.onchange=e=>{location.hash=quizLink(topic,Number(e.target.value));};
   function turnPage(n,id){
     page=n;
     fillList(el);
@@ -581,7 +799,7 @@ function fillList(el) {
   el.querySelector('#next-page').onclick=()=>turnPage(page+1,'#next-page');
   el.querySelector('#jump-page').onchange=e=>turnPage(Number(e.target.value),'#jump-page');
   const same=el.querySelector('.jump.current');
-  if(same && !practice.review) same.onclick=e=>{
+  if(same) same.onclick=e=>{
     if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey){
       e.preventDefault();
       if(sheet.open) sheet.close();
@@ -595,8 +813,8 @@ function mountIndex() {
   if(sheet.open && sheet.classList.contains('study-list')) sheet.close();
   aside.replaceChildren();
   if(wideRoom.matches){
-    const {position,total}=questionPosition(practice.topic,practice.index);
-    aside.innerHTML=`<header><h2>Danh sách câu</h2><span>${position} / ${total}</span></header><div class="index-body"></div>`;
+    const {position,total}=practice.set;
+    aside.innerHTML=`<header><h2>Danh sách câu</h2><span>${position+1} / ${total}</span></header><div class="index-body"></div>`;
     fillList(aside.querySelector('.index-body'));
   }
 }
@@ -631,8 +849,12 @@ function updatePaging() {
 function recordAnswer() {
   const state=practice;
   if(state.locked || state.picked===null) return;
-  const {topic,index,review,picked}=state;
-  progress.answers[key(topic,index)]=picked;
+  const {topic,index,review,picked,set}=state;
+  const key=rowAt(topic,index).key;
+  undoReset=null;
+  main.querySelector('.undo-banner')?.remove();
+  progress.answers[key]=picked;
+  if (set.answers!==progress.answers) set.answers[key]=picked;
   saveProgress();
   refreshNav(review);
   state.locked=true;
@@ -670,6 +892,16 @@ function fillAnswerArea() {
   } else {
     field.onchange=null;
     actions.querySelector('#redo').onclick=()=>{
+      // Khi ôn lỗi, giữ câu trong sổ cho tới khi thực sự trả lời đúng.
+      if (!state.review) {
+        const previous=bank.restore(progress);
+        undoReset={state:previous,hash:location.hash,name:'câu '+state.q.number};
+        delete state.set.answers[rowAt(state.topic,state.index).key];
+        saveProgress();
+        refreshNav(false);
+        main.querySelector('.undo-banner')?.remove();
+        main.querySelector('.study-header').insertAdjacentHTML('beforeend',undoBanner());
+      }
       state.picked=null; state.locked=false;
       fillAnswerArea();
       state.reader.scrollTop=0;
@@ -685,28 +917,36 @@ function fillAnswerArea() {
   mountIndex();
   updatePaging();
 }
-function showQuestion(route) {
-  const {topic,index,review}=route;
-  const q=topic.questions[index];
-  const earlier=topic.questions.slice(0,index).filter(item=>item.section===q.section);
-  page=Math.floor(earlier.length/pageSize);
-  const repeat=earlier.some(x=>x.number===q.number);
-  if(!review){
-    progress.last[topic.id]=index;
-    if(q.lesson) progress.last['lesson-'+q.lesson]=index;
-    saveProgress();
+function showQuestion(route,remember) {
+  const {topic,index,review,offset}=route;
+  const {q,repeated:repeat}=rowAt(topic,index);
+  const set=questionSet(route);
+  page=Math.floor(set.current/pageSize);
+  if (remember && offset!==undefined) {
+    if (progress.round.last!==offset) {
+      progress.round.last=offset;
+      saveProgress();
+    }
+  } else if (remember && !review) {
+    const lessonKey='lesson-'+q.lesson;
+    if (progress.last[topic.id]!==index || (q.lesson && progress.last[lessonKey]!==index)) {
+      progress.last[topic.id]=index;
+      if(q.lesson) progress.last[lessonKey]=index;
+      saveProgress();
+    }
   }
   document.body.classList.add('in-practice');
   document.body.dataset.readsize=preferences.size;
-  const picked=review?null:answerAt(topic,index);
-  main.innerHTML=`${practiceHeader(topic,index,review,repeat)}
+  const picked=review?null:bank.answer(rowAt(topic,index),set.answers);
+  const groupLabel=set.numbered ? (q.lesson?'Bài '+q.lesson:topicNames[topic.id]) : q.lesson?lessonYears[q.lesson]:q.section;
+  main.innerHTML=`${practiceHeader(topic,index,set,repeat)}
     <div class="practice-layout">
       <article class="practice-card" aria-labelledby="prompt">
         <div class="reading-area" id="reader" role="region" aria-label="Đề và các lựa chọn">
           <div class="question-block">
             <div class="question-top">
               <span class="serial">Câu ${q.number}${repeat?'*':''}</span>
-              <span class="group-label">${repeat?'Lần 2 trong nhóm':q.lesson?lessonYears[q.lesson]:esc(q.section)}</span>
+              <span class="group-label">${repeat?'Lần 2 trong nhóm':esc(groupLabel)}</span>
               ${q.passage?`<button id="read-source" aria-haspopup="dialog">${icon('book')} Đọc tư liệu</button>`:''}
             </div>
             <h2 class="prompt" id="prompt">${markedPrompt(q)}</h2>
@@ -718,7 +958,7 @@ function showQuestion(route) {
       <aside class="practice-index" aria-label="Danh sách câu"></aside>
     </div>`;
   const reader=document.getElementById('reader');
-  practice={topic,index,review,q,picked,locked:picked!==null,reader,block:reader.firstElementChild};
+  practice={topic,index,review,set,q,picked,locked:picked!==null,reader,block:reader.firstElementChild};
   main.querySelector('#open-index').onclick=()=>{
     panel('study-list','Danh sách câu','');
     fillList(sheet.querySelector('.sheet-content'));
@@ -729,12 +969,18 @@ function showQuestion(route) {
   fillAnswerArea();
   fitReadingArea();
   if ('ResizeObserver' in window) {
-    readerObserver=new ResizeObserver(fitReadingArea);
+    let width=reader.clientWidth, height=reader.clientHeight;
+    readerObserver=new ResizeObserver(()=>{
+      if (practice?.reader!==reader || (width===reader.clientWidth && height===reader.clientHeight)) return;
+      width=reader.clientWidth;
+      height=reader.clientHeight;
+      fitReadingArea();
+    });
     readerObserver.observe(reader);
   }
 }
 document.fonts?.addEventListener('loadingdone',fitReadingArea);
-window.addEventListener('resize',fitReadingArea);
+if (!('ResizeObserver' in window)) window.addEventListener('resize',fitReadingArea);
 document.addEventListener('keydown',event=>{
   if(!practice||sheet.open||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey||event.isComposing||event.defaultPrevented) return;
   if(event.target.closest('select,textarea,[contenteditable]')) return;
@@ -750,8 +996,12 @@ document.addEventListener('keydown',event=>{
   } else if(event.key==='Enter'&&event.repeat) event.preventDefault();
 });
 
-function render() {
-  progress = readProgressSafely();
+function render(remember=true) {
+  if (!ready) {
+    main.innerHTML='<div class="empty"><h2>Chưa tải đủ câu hỏi</h2><p>Tiến độ của bạn vẫn được giữ nguyên. Hãy kiểm tra kết nối rồi thử lại.</p><button class="btn" id="reload">Tải lại trang</button></div>';
+    main.querySelector('#reload').onclick=()=>location.reload();
+    return;
+  }
   const route = getRoute();
   const {topic,index,view,review} = route;
   if (sheet.open) sheet.close();
@@ -764,16 +1014,48 @@ function render() {
   else if (view==='doi-chieu') showAnswerSheet();
   else if (view==='cau-sai') showReview();
   else if (view==='ket-qua' && topic) showResult(topic);
-  else if ((view==='luyen'||review) && topic?.questions[index]) showQuestion(route);
-  else showHome();
+  else if (view==='tong-ket') showRoundResult();
+  else if ((view==='luyen'||view==='luot'||review) && topic?.questions[index]) showQuestion(route,remember);
+  else {
+    showHome();
+    if (view==='expired') main.insertAdjacentHTML('afterbegin','<p class="expired" role="status">Lượt luyện này đã được thay thế hoặc không có trên trình duyệt này. Bạn có thể bắt đầu lượt mới.</p>');
+  }
   document.title = (practice ? 'Câu '+practice.q.number+' · '+(practice.q.lesson?practice.q.section:practice.topic.title) : main.querySelector('h1')?.textContent || 'Ôn tập Lịch sử 12')+' · Sử ký';
   window.scrollTo(0,0);
 }
 
-function readProgressSafely() {
-  try { if (canSave && localStorage.getItem(storageKey)) return readProgress(); } catch {}
-  return progress;
+// Không để một thẻ cũ ghi đè tiến độ sau khi đặt lại ở thẻ khác.
+// Chỉ đổi vị trí đọc thì không cần dựng lại màn hình hoặc mất lựa chọn nháp.
+function syncStorage() {
+  if (!ready || !canSave) return;
+  const latest=readProgress();
+  const previous=progress;
+  if (JSON.stringify(previous.answers)===JSON.stringify(latest.answers) &&
+      previous.round?.id===latest.round?.id &&
+      JSON.stringify(previous.round?.answers)===JSON.stringify(latest.round?.answers)) {
+    progress.last=latest.last;
+    if (progress.round) progress.round.last=latest.round.last;
+    return;
+  }
+  const draft=practice && !practice.locked ? practice.picked : null;
+  const inRound=practice?.set.answers===previous.round?.answers && !!previous.round;
+  const sameContext=!inRound || previous.round.id===latest.round?.id;
+  undoReset=null;
+  progress=latest;
+  if (getRoute().view==='tu-khoa' && !sheet.open) {
+    refreshNav(false);
+    return;
+  }
+  render(false);
+  if (draft!==null && sameContext && practice && !practice.locked) {
+    practice.picked=draft;
+    fillAnswerArea();
+  }
 }
+window.addEventListener('storage',event=>{
+  if (event.key===storageKey || event.key===null) syncStorage();
+});
+window.addEventListener('pageshow',event=>{ if (event.persisted) syncStorage(); });
 document.querySelector('.skip').addEventListener('click',event=>{
   event.preventDefault();
   main.focus();

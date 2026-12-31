@@ -1,5 +1,3 @@
-@import url('./fonts/spectral.css');
-
 :root{color-scheme:light;--ink:#172e3a;--muted:#516470;--navy:#142c3b;--line:#d7deda;--sand:#c6a26c;--paper:#f8f9f6;--serif:Spectral,Georgia,'Times New Roman',serif;--sans:'Source Sans 3','Segoe UI',Arial,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 var(--sans);min-height:100vh;display:flex;flex-direction:column}
@@ -246,4 +244,81 @@ fieldset{padding:0;margin:0;border:0;min-width:0}
 @media(max-width:540px) {
   .library-links [href="#tu-khoa"] { display:none; }
   .key-columns section>p { font-size:.92rem; }
+}
+.study-bar {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
+  gap:12px 30px; background:white; border:1px solid var(--line); border-radius:11px;
+  margin-top:14px; padding:16px 22px;
+}
+.overview { max-width:500px; font-size:.96rem; }
+.overview div,.study-buttons,.resume-round,.undo-banner { display:flex; align-items:center; gap:12px; }
+.overview div,.resume-round,.undo-banner { justify-content:space-between; }
+.overview span { color:var(--muted); font-size:.91rem; }
+.overview progress { margin-top:8px; height:7px; }
+.study-buttons { gap:18px; }
+.drill-button { background:#14665f; min-height:44px; }
+.drill-button:hover { background:#0c514c; }
+button.reset-button {
+  background:transparent; border:0; padding:6px 4px; min-height:44px; border-radius:6px;
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  font-size:.94rem; font-weight:600; color:#8a4529;
+}
+.reset-button:hover,.undo-banner button:hover,.card-progress:hover { text-decoration:underline; text-underline-offset:4px; }
+.card-progress { text-decoration:none; min-height:44px; align-content:center; }
+.card-progress .icon { width:14px; }
+.resume-round {
+  grid-column:1/-1; border-top:1px solid var(--line); padding-top:10px;
+  min-height:44px; font-weight:600; color:#155b56; text-decoration:none; font-size:.94rem;
+}
+.resume-round:hover { text-decoration:underline; }
+.undo-banner,.expired {
+  margin-top:10px; background:#fcf0d9; border-radius:8px; color:#673f1d; padding:3px 16px;
+  font-size:.94rem; overflow-wrap:anywhere;
+}
+.expired { padding-block:10px; }
+.undo-banner button,.in-practice .undo-banner button {
+  flex:none; padding:5px; background:transparent; color:#693610; font-weight:700; border:0; min-height:40px;
+}
+.study-header .undo-banner { margin:0; justify-content:center; border-radius:0; padding-block:0; }
+.page-title > .drill-button { margin-top:14px; }
+.page-title > p:not(.kicker) { color:var(--muted); margin:10px 0 0; }
+.breakdown-row { display:flex; align-items:center; gap:12px; border-top:1px solid var(--line); }
+.breakdown-row a { flex:1; border:0; }
+.breakdown-row .reset-button { flex:none; }
+.cue-status { gap:10px 18px; }
+#cue-count { margin-right:auto; }
+#drill-matches { color:#1a5a56; font-size:.89rem; min-height:40px; padding:6px 12px; }
+#drill-matches[hidden] { display:none; }
+#cue-pages:empty { display:none; }
+.round-review-title { margin:28px 0 10px; font-size:1.4rem; }
+.round-review { display:grid; grid-template-columns:repeat(auto-fill,minmax(46px,1fr)); gap:7px; }
+.round-review .jump { text-decoration:none; }
+@media(max-width:720px) {
+  .study-bar { grid-template-columns:minmax(0,1fr); padding:13px 15px 10px; margin-top:12px; gap:10px; }
+  .overview { max-width:none; }
+  .overview div { font-size:.92rem; gap:6px; }
+  .overview span { font-size:.84rem; }
+  .study-buttons { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .study-buttons button { font-size:.91rem; padding:6px 3px; gap:6px; }
+  .resume-round { padding-top:6px; }
+  .undo-banner { font-size:.86rem; gap:6px; padding-inline:10px; }
+  .breakdown-row { display:block; padding:10px 0; }
+  .breakdown-row a { padding:4px 0; }
+  .breakdown-row .reset-button { padding-left:0; }
+  .scoreboard div { padding:10px 6px; }
+  .result { padding:18px 15px; }
+  .result .actions { display:grid; grid-template-columns:minmax(0,1fr); gap:10px; }
+  .cue-status { gap:8px; }
+  #cue-count { width:100%; }
+  #drill-matches { margin-right:auto; }
+}
+@media(max-width:380px) {
+  .study-bar { padding-inline:10px; }
+  .overview div,.study-buttons button { font-size:.83rem; }
+  .overview span { font-size:.77rem; }
+  .card-base { padding-inline:12px; }
+  .card-progress { width:auto; }
+  .card-base .btn { padding-inline:11px; font-size:.88rem; }
+  #drill-matches { font-size:.81rem; padding-inline:7px; }
+  #cue-pages { gap:5px; }
 }
