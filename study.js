@@ -86,6 +86,10 @@ function createStudyBank(topics) {
         if (Number.isInteger(i) && topic.questions[i]?.lesson===lesson) last[id]=i;
       }
     }
+    for (const [id,key] of Object.entries(saved?.last || {})) {
+      const scope=scopes.get(id);
+      if (scope?.exam && scope.rows.includes(byKey.get(key))) last[id]=key;
+    }
     const result = { answers, last };
     const r=saved?.round, scope=scopes.get(r?.scope);
     if (scope && typeof r.id==='string' && /^[a-z0-9]{1,32}$/.test(r.id) &&
@@ -108,7 +112,7 @@ function createStudyBank(topics) {
   function resetImpact(state,scope) {
     const {round,last}=state;
     const selected=new Set(scope.rows.map(row=>row.key));
-    const hasPosition=scope.rows.some(({topic,index,q})=>
+    const hasPosition=selected.has(last[scope.id]) || scope.rows.some(({topic,index,q})=>
       last[topic.id]===index || (q.lesson && last['lesson-'+q.lesson]===index));
     return {
       hasPosition,
@@ -120,15 +124,19 @@ function createStudyBank(topics) {
   // Giữ nguyên bản cũ để có thể hoàn tác. Không tác động đến tuỳ chọn hiển thị.
   function reset(state,scope) {
     if (scope===all) return { answers:{}, last:{} };
-    const {topic} = scope.rows[0];
     const answers={...state.answers}, last={...state.last};
     const next={answers,last};
     if (state.round && !resetImpact(state,scope).clearRound) next.round={...state.round,answers:{...state.round.answers}};
+    const selected=new Set(scope.rows.map(row=>row.key));
+    for (const [id,key] of Object.entries(last)) {
+      if (scopes.get(id)?.exam && selected.has(key)) delete last[id];
+    }
     for (const row of scope.rows) {
+      const {topic}=row;
       delete answers[row.key];
       if (next.round) delete next.round.answers[row.key];
       if (last[topic.id]===row.index) delete last[topic.id];
-      if (row.q.lesson) delete last['lesson-'+row.q.lesson];
+      if (row.q.lesson && last['lesson-'+row.q.lesson]===row.index) delete last['lesson-'+row.q.lesson];
     }
     return next;
   }

@@ -12,6 +12,17 @@ Chủ đề 3 có 129 câu về Cách mạng tháng Tám, 77 câu về kháng ch
 
 Bạn cũng có thể mở `index.html` trên máy. Tiến độ và **Sổ câu sai** được lưu trong trình duyệt đang dùng. Các câu đã có vẫn ở vị trí cũ để giữ nguyên lịch sử làm bài.
 
+## Ôn theo giới hạn thi
+
+[Trong giới hạn](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han) có 703 câu. Phần này dùng chung đáp án và tiến độ với bộ gốc. Chọn bài rồi bấm **Bắt đầu** hoặc **Luyện nhanh**. Nút **Làm lại phần này** chỉ đặt lại câu thuộc phạm vi đã chọn.
+
+| Phạm vi | Câu giữ lại | Mức độ |
+| --- | ---: | --- |
+| [Bài 1–6](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han/1-6) | 437 | 244 nhận biết và 193 thông hiểu |
+| [Bài 7–9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han/7-9) | 266 | Giữ đủ các mức, kể cả vận dụng |
+
+[Đã loại](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han/loai) liệt kê 66 câu kèm lý do và liên kết về bộ gốc. Đề cương ghi rõ mức vận dụng cho câu 143–149 phần Lịch sử ASEAN. Những câu khác ở Bài 1–6 được phân loại tham khảo theo yêu cầu của từng câu. Khi có ma trận của giáo viên, có thể chỉnh các danh sách trong `exam.js`. Số câu chùm và số in lặp được xử lý riêng.
+
 ## Làm lại và luyện nhanh
 
 - **Làm lại từ đầu** ở trang chủ cho phép chọn một bài, một nhóm câu, một chủ đề hoặc toàn bộ 769 câu. Kiểm tra số đáp án và số câu sai sẽ bị xóa trước khi xác nhận. Bạn cũng có thể vào **Tiến độ** hoặc mở lưới câu hỏi khi đang học để làm lại phần đang xem.
@@ -66,5 +77,7 @@ Có thể tra thêm [các mốc kết nạp thành viên ASEAN](https://asean.or
 ## Kiểm tra dữ liệu
 
 Chạy `node tests/bank.cjs` ở thư mục gốc để kiểm tra số lượng, thứ tự và vị trí đáp án, tư liệu, liên kết và các trường dữ liệu của từng câu. Chạy thêm `node tests/study.cjs` để kiểm tra cách chấm, khôi phục tiến độ cũ, đặt lại theo phạm vi và chọn câu cho lượt luyện nhanh.
+
+Chạy `node tests/exam.cjs` để đối chiếu phạm vi từng bài, số câu đã loại, các lượt trộn và việc đặt lại riêng phần ôn thi.
 
 Dữ liệu địa lý minh họa thuộc phạm vi công cộng của [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/). Phông Spectral được phân phối theo [SIL Open Font License](./fonts/OFL.txt).
