@@ -1,6 +1,6 @@
 'use strict';
 
-/* Bộ 30 đề ôn tập kiểm tra cuối học kì I · Lịch sử 12 (Mã đề 101–130)
+/* Bộ 30 đề ôn tập kiểm tra cuối học kì I · Lịch sử 12 (Đề số 1 – Đề số 30)
    Module độc lập, lưu trữ riêng tại localStorage['su-ky-12-de-cki-v1'],
    không xung đột với tiến độ hay CSS của ngân hàng 769 câu chuyên đề. */
 (function (global) {
@@ -13,7 +13,11 @@
     return (global.EXAM_SETS || []).slice().sort((a, b) => a.number - b.number);
   }
   function getExamByCode(code) {
-    return getExams().find(e => String(e.code) === String(code)) || null;
+    const key = String(code ?? '');
+    return getExams().find(e => String(e.number) === key || String(e.code) === key) || null;
+  }
+  function examLabel(exam) {
+    return `Đề số ${exam.number}`;
   }
 
   function defaultStore() {
@@ -216,13 +220,12 @@
     };
   }
 
-  function resumeCode() {
-    if (store.lastExamCode && getExamByCode(store.lastExamCode)) {
-      const st = examStatus(getExamByCode(store.lastExamCode));
-      if (st === 'doing') return store.lastExamCode;
+  function resumeExam() {
+    if (store.lastExamCode) {
+      const last = getExamByCode(store.lastExamCode);
+      if (last && examStatus(last) === 'doing') return last;
     }
-    const doing = getExams().find(e => examStatus(e) === 'doing');
-    return doing ? doing.code : null;
+    return getExams().find(e => examStatus(e) === 'doing') || null;
   }
 
   function wrongItemsList() {
@@ -255,19 +258,19 @@
     }
     return [...byCode.values()].map(({ exam, rows }) => `
       <section class="de-review-group">
-        <h2>Đề cuối kì · Mã đề ${esc(exam.code)} <span class="de-group-count">${rows.length} câu</span></h2>
-        ${rows.map(it => `<a class="de-review-row" href="#on-lai-de/${exam.code}/${it.part}/${it.num}"><span><small>${it.part === 'p1' ? 'Phần I · Nhiều lựa chọn' : 'Phần II · Đúng / Sai'} · Câu ${it.num}</small><strong>${esc(it.prompt)}</strong></span><b>Làm lại</b></a>`).join('')}
+        <h2>Đề cuối kì · ${examLabel(exam)} <span class="de-group-count">${rows.length} câu</span></h2>
+        ${rows.map(it => `<a class="de-review-row" href="#on-lai-de/${exam.number}/${it.part}/${it.num}"><span><small>${it.part === 'p1' ? 'Phần I · Nhiều lựa chọn' : 'Phần II · Đúng / Sai'} · Câu ${it.num}</small><strong>${esc(it.prompt)}</strong></span><b>Làm lại</b></a>`).join('')}
       </section>`).join('');
   }
 
   function entryCard() {
     const sum = summaryStats();
-    const res = resumeCode();
-    const href = res ? `#de/${res}` : '#de-thi';
+    const res = resumeExam();
+    const href = res ? `#de/${res.number}` : '#de-thi';
     const sub = res
-      ? `Đang làm Mã đề ${res} · Đã nộp ${sum.doneCount}/${sum.total} đề`
-      : `Mã đề 101–130 · 45 phút · 24 câu Phần I + 4 câu Đúng/Sai` + (sum.doneCount ? ` · Đã nộp ${sum.doneCount}/${sum.total}` : '');
-    const cta = res ? `Tiếp tục ${res}` : `${sum.total} đề`;
+      ? `Đang làm ${examLabel(res)} · Đã nộp ${sum.doneCount}/${sum.total} đề`
+      : `Đề số 1 – 30 · 45 phút · 24 câu Phần I + 4 câu Đúng/Sai` + (sum.doneCount ? ` · Đã nộp ${sum.doneCount}/${sum.total}` : '');
+    const cta = res ? `Tiếp tục Đề ${res.number}` : `${sum.total} đề`;
     return `<a class="de-entry" href="${href}">
       <span class="de-emblem">${ico('file')}</span>
       <span><strong>Bộ 30 đề kiểm tra cuối kì I</strong><small>${sub}</small></span>
@@ -316,13 +319,13 @@
     }
     return `<article class="de-card ${cls}">
       <div class="de-card-top">
-        <h3>Mã đề ${esc(exam.code)}</h3>
+        <h3>${examLabel(exam)}</h3>
         <span class="de-status ${cls}">${label}</span>
       </div>
       <p class="de-card-meta">${meta}</p>
       <div class="de-card-foot">
-        <span class="de-card-sub">Đề ${String(exam.number).padStart(2, '0')}${stars ? ` · ${stars} lưu ý *` : ''}</span>
-        <a class="de-card-link" href="#de/${exam.code}">${cta} ${ico('right')}</a>
+        <span class="de-card-sub">${stars ? `${stars} lưu ý *` : '24 câu I · 4 Đ/S'}</span>
+        <a class="de-card-link" href="#de/${exam.number}">${cta} ${ico('right')}</a>
       </div>
     </article>`;
   }
@@ -332,10 +335,14 @@
     activeRefreshNav = onNavRefresh || null;
     const exams = getExams();
     const sum = summaryStats();
-    const q = ui.hubSearch.trim().toLowerCase();
+    const normQ = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim();
+    const q = normQ(ui.hubSearch);
     const list = exams.filter(e => {
       if (ui.hubFilter !== 'all' && examStatus(e) !== ui.hubFilter) return false;
-      if (q && !e.code.includes(q) && !e.title.toLowerCase().includes(q)) return false;
+      if (q) {
+        const hay = `de so ${e.number} de ${e.number} so ${e.number} ${String(e.number).padStart(2, '0')}`;
+        if (!hay.includes(q)) return false;
+      }
       return true;
     });
     const tabs = [
@@ -349,7 +356,7 @@
       <div class="de-head">
         <a class="de-back" href="#chu-de">${ico('left')} Tổng quan</a>
         <h1>30 đề kiểm tra cuối kì I</h1>
-        <p class="de-lead">Trọn bộ mã đề 101–130 môn Lịch sử 12. Mỗi đề gồm 24 câu nhiều lựa chọn (6,00 điểm) và 4 câu Đúng/Sai theo tư liệu (4,00 điểm), thời gian 45 phút.</p>
+        <p class="de-lead">Trọn bộ 30 đề ôn tập cuối kì I môn Lịch sử 12 (Đề số 1 đến Đề số 30). Mỗi đề gồm 24 câu nhiều lựa chọn (6,00 điểm) và 4 câu Đúng/Sai theo tư liệu (4,00 điểm), thời gian 45 phút.</p>
       </div>
       <section class="de-browser">
         <div class="de-browser-head">
@@ -366,7 +373,7 @@
           </div>
           <label class="de-search">
             ${ico('search')}
-            <input type="search" id="de-hub-search" value="${esc(ui.hubSearch)}" placeholder="Tìm mã đề (101–130)…" aria-label="Tìm mã đề">
+            <input type="search" id="de-hub-search" value="${esc(ui.hubSearch)}" placeholder="Tìm số đề (1–30)…" aria-label="Tìm số đề">
           </label>
         </div>
         ${list.length
@@ -546,7 +553,7 @@
     const row = list => `<div class="de-key-grid">${list.map(q => `<div class="de-key-cell"><span>${q.num}</span><b>${LETTERS[q.answer]}${q.starred ? '*' : ''}</b></div>`).join('')}</div>`;
     return `<section class="de-key-panel">
       <div class="de-key-head">
-        <h3>Bảng đáp án chính thức · Mã đề ${esc(exam.code)}</h3>
+        <h3>Bảng đáp án chính thức · ${examLabel(exam)}</h3>
         <button type="button" class="de-btn de-ghost de-small" id="de-close-key">Đóng bảng</button>
       </div>
       <p class="de-key-sub">Phần I · Trắc nghiệm nhiều phương án lựa chọn</p>
@@ -750,7 +757,7 @@
       <div class="de-topbar" role="region" aria-label="Thanh điều khiển làm bài">
         <div class="de-t-group">
           <a class="de-t-back" href="#de-thi">${ico('left')} <span>Đề thi</span></a>
-          <strong class="de-t-title">Mã đề ${esc(exam.code)}</strong>
+          <strong class="de-t-title">${examLabel(exam)}</strong>
         </div>
         <div class="de-t-group">
           ${!a.submitted ? `<div class="de-seg" role="group" aria-label="Chế độ">
@@ -818,7 +825,7 @@
         const missing = 28 - examProg(exam, a).answered;
         if (missing > 0) {
           openModal({
-            title: `Nộp bài Mã đề ${exam.code}?`,
+            title: `Nộp bài ${examLabel(exam)}?`,
             body: `Bạn còn ${missing} câu chưa hoàn thành (hoặc chưa chọn đủ 4 ý Đúng/Sai). Các câu bỏ trống sẽ tính 0 điểm.`,
             confirmLabel: 'Nộp bài ngay',
             cancelLabel: 'Làm tiếp',
@@ -828,7 +835,7 @@
       });
     });
     const doReset = () => openModal({
-      title: `Làm lại Mã đề ${exam.code}?`,
+      title: `Làm lại ${examLabel(exam)}?`,
       body: 'Toàn bộ lựa chọn hiện tại sẽ được xóa để làm lượt mới. Điểm cao nhất trong lịch sử vẫn được giữ nguyên.',
       confirmLabel: 'Xóa và làm lại',
       danger: true,
@@ -987,7 +994,7 @@
     mainEl.innerHTML = `
       <div class="de-head">
         <a class="de-back" href="#cau-sai">${ico('left')} Sổ câu sai</a>
-        <h1>Ôn lại · Mã đề ${esc(exam.code)}</h1>
+        <h1>Ôn lại · ${examLabel(exam)}</h1>
       </div>
       <div class="de-retry-wrap">
         <article class="de-q">
@@ -1054,7 +1061,8 @@
     wrongCount,
     wrongItemsHtml,
     syncFromStorage,
-    scoreExam
+    scoreExam,
+    getExamByCode
   };
 
   global.SU_MOCK_EXAMS = api;

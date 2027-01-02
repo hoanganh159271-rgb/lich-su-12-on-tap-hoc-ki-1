@@ -85,4 +85,13 @@ assert.deepEqual(
 assert.equal(partRes.p2Score, 1.85);
 assert.equal(partRes.total, 1.85);
 
+// Kiểm tra định danh số đề 1–30 và tương thích ngược mã cũ 101–130
+assert.equal(api.getExamByCode('1').number, 1);
+assert.equal(api.getExamByCode('30').number, 30);
+assert.equal(api.getExamByCode('101').number, 1);
+assert.equal(api.getExamByCode('130').number, 30);
+const entry = api.entryCard();
+assert.ok(entry.includes('Đề số 1 – 30'), 'entryCard phải hiển thị Đề số 1 – 30');
+assert.ok(!/Mã đề|101/.test(entry), 'entryCard không được chứa Mã đề hay 101');
+
 console.log(`Đã kiểm tra 30 đề (${p1Total} câu Phần I, ${p2StmtTotal} ý Đ/S, ${explCount} lời giải, ${starred.length} câu lưu ý *) và thang điểm GDPT 2018.`);
