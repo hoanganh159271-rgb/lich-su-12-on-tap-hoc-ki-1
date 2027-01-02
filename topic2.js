@@ -1557,15 +1557,11 @@ window.QUIZ_TOPICS.push({
         "ASEAN trở thành một tổ chức khu vực không phân biệt chế độ chính trị.",
         "Thúc đẩy cải thiện mối quan hệ giữa hai nhóm nước ở Đông Nam Á."
       ],
-      "answer": 2,
+      "answer": 3,
       "keywords": ["Năm 1995", "ý nghĩa với ASEAN"],
-      "recap": "ASEAN kết nạp một nước có chế độ chính trị khác các thành viên cũ. Sự kiện cũng thúc đẩy cải thiện quan hệ giữa hai nhóm nước ở Đông Nam Á.",
-      "explanation": "Sự tham gia của Việt Nam cho thấy ASEAN mở rộng qua khác biệt về chế độ chính trị, đồng thời góp phần cải thiện quan hệ giữa các nước Đông Dương và các thành viên ASEAN trước đó.",
-      "accepted": [
-        2,
-        3
-      ],
-      "note": "Câu gốc hỏi rộng về ý nghĩa của sự kiện, nên có hai nhận định phù hợp."
+      "recap": "Việt Nam gia nhập ASEAN (7-1995) là mốc quan trọng thúc đẩy cải thiện quan hệ giữa hai nhóm nước Đông Dương và ASEAN, mở đường xây dựng ASEAN 10.",
+      "explanation": "Quyết định kết nạp Việt Nam năm 1995 thúc đẩy mạnh mẽ quá trình hòa giải, cải thiện quan hệ giữa nhóm nước Đông Dương và các thành viên ASEAN ban đầu, mở ra tiến trình liên kết toàn khu vực.",
+      "note": "Đáp án cập nhật theo bản chấm của lớp là D (một số tài liệu tham khảo khác cũng ghi nhận ý C)."
     },
     {
       "number": 113,
@@ -1823,11 +1819,11 @@ window.QUIZ_TOPICS.push({
         "Sự khác nhau về thể chế chính trị giữa các nước.",
         "Sự đối đầu giữa ASEAN với các nước Đông Dương."
       ],
-      "answer": 1,
-      "keywords": ["Không gặp trở ngại", "cách thức và thời điểm"],
-      "recap": "Phân biệt cách thức đấu tranh với thời điểm độc lập. Các con đường giành độc lập khác nhau tự chúng không ngăn việc kết nạp.",
-      "explanation": "B nói về sự khác nhau trong con đường đấu tranh giành độc lập. Việc mỗi nước sử dụng hình thức đấu tranh khác nhau tự nó không cản trở việc kết nạp. Các trở ngại chính trị trực tiếp thời kỳ đó gồm Chiến tranh lạnh, đối đầu giữa hai nhóm nước và chia rẽ về ý thức hệ.",
-      "note": "“Quá trình đấu tranh” ở B được hiểu là con đường, cách thức đấu tranh. Thời điểm từng nước giành được độc lập là vấn đề khác."
+      "answer": 2,
+      "keywords": ["Không gặp trở ngại", "thể chế chính trị"],
+      "recap": "ASEAN kết nạp các nước có thể chế chính trị khác nhau (như Việt Nam, Lào, Cam-pu-chia, Bru-nây), nên khác biệt thể chế không phải là trở ngại ngăn việc mở rộng lên ASEAN 10.",
+      "explanation": "Theo đáp án lớp, ASEAN kết nạp đầy đủ các nước Đông Nam Á dù có thể chế chính trị khác nhau (cộng hòa, quân chủ lập hiến, xã hội chủ nghĩa), nên sự khác nhau về thể chế chính trị không phải là trở ngại trực tiếp của quá trình mở rộng. Các trở ngại lớn gồm tác động của Chiến tranh lạnh, đối đầu Đông Dương – ASEAN và quá trình giành độc lập không đồng đều giữa các nước.",
+      "note": "Đáp án cập nhật theo bản chấm bút đỏ của lớp là C."
     },
     {
       "number": 130,

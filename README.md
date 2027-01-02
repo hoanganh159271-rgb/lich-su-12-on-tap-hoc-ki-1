@@ -55,7 +55,6 @@ Trình duyệt lưu một lượt luyện nhanh gần nhất. Đặt lại một
 
 | Câu | Bản lớp | Bản đã đối chiếu |
 | --- | :---: | :---: |
-| [Chủ đề 1 · Câu 199](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/1/178) | B | D |
 | [Bài 7 · Câu 9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/138) | C | D |
 | [Bài 7 · Câu 40](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/169) | D | B (tạm chọn) |
 | [Bài 8 · Câu 62](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/268) | B | D |
@@ -68,7 +67,7 @@ Trang giữ nguyên các lựa chọn đã lưu. Điểm và **Sổ câu sai** t
 
 - Giữ số câu của tài liệu, kể cả chỗ lặp và nhảy số. Bài 6 chuyển từ 25 sang 27. Câu 206 chủ đề 1 có ba lựa chọn.
 - Trong các câu có hiệu đính nội dung, xem ghi chú **Đề gốc** để đối chiếu. Ví dụ, [câu 32 Bài 8](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/238) làm rõ thuật ngữ về thành phần kinh tế. [Câu 33 Bài 9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/365) dùng [Điều 1 Luật Biển Việt Nam năm 2012](https://vanban.chinhphu.vn/?docid=163056&pageid=27160) để xác định văn bản nêu tên hai quần đảo.
-- Sáu câu ASEAN chấp nhận nhiều phương án. Các phương án được tính đúng đều hiển thị trong lời giải.
+- Năm câu ASEAN chấp nhận nhiều phương án. Các phương án được tính đúng đều hiển thị trong lời giải.
 
 Các nguồn đã dùng để đối chiếu những mốc và khái niệm dễ nhầm gồm [Hiến chương Liên hợp quốc](https://www.un.org/en/about-us/un-charter/full-text), [hồ sơ ngoại giao về bán đảo Triều Tiên năm 1945](https://history.state.gov/historicaldocuments/frus1945v06/d801), [Tuyên bố Kuala Lumpur về thành lập Cộng đồng ASEAN](https://asean.org/kuala-lumpur-declaration-on-the-establishment-of-the-asean-community/) và [thông báo kết nạp Timor-Leste của ASEAN](https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/).
 

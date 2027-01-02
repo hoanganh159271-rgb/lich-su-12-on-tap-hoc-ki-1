@@ -888,18 +888,17 @@ window.QUIZ_TOPICS.push({
       "number": 63,
       "section": "Trắc nghiệm",
       "type": "single",
-      "prompt": "Nguyên tắc nào sau đây của Liên hợp quốc quy định cách ứng xử của các nước thành viên đối với việc sử dụng vũ lực trong quan hệ quốc tế?",
+      "prompt": "Một trong những nguyên tắc cơ bản của tổ chức Liên hợp quốc là",
       "options": [
         "hợp tác phát triển về kinh tế, văn hoá, xã hội.",
         "xây dựng các điều luật để chống chạy đua vũ trang.",
         "từ bỏ việc sử dụng vũ lực trong quan hệ quốc tế.",
         "bình đẳng về quyền và nghĩa vụ của các thành viên."
       ],
-      "answer": 2,
-      "keywords": ["Hiến chương", "Điều 2 khoản 4"],
-      "recap": "Các thành viên phải tránh đe dọa hoặc dùng vũ lực xâm phạm toàn vẹn lãnh thổ hay độc lập chính trị của quốc gia khác.",
-      "explanation": "Điều 2 khoản 4 yêu cầu thành viên kiềm chế đe dọa hoặc sử dụng vũ lực trái với mục đích Liên hợp quốc. Khoản 1 quy định bình đẳng về chủ quyền. Điều 51 bảo lưu quyền tự vệ khi bị tấn công vũ trang.",
-      "note": "Câu gốc hỏi chung về nguyên tắc cơ bản. Câu hỏi đã làm rõ phạm vi của Điều 2 khoản 4 Hiến chương."
+      "answer": 3,
+      "keywords": ["Hiến chương", "Nguyên tắc hoạt động"],
+      "recap": "Một trong năm nguyên tắc cơ bản của Liên hợp quốc theo Hiến chương là bình đẳng chủ quyền, quyền và nghĩa vụ giữa tất cả các quốc gia thành viên.",
+      "explanation": "Theo đáp án lớp, bình đẳng về quyền và nghĩa vụ (bình đẳng chủ quyền) giữa các thành viên là một trong những nguyên tắc cơ bản của Liên hợp quốc quy định tại Điều 2 Hiến chương. A và B không phải nguyên tắc; C diễn đạt tuyệt đối hóa (Hiến chương quy định không đe dọa hoặc dùng vũ lực trái mục đích LHQ nhưng vẫn bảo lưu quyền tự vệ)."
     },
     {
       "number": 64,
@@ -2854,13 +2853,12 @@ window.QUIZ_TOPICS.push({
         "mở đầu quá trình giải thể của chủ nghĩa thực dân mới ở các nước thuộc địa.",
         "khép lại trật tự thế giới cũ và xác lập trật tự thế giới “hai cực” đối lập."
       ],
-      "answer": 3,
+      "answer": 1,
       "keywords": ["I-an-ta", "Pốt-xđam", "Trật tự hai cực"],
-      "recap": "Năm 1945, các thỏa thuận ở I-an-ta và Pốt-xđam đặt nền móng cho trật tự hai cực do Mỹ và Liên Xô đứng đầu.",
-      "explanation": "D nêu được sự thay đổi của trật tự thế giới sau chiến tranh. B nói “đã phân chia xong”, trong khi các thỏa thuận năm 1945 mới định hình phạm vi ảnh hưởng của các cường quốc.",
-      "note": "Ở đề đối chiếu, ý “khép lại trật tự thế giới cũ và xác lập trật tự thế giới hai cực” nằm ở B. Trong đề này, ý đó nằm ở D.",
-      "source": ["VietJack · Cùng câu hỏi, khác thứ tự phương án", "https://khoahoc.vietjack.com/question/1477681/nhung-quyet-dinh-cua-hoi-nghi-i-an-ta-cung-su-thoa-thuan-cua-lien-xo-my-va-anh-o-hoi-nghi-pot-xdam-1"],
-      "previousAnswer": "B"
+      "recap": "Hội nghị I-an-ta và Pốt-xđam năm 1945 phân chia khu vực đóng quân và phạm vi ảnh hưởng giữa các cường quốc thắng trận, đặt khuôn khổ cho trật tự thế giới mới.",
+      "explanation": "Các quyết định của Hội nghị I-an-ta và thỏa thuận ở Pốt-xđam (1945) đã phân chia khu vực đóng quân và phạm vi ảnh hưởng giữa các nước thắng trận (đặc biệt là Liên Xô và Mỹ), tạo khuôn khổ cho trật tự hai cực I-an-ta sau Chiến tranh thế giới thứ hai.",
+      "note": "Đáp án cập nhật theo bản chấm của lớp là B (trùng hướng với câu 180 cùng chủ đề). Lưu ý một số đề tham khảo ngoài lớp chọn ý D.",
+      "source": ["VietJack · Cùng câu hỏi, khác thứ tự phương án", "https://khoahoc.vietjack.com/question/1477681/nhung-quyet-dinh-cua-hoi-nghi-i-an-ta-cung-su-thoa-thuan-cua-lien-xo-my-va-anh-o-hoi-nghi-pot-xdam-1"]
     },
     {
       "number": 200,
