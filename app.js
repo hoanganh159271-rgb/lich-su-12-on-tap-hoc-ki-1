@@ -66,10 +66,12 @@ function lastIndex(topic) {
 function refreshNav(isReview) {
   const hashHead = location.hash.split(/[/?]/)[0];
   const inCues = hashHead === '#tu-khoa';
+  const inGuide = hashHead === '#trong-tam';
   const inExams = hashHead === '#de-thi' || hashHead === '#de';
   document.getElementById('keywords-nav').toggleAttribute('data-active', inCues);
+  document.getElementById('guide-nav')?.toggleAttribute('data-active', inGuide);
   document.getElementById('exams-nav')?.toggleAttribute('data-active', inExams);
-  document.getElementById('topics-nav').toggleAttribute('data-active', !isReview && !inCues && !inExams);
+  document.getElementById('topics-nav').toggleAttribute('data-active', !isReview && !inCues && !inGuide && !inExams);
   document.getElementById('review-nav').toggleAttribute('data-active', isReview);
   const examWrong = window.SU_MOCK_EXAMS ? window.SU_MOCK_EXAMS.wrongCount() : 0;
   const wrong = bank.stats(bank.all.rows, progress.answers).wrong + examWrong;
@@ -152,7 +154,9 @@ function showHome() {
     ${studyBar()}
     ${examEntry()}
     ${window.SU_MOCK_EXAMS ? window.SU_MOCK_EXAMS.entryCard() : ''}
+    ${window.SU_CORE_GUIDE ? window.SU_CORE_GUIDE.entryCard() : ''}
     <section class="library"><div class="section-title"><h2>Chọn chủ đề</h2><div class="library-links">
+      <a class="cue-link" href="#trong-tam">${icon('book')} Kiến thức 80/20</a>
       <a class="cue-link" href="#doi-chieu">${icon('checkCircle')} Đáp án 305 câu</a>
       <a class="cue-link" href="#tu-khoa">${icon('book')} Sổ từ khóa</a>
     </div></div>
@@ -1169,6 +1173,7 @@ function render(remember=true) {
   if (view==='de-thi' && window.SU_MOCK_EXAMS) window.SU_MOCK_EXAMS.showHub(main, () => refreshNav(false));
   else if (view==='de' && window.SU_MOCK_EXAMS) window.SU_MOCK_EXAMS.showExam(main, rawParts[1], rawParts[2], () => refreshNav(false));
   else if (view==='on-lai-de' && window.SU_MOCK_EXAMS) window.SU_MOCK_EXAMS.showRetry(main, rawParts[1], rawParts[2], rawParts[3], () => refreshNav(true));
+  else if (view==='trong-tam' && window.SU_CORE_GUIDE) window.SU_CORE_GUIDE.showGuide(main);
   else if (view==='tu-khoa') showKeywords(topic);
   else if (view==='gioi-han') showExam(route.scope,route.removed);
   else if (view==='doi-chieu') showAnswerSheet();
@@ -1202,7 +1207,7 @@ function syncStorage() {
   const sameContext=!inRound || previous.round.id===latest.round?.id;
   undoReset=null;
   progress=latest;
-  if (getRoute().view==='tu-khoa' && !sheet.open) {
+  if ((getRoute().view==='tu-khoa' || getRoute().view==='trong-tam') && !sheet.open) {
     refreshNav(false);
     return;
   }

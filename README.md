@@ -81,6 +81,14 @@ Chạy `node tests/exam.cjs` để đối chiếu phạm vi từng bài, số c�
 
 Chạy `node tests/de-thi.cjs` để kiểm tra trọn bộ 30 đề cuối kì I (Đề số 1 – 30), 720 câu Phần I, 480 ý Đúng/Sai, 12 câu lưu ý `*` và thang điểm lũy tiến GDPT 2018.
 
+Chạy `node tests/trong-tam.cjs` để kiểm tra mục Cô đọng kiến thức trọng tâm 80/20 (Bài 1–9, Phần 4 ma trận bẫy, đủ 8 bảng tổng hợp và các mốc cốt lõi).
+
+## Cô đọng kiến thức trọng tâm 80/20 (Bài 1–9 & Ma trận bẫy)
+
+- Mục [Trọng tâm](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#trong-tam) trình bày đầy đủ 11 trang tài liệu Pareto 80/20 (`trong-tam.js` + `trong-tam.css`), chạy 100% offline.
+- Gồm chiến lược 4 trục kiến thức, **Bài 1–9** kèm bảng so sánh (LHQ 3 cột, ASEAN 4 giai đoạn, 3 trụ cột, Pháp 6 mốc, Mỹ 5 giai đoạn, Tổng kết 1945–1975) và **Phần 4** (Ma trận bẫy 7 cặp khái niệm + 3 mặt trận sau 1975).
+- Hỗ trợ lọc theo chủ đề, tìm kiếm không dấu, mục lục nhanh, in bản ôn tập, liên kết luyện tập thẳng tới `#gioi-han/1`–`#gioi-han/9`, và **chế độ che từ khóa đậm** để bấm lật tự kiểm tra.
+
 ## Bộ 30 đề kiểm tra cuối kì I (Đề số 1 – 30)
 
 - Mục [Đề cuối kì](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#de-thi) gồm trọn bộ 30 đề **Đề số 1 – Đề số 30** (`exams-1.js`, `exams-2.js`, `exams-3.js`), chạy bằng module độc lập `de-thi.js` + `de-thi.css`.
