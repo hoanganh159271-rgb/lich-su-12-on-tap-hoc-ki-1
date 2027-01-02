@@ -47,25 +47,26 @@ function checkBlock(rows, numbers, lesson, answers) {
 checkBlock(vietnam.slice(0,112),range(1,113).filter(n=>n!==26),6,
   'ABDADAADCCADACDADAADBCAACDDCADBACADCDDCABBAABCAAABCBCDDABACACAACDDAACBBBCACDABAACADBDCDADAABBABADCCADCCADAACAAAD');
 
-// Đáp án theo từng nhóm trong bảng đối chiếu 305 câu, kể cả câu 40 Bài 7 tạm chọn B.
+// Đáp án theo từng nhóm trong bảng đối chiếu 305 câu.
 const blocks = [
   [world.slice(177), range(199,207), undefined, 'BBBDACCCD'],
   [asean.slice(175), range(192,204), undefined, 'ADCAAAABADABA'],
   [vietnam.slice(112,129), range(114,130), 6, 'DADCADADABBABCACD'],
-  [vietnam.slice(129,206), range(1,77), 7, 'CCACADADDCCABBBDDBADBCDCCBDBCDCBBCCCBADBDCBBCDCBCCDADBCACCAABADBBADACBACBACBC'],
+  [vietnam.slice(129,206), range(1,77), 7, 'CCACADADDCCABBBDDBADBCDCCBDBCDCBBCCCBADDDCBBCDCBCCDADBCACCAABADBBADACBACBACBC'],
   [vietnam.slice(206,332), range(1,126), 8, 'ACBBCABAAADACDBABCABBDADAACBACAAAACAAABABBBDDDBAABDBAACCDCCBCDCDCCADBACDBABCBACCCADDDACADCDDABCABBDDCADBABDDDBDBBBABABCDDBBBAC'],
   [vietnam.slice(332), range(1,63), 9, 'CDBCDADDBBAACDBADADDAAAADDCBBAABCABACAABCDCCCBCCABBCDBABBAADDBB'],
 ];
 const count = blocks.reduce((sum,block)=>sum+checkBlock(...block),0);
 assert.equal(count,305);
 const matched=blocks.flatMap(([rows])=>rows);
-assert.deepEqual(bank.filter(q=>q.previousAnswer),[vietnam[137],vietnam[168],vietnam[267],vietnam[272],vietnam[371]]);
+assert.deepEqual(bank.filter(q=>q.previousAnswer),[vietnam[137],vietnam[267],vietnam[272],vietnam[371]]);
 assert.equal('ABCD'[world[55].answer], 'D');
 assert.equal('ABCD'[world[177].answer], 'B');
 assert.equal('ABCD'[asean[96].answer], 'C');
 assert.equal(asean[96].accepted, undefined);
 assert.equal('ABCD'[asean[112].answer], 'C');
 assert.equal('ABCD'[vietnam[31].answer], 'A');
-assert.deepEqual(matched.filter(q=>q.provisional),[vietnam[168]]);
+assert.equal('ABCD'[vietnam[168].answer], 'D');
+assert.deepEqual(matched.filter(q=>q.provisional),[]);
 assert.equal(matched.filter(q=>q.reviewFlag).length,8);
 console.log('Đã kiểm tra '+bank.length+' câu, trong đó có '+count+' câu khớp với bảng đối chiếu cuối học kì I.');

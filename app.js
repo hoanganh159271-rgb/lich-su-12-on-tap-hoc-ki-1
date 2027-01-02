@@ -67,7 +67,7 @@ function refreshNav(isReview) {
   const hashHead = location.hash.split(/[/?]/)[0];
   const inCues = hashHead === '#tu-khoa';
   const inGuide = hashHead === '#trong-tam';
-  const inExams = hashHead === '#de-thi' || hashHead === '#de';
+  const inExams = hashHead === '#de-thi' || hashHead === '#de' || hashHead === '#chum-ds';
   document.getElementById('keywords-nav').toggleAttribute('data-active', inCues);
   document.getElementById('guide-nav')?.toggleAttribute('data-active', inGuide);
   document.getElementById('exams-nav')?.toggleAttribute('data-active', inExams);
@@ -154,8 +154,10 @@ function showHome() {
     ${studyBar()}
     ${examEntry()}
     ${window.SU_MOCK_EXAMS ? window.SU_MOCK_EXAMS.entryCard() : ''}
+    ${window.SU_CHUM_DS ? window.SU_CHUM_DS.entryCard() : ''}
     ${window.SU_CORE_GUIDE ? window.SU_CORE_GUIDE.entryCard() : ''}
     <section class="library"><div class="section-title"><h2>Chọn chủ đề</h2><div class="library-links">
+      <a class="cue-link" href="#chum-ds">${icon('stack')} Chùm &amp; Đúng/Sai</a>
       <a class="cue-link" href="#trong-tam">${icon('book')} Kiến thức 80/20</a>
       <a class="cue-link" href="#doi-chieu">${icon('checkCircle')} Đáp án 305 câu</a>
       <a class="cue-link" href="#tu-khoa">${icon('book')} Sổ từ khóa</a>
@@ -212,7 +214,7 @@ function showAnswerSheet() {
     </div>
     <div class="key-columns">
       <section><h2>${changed.length} câu đổi đáp án</h2>
-        <p>Mở từng câu để xem lý do. Riêng câu 40 Bài 7 tạm chọn B vì các nguồn còn khác nhau.</p>
+        <p>Mở từng câu để xem lý do đổi đáp án so với bản lớp.</p>
         <div class="key-rows">${revisions}</div>
       </section>
       <section><h2>Tra theo bài</h2>
@@ -342,7 +344,7 @@ function showExam(scope,removed) {
       <h1>Ôn theo giới hạn thi</h1>
       <p>Bài 1–6 chỉ giữ câu nhận biết và thông hiểu. Bài 7–9 giữ toàn bộ câu hỏi, kể cả vận dụng.</p>
       <details class="exam-note"><summary>Mức độ tham khảo · Xem cách phân loại</summary>
-        <p>Đề cương ghi rõ mức vận dụng ở câu 143–149 phần Lịch sử ASEAN. Các mức còn lại ở Bài 1–6 là phân loại tham khảo, có thể khác với ma trận của giáo viên.</p>
+        <p>Lọc mức độ vận dụng theo đúng tiêu đề trong tài liệu ôn tập của trường: loại 7 câu <strong>Mức độ vận dụng</strong> ở Chủ đề 2 (Câu 143–149) và 40 câu <strong>Vận dụng</strong> ở Bài 6 (Câu 91–130). Các câu còn lại ở Bài 1–6 đều được giữ trong giới hạn.</p>
         <p>Nhận biết yêu cầu nhớ thông tin trực tiếp. Thông hiểu yêu cầu giải thích nguyên nhân, ý nghĩa hoặc đọc hiểu tư liệu. Những câu cần liên hệ thực tiễn, so sánh nhiều sự kiện hay lập luận để đánh giá được xếp vào vận dụng trở lên.</p>
         <p>Số câu theo đề gốc, dấu * chỉ số bị lặp. Tiến độ dùng chung với bộ ${bank.all.rows.length} câu.</p>
       </details>
@@ -1173,6 +1175,7 @@ function render(remember=true) {
   if (view==='de-thi' && window.SU_MOCK_EXAMS) window.SU_MOCK_EXAMS.showHub(main, () => refreshNav(false));
   else if (view==='de' && window.SU_MOCK_EXAMS) window.SU_MOCK_EXAMS.showExam(main, rawParts[1], rawParts[2], () => refreshNav(false));
   else if (view==='on-lai-de' && window.SU_MOCK_EXAMS) window.SU_MOCK_EXAMS.showRetry(main, rawParts[1], rawParts[2], rawParts[3], () => refreshNav(true));
+  else if (view==='chum-ds' && window.SU_CHUM_DS) window.SU_CHUM_DS.showPractice(main, rawParts[1]);
   else if (view==='trong-tam' && window.SU_CORE_GUIDE) window.SU_CORE_GUIDE.showGuide(main);
   else if (view==='tu-khoa') showKeywords(topic);
   else if (view==='gioi-han') showExam(route.scope,route.removed);
@@ -1207,7 +1210,7 @@ function syncStorage() {
   const sameContext=!inRound || previous.round.id===latest.round?.id;
   undoReset=null;
   progress=latest;
-  if ((getRoute().view==='tu-khoa' || getRoute().view==='trong-tam') && !sheet.open) {
+  if ((getRoute().view==='tu-khoa' || getRoute().view==='trong-tam' || getRoute().view==='chum-ds') && !sheet.open) {
     refreshNav(false);
     return;
   }
@@ -1218,6 +1221,12 @@ function syncStorage() {
   }
 }
 window.addEventListener('storage',event=>{
+  if (event.key==='su-ky-12-chum-ds-v1') {
+    window.SU_CHUM_DS?.syncFromStorage();
+    const h = location.hash.split(/[/?]/)[0];
+    if (h==='#chum-ds' || !h || h==='#chu-de') render(false);
+    return;
+  }
   if (event.key==='su-ky-12-de-cki-v1') {
     window.SU_MOCK_EXAMS?.syncFromStorage();
     const h = location.hash.split(/[/?]/)[0];

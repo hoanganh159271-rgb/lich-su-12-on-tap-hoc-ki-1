@@ -14,14 +14,14 @@ Bạn cũng có thể mở `index.html` trên máy. Tiến độ và **Sổ câu
 
 ## Ôn theo giới hạn thi
 
-[Trong giới hạn](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han) có 703 câu. Phần này dùng chung đáp án và tiến độ với bộ gốc. Chọn bài rồi bấm **Bắt đầu** hoặc **Luyện nhanh**. Nút **Làm lại phần này** chỉ đặt lại câu thuộc phạm vi đã chọn.
+[Trong giới hạn](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han) có 722 câu. Phần này dùng chung đáp án và tiến độ với bộ gốc. Chọn bài rồi bấm **Bắt đầu** hoặc **Luyện nhanh**. Nút **Làm lại phần này** chỉ đặt lại câu thuộc phạm vi đã chọn.
 
 | Phạm vi | Câu giữ lại | Mức độ |
 | --- | ---: | --- |
-| [Bài 1–6](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han/1-6) | 437 | 244 nhận biết và 193 thông hiểu |
+| [Bài 1–6](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han/1-6) | 456 | 244 nhận biết và 212 thông hiểu |
 | [Bài 7–9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han/7-9) | 266 | Giữ đủ các mức, kể cả vận dụng |
 
-[Đã loại](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han/loai) liệt kê 66 câu kèm lý do và liên kết về bộ gốc. Đề cương ghi rõ mức vận dụng cho câu 143–149 phần Lịch sử ASEAN. Những câu khác ở Bài 1–6 được phân loại tham khảo theo yêu cầu của từng câu. Khi có ma trận của giáo viên, có thể chỉnh các danh sách trong `exam.js`. Số câu chùm và số in lặp được xử lý riêng.
+[Đã loại](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#gioi-han/loai) liệt kê 47 câu theo đúng tiêu đề mức độ trong tài liệu ôn tập của trường: 7 câu **Mức độ vận dụng** ở Chủ đề 2 (`Câu 143–149`) và 40 câu **Vận dụng** ở Bài 6 (`Câu 91–130`). Các câu còn lại ở Bài 1–6 đều được giữ trong giới hạn. Số câu chùm và số in lặp được xử lý riêng.
 
 ## Làm lại và luyện nhanh
 
@@ -56,12 +56,11 @@ Trình duyệt lưu một lượt luyện nhanh gần nhất. Đặt lại một
 | Câu | Bản lớp | Bản đã đối chiếu |
 | --- | :---: | :---: |
 | [Bài 7 · Câu 9](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/138) | C | D |
-| [Bài 7 · Câu 40](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/169) | D | B (tạm chọn) |
 | [Bài 8 · Câu 62](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/268) | B | D |
 | [Bài 8 · Câu 67](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/273) | B | A |
 | [Bài 9 · Câu 40](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#luyen/3/372) | D | B |
 
-Ở câu 40 Bài 7, [Lời Giải Hay](https://loigiaihay.com/de-kiem-tra-hoc-ki-1-de-so-21659665858-a115015.html) chọn B và [Tuyển Sinh 247](https://tuyensinh247.com/bai-tap-722273.html) chọn D. Trang tạm chấm B. Trong bảng đối chiếu, dấu * đánh dấu 8 câu có lưu ý. Mở **Xem lời giải** sau khi chấm để đọc ghi chú và nguồn tham khảo.
+Câu 40 Bài 7 đã chốt theo bản lớp là **D** (trùng [Tuyển Sinh 247](https://tuyensinh247.com/bai-tap-722273.html); [Lời Giải Hay](https://loigiaihay.com/de-kiem-tra-hoc-ki-1-de-so-21659665858-a115015.html) chọn B). Trong bảng đối chiếu, dấu * đánh dấu 8 câu có lưu ý. Mở **Xem lời giải** sau khi chấm để đọc ghi chú và nguồn tham khảo.
 
 Trang giữ nguyên các lựa chọn đã lưu. Điểm và **Sổ câu sai** tự cập nhật theo đáp án mới.
 
@@ -82,6 +81,14 @@ Chạy `node tests/exam.cjs` để đối chiếu phạm vi từng bài, số c�
 Chạy `node tests/de-thi.cjs` để kiểm tra trọn bộ 30 đề cuối kì I (Đề số 1 – 30), 720 câu Phần I, 480 ý Đúng/Sai, 12 câu lưu ý `*` và thang điểm lũy tiến GDPT 2018.
 
 Chạy `node tests/trong-tam.cjs` để kiểm tra mục Cô đọng kiến thức trọng tâm 80/20 (Bài 1–9, Phần 4 ma trận bẫy, đủ 8 bảng tổng hợp và các mốc cốt lõi).
+
+Chạy `node tests/chum-ds.cjs` để kiểm tra mục luyện riêng Câu hỏi chùm & Đúng/Sai (7 chùm + 69 câu Đúng/Sai khử trùng, gom riêng 4 bài trọng tâm 4, 6, 8, 9: 4 chùm + 35 Đ/S = 39 mục).
+
+## Luyện riêng Câu hỏi chùm & Đúng/Sai (Bài 4, 6, 8, 9)
+
+- Mục [Chùm & Đúng/Sai](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#chum-ds) tự động trích lọc và khử trùng toàn bộ câu hỏi đọc tư liệu từ 30 đề cuối kì và ngân hàng Chủ đề 2 (`chum-ds.js` + `chum-ds.css`), tiến độ lưu riêng tại `localStorage['su-ky-12-chum-ds-v1']`.
+- **4 bài trọng tâm (39 mục):** Bài 4 (`1 chùm + 13 Đ/S`), Bài 6 (`1 chùm + 12 Đ/S`), Bài 8 (`1 chùm + 10 Đ/S`), Bài 9 (`1 chùm`, bộ 30 đề gốc chưa có Đ/S riêng cho Bài 9 nên kèm liên kết nhanh sang 63 câu trắc nghiệm Bài 9).
+- **Bài khác (1, 2, 3, 5, 7):** `3 chùm + 34 Đ/S = 37 mục`. Hỗ trợ lọc theo dạng câu, trạng thái, trộn thứ tự, làm lại theo phạm vi và chấm điểm lũy tiến GDPT 2018.
 
 ## Cô đọng kiến thức trọng tâm 80/20 (Bài 1–9 & Ma trận bẫy)
 

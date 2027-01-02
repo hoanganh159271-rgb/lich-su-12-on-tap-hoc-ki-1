@@ -22,44 +22,18 @@ function createExamGuide(bank) {
     return (n>=150 && n<=192) || community.has(n) ? 5 : 4;
   }
 
-  // Chỉ 143–149 phần Lịch sử ASEAN nằm dưới tiêu đề “Mức độ vận dụng”.
-  // Các dòng khác là phân loại tham khảo theo thao tác cần làm, không dò từ khóa.
-  const exclusions=[null,
-    [
-      [[175,195],'Liên hệ trật tự hai cực với hoàn cảnh và con đường hội nhập của Việt Nam.'],
-      [[183,185],'Khái quát quan hệ giữa các cường quốc và sự biến đổi của trật tự thế giới.'],
-      [[187],'Liên hệ xu thế thế giới với cơ hội phát triển của Việt Nam.'],
-      [[188,202],'Áp dụng nguyên tắc của Liên hợp quốc vào vấn đề Biển Đông.'],
-      [[189,194],'Đánh giá tác động và quá trình hình thành trật tự thế giới mới.'],
-      [[203],'Đặt nguyên tắc của Liên hợp quốc vào bối cảnh đối đầu giữa hai phe.'],
-      [[207],'Đối chiếu các giai đoạn lịch sử để đánh giá nhận xét về sự thành lập Liên hợp quốc.']
-    ],
-    [
-      [[143,144,145,146,147,148,149],'Đề cương xếp câu 143–149 vào mục “Mức độ vận dụng”.'],
-      [[176],'Đánh giá triển vọng phát triển của Cộng đồng ASEAN.'],
-      [[177,178],'Liên hệ cơ hội và thách thức của Cộng đồng ASEAN với Việt Nam.'],
-      [[179],'Lựa chọn giải pháp để các nước thành viên đạt mục tiêu chung.'],
-      [[193,199],'So sánh các tổ chức hoặc văn kiện quốc tế.'],
-      [[194,195,196,197],'Đánh giá quá trình phát triển, đóng góp của ASEAN hoặc vai trò của Việt Nam.'],
-      [[201,202],'Liên hệ các yếu tố hội nhập và thực tiễn đối ngoại.']
-    ],
-    [
-      [[15,20,103,104,112],'Vận dụng bài học lịch sử vào xây dựng và bảo vệ Tổ quốc hiện nay.'],
-      [[68,109],'Liên hệ, đối chiếu cách đấu tranh giữa các thời kì lịch sử.'],
-      [[92,93,97,98,99,102,105,107,113,114,122,125,126],'Tổng hợp nhiều sự kiện để đánh giá tính chất, đặc điểm hoặc nghệ thuật giành chính quyền.'],
-      [[94,115,116,117,118,119],'So sánh Cách mạng tháng Tám với cuộc cách mạng hoặc cuộc kháng chiến khác.'],
-      [[95,127],'Dùng dẫn chứng lịch sử để phản biện một nhận định.'],
-      [[110,124,128,129],'Suy luận từ thực tiễn để nhận xét tư tưởng, lực lượng hoặc vai trò lãnh đạo.'],
-      [[120,121,130],'Rút ra bài học về tổ chức lực lượng, chỉ đạo khởi nghĩa hoặc liên hệ khu vực.']
-    ]
-  ];
+  // Lọc đúng theo tiêu đề mức độ trong tài liệu ôn tập của trường:
+  // - Chủ đề 2, Lịch sử ASEAN, câu 143–149: mục “Mức độ vận dụng”.
+  // - Chủ đề 3, Bài 6, câu 91–130: mục “Vận dụng”.
   function excludedReason(row,lesson) {
     if (lesson>6) return '';
-    if (row.q.section==='Câu hỏi chùm') {
-      return row.q.number===2 ? 'Tổng hợp tư liệu để nhận xét sự thay đổi trong hoạt động của ASEAN.' : '';
+    if (row.topic.id===2 && row.q.section==='Lịch sử ASEAN' && row.q.number>=143 && row.q.number<=149) {
+      return 'Tài liệu xếp câu 143–149 Chủ đề 2 vào mục “Mức độ vận dụng”.';
     }
-    const group=exclusions[row.topic.id].find(([numbers])=>numbers.includes(row.q.number));
-    return group ? group[1] : '';
+    if (row.topic.id===3 && lesson===6 && row.q.number>=91) {
+      return 'Tài liệu xếp câu 91–130 Bài 6 vào mục “Vận dụng”.';
+    }
+    return '';
   }
 
   // Nhận biết gồm yêu cầu nhớ trực tiếp mốc, chủ thể, văn kiện, mục tiêu...

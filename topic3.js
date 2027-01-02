@@ -3522,23 +3522,21 @@ window.QUIZ_TOPICS.push({
         "Đã giải quyết vấn đề dân tộc trong khuôn khổ từng nước Đông Dương.",
         "Đã đưa Đảng ra hoạt động công khai, tiếp tục nắm quyền lãnh đạo cách mạng Việt Nam."
       ],
-      "answer": 1,
+      "answer": 3,
       "keywords": [
         "Đại hội II",
         "Tháng 2-1951",
         "Đường lối kháng chiến"
       ],
       "recap": "Đại hội II hoàn chỉnh đường lối cách mạng và quyết định đưa Đảng ra hoạt động công khai với tên Đảng Lao động Việt Nam.",
-      "explanation": "Đề hỏi vì sao Đại hội II đánh dấu bước trưởng thành của Đảng. B giải thích sự phát triển về đường lối và vai trò lãnh đạo kháng chiến. D cũng nêu một quyết định có thật của Đại hội, tập trung vào hình thức hoạt động của Đảng.",
+      "explanation": "Đại hội đại biểu toàn quốc lần thứ II (tháng 2-1951) quyết định đưa Đảng ra hoạt động công khai với tên gọi Đảng Lao động Việt Nam, tiếp tục nắm quyền lãnh đạo cuộc kháng chiến và cách mạng Việt Nam — đánh dấu bước trưởng thành quan trọng trong quá trình lãnh đạo của Đảng.",
       "lesson": 7,
       "source": [
         "Tư liệu Văn kiện Đảng · Đại hội II",
         "https://tulieuvankien.dangcongsan.vn/upload/3000006/20251024/2aef4b85e835d9c2b85efe8fe9933040cac-dai-hoi-va-hoi-nghi-tw-cua-dcsvn-1930-2018.pdf#page=76"
       ],
-      "provisional": true,
-      "note": "Bản lớp và Tuyển Sinh 247 chọn D. Lời Giải Hay chọn B. Trang tạm chấm B vì tư liệu của Đảng nhấn mạnh sự trưởng thành về tư tưởng và đường lối chính trị.",
+      "note": "Đáp án chốt theo bản lớp và Tuyển Sinh 247 là D (một số nguồn tham khảo khác như Lời Giải Hay chọn B).",
       "otherSources": [["Lời Giải Hay · Chọn B", "https://loigiaihay.com/de-kiem-tra-hoc-ki-1-de-so-21659665858-a115015.html"], ["Tuyển Sinh 247 · Chọn D", "https://tuyensinh247.com/bai-tap-722273.html"]],
-      "previousAnswer": "D",
       "reviewFlag": true
     },
     {

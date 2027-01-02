@@ -358,6 +358,10 @@
         <h1>30 đề kiểm tra cuối kì I</h1>
         <p class="de-lead">Trọn bộ 30 đề ôn tập cuối kì I môn Lịch sử 12 (Đề số 1 đến Đề số 30). Mỗi đề gồm 24 câu nhiều lựa chọn (6,00 điểm) và 4 câu Đúng/Sai theo tư liệu (4,00 điểm), thời gian 45 phút.</p>
       </div>
+      <a class="cd-hub-banner" href="#chum-ds">
+        <div><strong>Luyện riêng Câu hỏi chùm &amp; Đúng/Sai theo 4 bài (4, 6, 8, 9)</strong><br><span>4 chùm + 35 câu Đúng/Sai đã lọc trùng từ 30 đề và ngân hàng Chủ đề 2</span></div>
+        <b>Mở luyện riêng ${ico('right')}</b>
+      </a>
       <section class="de-browser">
         <div class="de-browser-head">
           <h2>Danh sách đề thi</h2>
