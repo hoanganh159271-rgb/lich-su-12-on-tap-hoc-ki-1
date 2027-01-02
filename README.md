@@ -80,4 +80,13 @@ Chạy `node tests/bank.cjs` ở thư mục gốc để kiểm tra số lượng
 
 Chạy `node tests/exam.cjs` để đối chiếu phạm vi từng bài, số câu đã loại, các lượt trộn và việc đặt lại riêng phần ôn thi.
 
+Chạy `node tests/de-thi.cjs` để kiểm tra trọn bộ 30 đề cuối kì I (Mã 101–130), 720 câu Phần I, 480 ý Đúng/Sai, 12 câu lưu ý `*` và thang điểm lũy tiến GDPT 2018.
+
+## Bộ 30 đề kiểm tra cuối kì I (Mã đề 101–130)
+
+- Mục [Đề cuối kì](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#de-thi) gồm trọn bộ 30 mã đề **101 – 130** (`exams-1.js`, `exams-2.js`, `exams-3.js`), chạy bằng module độc lập `de-thi.js` + `de-thi.css`.
+- Mỗi đề **45 phút**: **Phần I** 24 câu trắc nghiệm nhiều lựa chọn (`0,25 đ/câu` = `6,00 đ`, kèm 1 cụm 3 câu đọc tư liệu) và **Phần II** 4 câu Đúng/Sai theo tư liệu (`a–d`), chấm lũy tiến chuẩn GDPT 2018 (`0 / 0,10 / 0,25 / 0,50 / 1,00 đ`, tối đa `4,00 đ`).
+- Hỗ trợ 2 chế độ (**Thi 45p** / **Luyện**), 2 kiểu xem (**Toàn đề** / **Từng câu**), đánh dấu câu, **Bảng đáp án** chính thức sau khi nộp kèm đầy đủ **12 câu lưu ý `*`** và 2 câu bẫy kiến thức (`Mã 119 – Câu 7`, `Mã 109 – Câu 19`) từ **Phần III** tài liệu đáp án.
+- Tiến độ 30 đề được lưu riêng tại `localStorage['su-ky-12-de-cki-v1']`, không ghi đè tiến độ `su-ky-12-hki-v1` của 769 câu chuyên đề. Câu sai/thiếu tự động đồng bộ vào **Sổ câu sai** để làm lại và tự gỡ khi trả lời đúng hoàn toàn.
+
 Dữ liệu địa lý minh họa thuộc phạm vi công cộng của [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/). Phông Spectral được phân phối theo [SIL Open Font License](./fonts/OFL.txt).

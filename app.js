@@ -64,12 +64,18 @@ function lastIndex(topic) {
 }
 
 function refreshNav(isReview) {
-  const inCues=location.hash.split(/[/?]/)[0]==='#tu-khoa';
-  document.getElementById('keywords-nav').toggleAttribute('data-active',inCues);
-  document.getElementById('topics-nav').toggleAttribute('data-active',!isReview && !inCues);
-  document.getElementById('review-nav').toggleAttribute('data-active',isReview);
-  const wrong = bank.stats(bank.all.rows,progress.answers).wrong;
+  const hashHead = location.hash.split(/[/?]/)[0];
+  const inCues = hashHead === '#tu-khoa';
+  const inExams = hashHead === '#de-thi' || hashHead === '#de';
+  document.getElementById('keywords-nav').toggleAttribute('data-active', inCues);
+  document.getElementById('exams-nav')?.toggleAttribute('data-active', inExams);
+  document.getElementById('topics-nav').toggleAttribute('data-active', !isReview && !inCues && !inExams);
+  document.getElementById('review-nav').toggleAttribute('data-active', isReview);
+  const examWrong = window.SU_MOCK_EXAMS ? window.SU_MOCK_EXAMS.wrongCount() : 0;
+  const wrong = bank.stats(bank.all.rows, progress.answers).wrong + examWrong;
   document.getElementById('wrong-count').textContent = wrong ? String(wrong) : '';
+  const badge = document.getElementById('exam-badge');
+  if (badge && window.EXAM_SETS) badge.textContent = String(window.EXAM_SETS.length);
 }
 
 const topicNames = {1:'Thế giới', 2:'ASEAN', 3:'Việt Nam'};
@@ -142,9 +148,10 @@ function showHome() {
   main.innerHTML = `<section class="hero"><div class="hero-map" aria-hidden="true"></div><div class="hero-text">
     <p class="kicker light"><span></span> Ôn tập học kì I</p>
     <h1>Trắc nghiệm <em>Lịch sử 12</em></h1>
-    <div class="hero-meta"><span>${icon('book')} ${topics.length} chủ đề</span><i></i><span>${icon('stack')} ${total} câu hỏi</span></div></div></section>
+    <div class="hero-meta"><span>${icon('book')} ${topics.length} chủ đề</span><i></i><span>${icon('stack')} ${total} câu hỏi</span>${window.EXAM_SETS?.length ? `<i></i><span>${icon('grid')} ${window.EXAM_SETS.length} đề cuối kì</span>` : ''}</div></div></section>
     ${studyBar()}
     ${examEntry()}
+    ${window.SU_MOCK_EXAMS ? window.SU_MOCK_EXAMS.entryCard() : ''}
     <section class="library"><div class="section-title"><h2>Chọn chủ đề</h2><div class="library-links">
       <a class="cue-link" href="#doi-chieu">${icon('checkCircle')} Đáp án 305 câu</a>
       <a class="cue-link" href="#tu-khoa">${icon('book')} Sổ từ khóa</a>
@@ -237,7 +244,10 @@ function showReview() {
     }).filter(Boolean);
     return rows.length ? `<section class="review-group"><h2>Chủ đề ${topic.id} · ${esc(topic.title)}</h2>${rows.join('')}</section>` : '';
   }).join('');
-  main.innerHTML = `<section class="page-title"><p class="kicker">Ôn tập cá nhân</p><h1>Sổ câu sai</h1><p>${count ? count + ' câu cần ôn lại. Trả lời đúng để đưa câu ra khỏi sổ.' : 'Những câu bạn trả lời sai sẽ xuất hiện ở đây để bạn làm lại.'}</p>${count?drillButton(bank.all,'wrong','Luyện lại '+count+' câu sai'):''}</section>${blocks || `<div class="empty">${icon('book')}<h2>Chưa có câu sai</h2><a class="btn" href="#chu-de">Chọn chủ đề ôn tập</a></div>`}`;
+  const examWrong = window.SU_MOCK_EXAMS ? window.SU_MOCK_EXAMS.wrongCount() : 0;
+  const examBlocks = window.SU_MOCK_EXAMS ? window.SU_MOCK_EXAMS.wrongItemsHtml() : '';
+  const totalWrong = count + examWrong;
+  main.innerHTML = `<section class="page-title"><p class="kicker">Ôn tập cá nhân</p><h1>Sổ câu sai</h1><p>${totalWrong ? totalWrong + ' câu cần ôn lại. Trả lời đúng để đưa câu ra khỏi sổ.' : 'Những câu bạn trả lời sai sẽ xuất hiện ở đây để bạn làm lại.'}</p>${count?drillButton(bank.all,'wrong','Luyện lại '+count+' câu chuyên đề'):''}</section>${examBlocks}${blocks || (!examBlocks ? `<div class="empty">${icon('book')}<h2>Chưa có câu sai</h2><a class="btn" href="#chu-de">Chọn chủ đề ôn tập</a></div>` : '')}`;
 }
 
 function showResult(topic) {
@@ -1143,15 +1153,23 @@ function render(remember=true) {
     main.querySelector('#reload').onclick=()=>location.reload();
     return;
   }
+  window.SU_MOCK_EXAMS?.stopTimer();
+  const rawParts = location.hash.slice(1).split('?')[0].split('/');
   const route = getRoute();
   const {topic,index,view,review} = route;
   if (sheet.open) sheet.close();
+  const examDlg = document.getElementById('exam-dialog');
+  if (examDlg?.open) examDlg.close();
   readerObserver?.disconnect();
   practice=null;
   document.body.classList.remove('in-practice');
   document.body.removeAttribute('data-readsize');
-  refreshNav(view==='cau-sai'||review);
-  if (view==='tu-khoa') showKeywords(topic);
+  const isMockRetry = view === 'on-lai-de';
+  refreshNav(view==='cau-sai'||review||isMockRetry);
+  if (view==='de-thi' && window.SU_MOCK_EXAMS) window.SU_MOCK_EXAMS.showHub(main, () => refreshNav(false));
+  else if (view==='de' && window.SU_MOCK_EXAMS) window.SU_MOCK_EXAMS.showExam(main, rawParts[1], rawParts[2], () => refreshNav(false));
+  else if (view==='on-lai-de' && window.SU_MOCK_EXAMS) window.SU_MOCK_EXAMS.showRetry(main, rawParts[1], rawParts[2], rawParts[3], () => refreshNav(true));
+  else if (view==='tu-khoa') showKeywords(topic);
   else if (view==='gioi-han') showExam(route.scope,route.removed);
   else if (view==='doi-chieu') showAnswerSheet();
   else if (view==='cau-sai') showReview();
@@ -1162,7 +1180,7 @@ function render(remember=true) {
     showHome();
     if (view==='expired') main.insertAdjacentHTML('afterbegin','<p class="expired" role="status">Lượt luyện này đã được thay thế hoặc không có trên trình duyệt này. Bạn có thể bắt đầu lượt mới.</p>');
   }
-  document.title = (practice ? 'Câu '+practice.q.number+' · '+(practice.q.lesson?practice.q.section:practice.topic.title) : main.querySelector('h1')?.textContent || 'Ôn tập Lịch sử 12')+' · Sử ký';
+  document.title = (practice ? 'Câu '+practice.q.number+' · '+(practice.q.lesson?practice.q.section:practice.topic.title) : main.querySelector('h1,.de-t-title')?.textContent || 'Ôn tập Lịch sử 12')+' · Sử ký';
   window.scrollTo(0,0);
 }
 
@@ -1195,6 +1213,13 @@ function syncStorage() {
   }
 }
 window.addEventListener('storage',event=>{
+  if (event.key==='su-ky-12-de-cki-v1') {
+    window.SU_MOCK_EXAMS?.syncFromStorage();
+    const h = location.hash.split(/[/?]/)[0];
+    if (h==='#de-thi' || h==='#de' || h==='#on-lai-de' || h==='#cau-sai' || !h || h==='#chu-de') render(false);
+    else refreshNav(false);
+    return;
+  }
   if (event.key===storageKey || event.key===null) syncStorage();
 });
 window.addEventListener('pageshow',event=>{ if (event.persisted) syncStorage(); });
