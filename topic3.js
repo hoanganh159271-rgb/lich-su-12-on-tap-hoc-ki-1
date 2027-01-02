@@ -651,18 +651,15 @@ window.QUIZ_TOPICS.push({
         "Xoá bỏ được ách áp bức dân tộc và giai cấp ở Việt Nam.",
         "Thiết lập được chính quyền cho mọi giai cấp và tầng lớp."
       ],
-      "answer": 1,
+      "answer": 0,
       "keywords": [
         "Ý nghĩa",
         "Độc lập dân tộc"
       ],
       "recap": "Cách mạng tháng Tám mở ra kỉ nguyên độc lập, tự do. Nhân dân giành chính quyền, Đảng trở thành đảng cầm quyền.",
-      "explanation": "Nhiệm vụ hàng đầu lúc này là giành độc lập dân tộc. Thắng lợi bước đầu giải quyết nhiệm vụ ấy, còn công cuộc bảo vệ độc lập và giải quyết vấn đề ruộng đất vẫn tiếp tục.",
+      "explanation": "Theo đáp án chính thức của tổ Lịch sử, Cách mạng tháng Tám năm 1945 mở ra bước ngoặt vĩ đại vì đã lật đổ ách thống trị thực dân – phong kiến, đưa nhân dân lao động lên làm chủ đất nước và mở ra kỉ nguyên mới cho lịch sử dân tộc.",
       "lesson": 6,
-      "source": [
-        "Đề thi thử Hà Tĩnh 2025 · Câu 24 và lời giải",
-        "https://tiepsucmuathi.vn/storage/tests/7.%20S%E1%BB%AD%20%2834-55%29/10.%20%C4%90%E1%BB%81%20thi%20th%E1%BB%AD%20TN%20THPT%20m%C3%B4n%20L%E1%BB%8Bch%20s%E1%BB%AD%20-%20S%E1%BB%9F%20GD%26%C4%90T%20H%C3%A0%20T%C4%A9nh%20-%20n%C4%83m%202025.pdf#page=4"
-      ]
+      "note": "Đáp án cập nhật theo tài liệu gạch chân của trường là A (một số đề tham khảo ngoài trường chọn B)."
     },
     {
       "number": 34,

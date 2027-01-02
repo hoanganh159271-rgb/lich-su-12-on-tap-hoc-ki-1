@@ -1557,11 +1557,11 @@ window.QUIZ_TOPICS.push({
         "ASEAN trở thành một tổ chức khu vực không phân biệt chế độ chính trị.",
         "Thúc đẩy cải thiện mối quan hệ giữa hai nhóm nước ở Đông Nam Á."
       ],
-      "answer": 3,
+      "answer": 2,
       "keywords": ["Năm 1995", "ý nghĩa với ASEAN"],
-      "recap": "Việt Nam gia nhập ASEAN (7-1995) là mốc quan trọng thúc đẩy cải thiện quan hệ giữa hai nhóm nước Đông Dương và ASEAN, mở đường xây dựng ASEAN 10.",
-      "explanation": "Quyết định kết nạp Việt Nam năm 1995 thúc đẩy mạnh mẽ quá trình hòa giải, cải thiện quan hệ giữa nhóm nước Đông Dương và các thành viên ASEAN ban đầu, mở ra tiến trình liên kết toàn khu vực.",
-      "note": "Đáp án cập nhật theo bản chấm của lớp là D (một số tài liệu tham khảo khác cũng ghi nhận ý C)."
+      "recap": "Việt Nam gia nhập ASEAN (7-1995) là dấu mốc mở rộng sang các nước có chế độ chính trị khác biệt, đưa ASEAN trở thành tổ chức khu vực không phân biệt chế độ chính trị.",
+      "explanation": "Theo đáp án chính thức của tổ Lịch sử, việc kết nạp Việt Nam (1995) chứng tỏ ASEAN đã vượt qua rào cản ý thức hệ, trở thành một tổ chức khu vực không phân biệt chế độ chính trị.",
+      "note": "Đáp án cập nhật theo tài liệu gạch chân của trường là C."
     },
     {
       "number": 113,
