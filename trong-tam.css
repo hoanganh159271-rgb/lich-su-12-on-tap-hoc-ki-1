@@ -43,6 +43,7 @@
 .tt-btn:hover{background:#234658;transform:translateY(-1px)}
 .tt-btn:active{transform:translateY(0) scale(.985)}
 .tt-btn.tt-btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.tt-tools a.tt-btn{text-decoration:none}
 .tt-btn.tt-btn-ghost:hover{background:#eff3f0}
 .tt-btn.is-active{background:#6b4d27;border-color:#6b4d27;color:#fff}
 .tt-btn.is-active:hover{background:#593f1f}
@@ -66,6 +67,10 @@
 .tt-practice-link{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 11px;border:1px solid #c6d3cd;border-radius:6px;background:#f3f7f5;color:#244e4a;font:600 .84rem/1 var(--sans);text-decoration:none;white-space:nowrap;flex:none;transition:background 150ms var(--tt-ease),border-color 150ms var(--tt-ease)}
 .tt-practice-link:hover{background:#e4eeea;border-color:#93aba3}
 .tt-practice-link .tt-ico{width:14px;height:14px}
+.tt-focus{display:inline-block;vertical-align:middle;background:#f6eedf;color:#714d1c;border-radius:5px;padding:5px 8px;font:600 .77rem/1.2 var(--sans);letter-spacing:normal}
+.tt-recap{margin-top:20px;border-top:1px solid var(--line);min-width:0}
+.tt-recap summary{padding:14px 0 4px;font-weight:600;color:var(--tt-accent);cursor:pointer}
+.tt-recap[open] summary{margin-bottom:10px}
 
 .tt-para{margin:12px 0 0;font-size:.97rem;line-height:1.68;color:var(--ink);text-wrap:pretty;max-width:74ch}
 .tt-list{margin:0;padding-left:20px;display:grid;gap:10px;font-size:.97rem;line-height:1.66;color:var(--ink)}
@@ -120,11 +125,26 @@
   .tt-controls{padding:12px}
   .tt-tabs{gap:6px}
   .tt-tab{padding:0 11px;font-size:.83rem;min-height:40px}
-  .tt-tools{flex-direction:column;align-items:stretch}
-  .tt-search{flex:none;width:100%}
+  .tt-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .tt-search,#tt-quiz-toggle{grid-column:1/-1}
   .tt-btn{width:100%}
+  .tt-tools .tt-btn-ghost{padding:0 5px;font-size:.82rem;gap:5px}
   .tt-table{min-width:520px;font-size:.88rem}
   .tt-toc nav{grid-template-columns:1fr 1fr}
+}
+
+/* Các ô dài của Bài 8 đọc theo từng giai đoạn trên điện thoại. */
+@media screen and (max-width:690px){
+  #tt-bai-8 .tt-table,#tt-bai-8 tbody,#tt-bai-8 tr,#tt-bai-8 th,#tt-bai-8 td{display:block;min-width:0;width:100%}
+  #tt-bai-8 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #tt-bai-8 tbody th{background:var(--navy);color:#fff;border:0}
+  #tt-bai-8 td[data-label]::before{content:attr(data-label);display:block;color:var(--tt-accent);font-weight:700;margin-bottom:4px}
+  #tt-bai-8 td{background:#fff}
+  #tt-bai-8 .tt-table-wrap:has(td[colspan])::before{content:attr(aria-label);display:block;padding:12px 14px;background:var(--tt-surface);color:var(--navy);font-weight:700}
+}
+
+@media(max-width:360px){
+  .tt-tools .tt-btn-ghost .tt-ico{display:none}
 }
 
 @media(max-width:440px){
@@ -146,4 +166,5 @@
   .tt-body.is-quiz .tt-sec-content strong{background:none!important;color:#000!important}
   .tt-table-wrap{overflow:visible}
   .tt-table{min-width:0;font-size:.84rem}
+  .tt-recap::details-content{display:block;content-visibility:visible}
 }

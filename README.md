@@ -80,7 +80,7 @@ Chạy `node tests/exam.cjs` để đối chiếu phạm vi từng bài, số c�
 
 Chạy `node tests/de-thi.cjs` để kiểm tra trọn bộ 30 đề cuối kì I (Đề số 1 – 30), 720 câu Phần I, 480 ý Đúng/Sai, 12 câu lưu ý `*` và thang điểm lũy tiến GDPT 2018.
 
-Chạy `node tests/trong-tam.cjs` để kiểm tra mục Cô đọng kiến thức trọng tâm 80/20 (Bài 1–9, Phần 4 ma trận bẫy, đủ 8 bảng tổng hợp và các mốc cốt lõi).
+Chạy `node tests/trong-tam.cjs` để kiểm tra bản PDF 15 trang, 9 bảng, 4 bài cần ôn kĩ, các mốc chính và liên kết luyện tập.
 
 Chạy `node tests/chum-ds.cjs` để kiểm tra mục luyện riêng Câu hỏi chùm & Đúng/Sai (7 chùm + 69 câu Đúng/Sai khử trùng, gom riêng 4 bài trọng tâm 4, 6, 8, 9: 4 chùm + 35 Đ/S = 39 mục).
 
@@ -92,8 +92,8 @@ Chạy `node tests/chum-ds.cjs` để kiểm tra mục luyện riêng Câu hỏi
 
 ## Cô đọng kiến thức trọng tâm 80/20 (Bài 1–9 & Ma trận bẫy)
 
-- Mục [Trọng tâm](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#trong-tam) trình bày đầy đủ 11 trang tài liệu Pareto 80/20 (`trong-tam.js` + `trong-tam.css`), chạy 100% offline.
-- Gồm chiến lược 4 trục kiến thức, **Bài 1–9** kèm bảng so sánh (LHQ 3 cột, ASEAN 4 giai đoạn, 3 trụ cột, Pháp 6 mốc, Mỹ 5 giai đoạn, Tổng kết 1945–1975) và **Phần 4** (Ma trận bẫy 7 cặp khái niệm + 3 mặt trận sau 1975).
+- Mục [Trọng tâm](https://hoanganh159271-rgb.github.io/lich-su-12-on-tap-hoc-ki-1/#trong-tam) có đủ Bài 1–9 và 7 cặp khái niệm dễ nhầm. Có thể đọc trực tiếp hoặc [tải bản PDF Pareto 80/20 gồm 15 trang](./lich-su-12-pareto-80-20.pdf).
+- Bấm **Ôn kĩ** để xem riêng Bài 4, 6, 8 và 9. Bảng kháng chiến chống Pháp ở trang 10 nằm trong Bài 7. Bài 8 có bảng diễn biến hai miền, bảng so sánh ba chiến lược của Mỹ và phần **Ôn nhanh** có thể mở riêng để xem bản tóm tắt ở trang 11–12.
 - Hỗ trợ lọc theo chủ đề, tìm kiếm không dấu, mục lục nhanh, in bản ôn tập, liên kết luyện tập thẳng tới `#gioi-han/1`–`#gioi-han/9`, và **chế độ che từ khóa đậm** để bấm lật tự kiểm tra.
 
 ## Bộ 30 đề kiểm tra cuối kì I (Đề số 1 – 30)

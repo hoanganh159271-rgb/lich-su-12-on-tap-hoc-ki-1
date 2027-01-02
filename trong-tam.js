@@ -8,6 +8,7 @@
 
   const TABS = [
     { id: 'all', label: 'Tất cả' },
+    { id: 'focus', label: 'Ôn kĩ' },
     { id: 'cd1', label: 'Chủ đề 1' },
     { id: 'cd2', label: 'Chủ đề 2' },
     { id: 'cd3', label: 'Chủ đề 3' },
@@ -106,13 +107,37 @@
       title: 'Bài 4. Sự ra đời và phát triển của ASEAN',
       practiceHref: '#gioi-han/4',
       practiceLabel: 'Luyện Bài 4',
+      focus: true,
       blocks: [
         {
           type: 'list',
           items: [
-            '<strong>Bối cảnh &amp; Thành lập:</strong> Nhu cầu hợp tác để cùng phát triển sau khi giành độc lập; muốn hạn chế ảnh hưởng của các cường quốc bên ngoài; tác động của xu thế liên kết khu vực (EEC). Tiền thân: <strong>ASA (1961</strong>: Ma-lai-xi-a, Thái Lan, Phi-líp-pin), <strong>MAPHILINDO (1963</strong>: Ma-lai-xi-a, Phi-líp-pin, In-đô-nê-xi-a), Thái Lan gửi dự thảo (1966). Ngày <strong>8/8/1967</strong>, tại Băng Cốc (Thái Lan), 5 nước sáng lập (<strong>In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan</strong>) thông qua Tuyên bố Băng Cốc thành lập ASEAN.',
-            '<strong>Mục đích thành lập:</strong> Thúc đẩy tăng trưởng kinh tế, tiến bộ xã hội, phát triển văn hóa; duy trì hòa bình, ổn định khu vực (tôn trọng công lí, luật pháp và Hiến chương LHQ); hợp tác, giúp đỡ lẫn nhau về kinh tế, xã hội, văn hóa, khoa học–kĩ thuật, hành chính.',
-            '<strong>Mở rộng thành viên (ASEAN 5 → ASEAN 10):</strong> 1984 (Bru-nây – thứ 6, gia nhập trong Chiến tranh lạnh); <strong>1995 (Việt Nam – thứ 7</strong>, đánh dấu bước phát triển của quá trình hòa giải, hòa nhập Đông Nam Á); 1997 (Lào, Mi-an-ma – thứ 8, 9); <strong>1999 (Cam-pu-chia – thứ 10)</strong>. <em>Lý do mở rộng lâu dài:</em> Tác động của Chiến tranh lạnh, vấn đề Cam-pu-chia (gây căng thẳng VN–ASEAN giai đoạn 1979–1991), thời gian giành độc lập không đồng đều.'
+            {
+              html: '<strong>Bối cảnh lịch sử &amp; Quá trình hình thành:</strong>',
+              sub: [
+                '<em>Bối cảnh:</em> Sau năm 1945, nhiều nước Đông Nam Á giành độc lập, gặp khó khăn về kinh tế nên có <strong>nhu cầu hợp tác để cùng phát triển</strong>; muốn <strong>hạn chế ảnh hưởng của các cường quốc bên ngoài</strong>; chịu tác động sâu sắc của Chiến tranh lạnh và sự sa lầy của Mỹ ở Việt Nam; đồng thời chịu cổ vũ từ xu thế liên kết khu vực (sự thành công của Cộng đồng Kinh tế châu Âu – EEC).',
+                '<em>Tiền thân:</em> Hiệp hội Đông Nam Á – <strong>ASA (1961</strong>: Ma-lai-xi-a, Thái Lan, Phi-líp-pin) và <strong>MAPHILINDO (1963</strong>: Ma-lai-xi-a, Phi-líp-pin, In-đô-nê-xi-a) đều không thành công do tranh chấp lãnh thổ. Năm <strong>1966</strong>, Thái Lan gửi dự thảo thành lập tổ chức mới.',
+                '<em>Thành lập:</em> Ngày <strong>8/8/1967</strong>, tại Băng Cốc (Thái Lan), 5 nước sáng lập (<strong>In-đô-nê-xi-a, Ma-lai-xi-a, Phi-líp-pin, Xin-ga-po, Thái Lan</strong>) kí <em>Tuyên bố Băng Cốc</em> thành lập ASEAN.'
+              ]
+            },
+            {
+              html: '<strong>Mục đích thành lập (Tuyên bố Băng Cốc 1967):</strong>',
+              sub: [
+                'Thúc đẩy tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hóa thông qua hợp tác chung, hướng tới một Đông Nam Á hòa bình và thịnh vượng.',
+                'Duy trì hòa bình, ổn định khu vực thông qua tôn trọng công lí, nguyên tắc luật pháp và tuân thủ Hiến chương Liên hợp quốc.',
+                'Thúc đẩy cộng tác, giúp đỡ lẫn nhau về kinh tế, xã hội, văn hóa, khoa học–kĩ thuật, hành chính; hỗ trợ đào tạo, khai thác thế mạnh kinh tế, mở rộng thương mại, cải thiện giao thông liên lạc, thúc đẩy nghiên cứu Đông Nam Á và hợp tác cùng có lợi với các tổ chức quốc tế tương đồng.'
+              ]
+            },
+            {
+              html: '<strong>Hành trình mở rộng thành viên (ASEAN 5 → ASEAN 10):</strong>',
+              sub: [
+                '<strong>1984:</strong> Bru-nây (thứ 6 – <em>quốc gia duy nhất gia nhập trong thời kì Chiến tranh lạnh</em>).',
+                '<strong>1995: Việt Nam (thứ 7)</strong> – đánh dấu bước phát triển của quá trình hòa giải, hòa nhập Đông Nam Á; chứng tỏ khác biệt về ý thức hệ có thể hòa giải; mở ra triển vọng liên kết toàn khu vực và đẩy nhanh sự phát triển của ASEAN.',
+                '<strong>1997:</strong> Lào và Mi-an-ma (thứ 8, 9). <strong>1999: Cam-pu-chia (thứ 10)</strong> – hoàn thành ý tưởng ASEAN toàn khu vực.',
+                '<em>Nguyên nhân mở rộng lâu dài, đầy trở ngại:</em> Tác động của Chiến tranh lạnh và cục diện hai cực; thời gian giành độc lập của các nước không đồng đều; sự đối đầu giữa ASEAN và 3 nước Đông Dương do <strong>vấn đề Cam-pu-chia (1979–1991)</strong>; khác biệt về thể chế chính trị.',
+                '<em>Thời cơ &amp; Thách thức của Việt Nam khi gia nhập ASEAN (1995):</em> Thời cơ giao lưu kinh tế, văn hóa, giáo dục, KH-KT, y tế, thể thao và tham gia giải quyết các vấn đề khu vực; thách thức cạnh tranh kinh tế quyết liệt.'
+              ]
+            }
           ]
         },
         {
@@ -120,10 +145,22 @@
           caption: 'Các giai đoạn phát triển của ASEAN (1967 – nay)',
           headers: ['Giai đoạn', 'Đặc điểm chính & Sự kiện bước ngoặt'],
           rows: [
-            ['<strong>1967 – 1976</strong>', 'Thành lập, xây dựng nền móng, chú trọng chính trị – an ninh (hợp tác còn lỏng lẻo). Cơ chế cao nhất: Hội nghị Bộ trưởng Ngoại giao. Tuyên bố ZOPFAN (1971 – khu vực hòa bình, tự do, trung lập). <strong>Bước ngoặt khởi sắc: Hiệp ước Ba-li (2/1976).</strong>'],
-            ['<strong>1976 – 1999</strong>', 'Thiết lập quan hệ chính trị ổn định, mở rộng thành viên (5 → 10 nước), giải quyết vấn đề Cam-pu-chia. Cơ chế cao nhất chuyển sang <strong>Hội nghị Thượng đỉnh</strong>. Kí thỏa thuận AFTA (1992), lập Diễn đàn khu vực ARF (1994).'],
-            ['<strong>1999 – 2015</strong>', 'Hoàn thiện cơ cấu tổ chức, tăng cường hợp tác nội khối và quốc tế, chuẩn bị thành lập Cộng đồng ASEAN. Ra <strong>Tuyên bố Ba-li II (2003)</strong>, thông qua <strong>Hiến chương ASEAN (2007)</strong> – cơ sở pháp lý xây dựng Cộng đồng.'],
-            ['<strong>2015 – nay</strong>', 'Cộng đồng ASEAN chính thức thành lập (2015) với 3 trụ cột; đẩy mạnh hợp tác đối thoại với bên ngoài; thông qua Tầm nhìn 2025 (2015/2016) và <strong>Tuyên bố Hà Nội (Hội nghị cấp cao 37, 11/2020)</strong> về Tầm nhìn sau 2025.']
+            [
+              '<strong>1967 – 1976</strong>',
+              'Thành lập, xây dựng nền móng, chú trọng hợp tác chính trị – an ninh (do Chiến tranh lạnh tác động mạnh), nhưng hợp tác còn lỏng lẻo, chưa có vị thế cao. Cơ chế cao nhất: <strong>Hội nghị Bộ trưởng Ngoại giao</strong>. Tuyên bố ZOPFAN (1971 – khu vực hòa bình, tự do, trung lập). <strong>Bước ngoặt khởi sắc: Hiệp ước Ba-li (2/1976)</strong> (xác định nguyên tắc cơ bản trong quan hệ giữa các nước).'
+            ],
+            [
+              '<strong>1976 – 1999</strong>',
+              'Thiết lập quan hệ chính trị ổn định, mở rộng thành viên (5 → 10 nước), tham gia giải quyết vấn đề Cam-pu-chia, nâng cao uy tín quốc tế. Cơ chế cao nhất chuyển sang <strong>Hội nghị Thượng đỉnh</strong>. Kí thỏa thuận AFTA (1992), lập Diễn đàn khu vực ARF (1994).'
+            ],
+            [
+              '<strong>1999 – 2015</strong>',
+              'Hoàn thiện cơ cấu tổ chức, tăng cường hợp tác nội khối và quốc tế, từng bước chuẩn bị cho sự ra đời của Cộng đồng ASEAN. Ra <strong>Tuyên bố Ba-li II (2003)</strong>, thông qua <strong>Hiến chương ASEAN (2007)</strong> – cơ sở pháp lý xây dựng Cộng đồng.'
+            ],
+            [
+              '<strong>2015 – nay</strong>',
+              'Cộng đồng ASEAN chính thức thành lập (2015) với 3 trụ cột; đẩy mạnh hợp tác đối thoại với bên ngoài; thông qua Tầm nhìn 2025 (2015/2016) và <strong>Tuyên bố Hà Nội (Hội nghị cấp cao 37, 11/2020)</strong> về Tầm nhìn sau 2025.'
+            ]
           ]
         }
       ]
@@ -165,25 +202,46 @@
       title: 'Bài 6. Cách mạng tháng Tám năm 1945',
       practiceHref: '#gioi-han/6',
       practiceLabel: 'Luyện Bài 6',
+      focus: true,
       blocks: [
         {
           type: 'list',
           items: [
-            '<strong>Thời cơ "ngàn năm có một":</strong> Tồn tại từ khi <strong>Nhật hoàng tuyên bố đầu hàng Đồng minh (15/8/1945)</strong> đến <strong>trước khi quân Đồng minh vào Đông Dương</strong> giải giáp quân Nhật. Thời cơ đan xen nguy cơ (quân Đồng minh sắp vào, Pháp mưu toan trở lại, tay sai ngóc đầu dậy).',
             {
-              html: '<strong>Diễn biến cốt lõi:</strong>',
+              html: '<strong>Bối cảnh lịch sử &amp; Thời cơ "ngàn năm có một":</strong>',
               sub: [
-                '<strong>13/8/1945:</strong> Trung ương Đảng và Tổng bộ Việt Minh lập Ủy ban Khởi nghĩa toàn quốc, ban bố <strong>Quân lệnh số 1</strong> (phát lệnh Tổng khởi nghĩa).',
-                '<strong>14–15/8/1945:</strong> Hội nghị toàn quốc của Đảng (Tân Trào) thông qua kế hoạch lãnh đạo Tổng khởi nghĩa; nhiều xã, huyện ở đồng bằng sông Hồng, Thanh Hóa, Nghệ An, Hà Tĩnh chủ động khởi nghĩa thắng lợi.',
-                '<strong>16–17/8/1945:</strong> Đại hội Quốc dân (Tân Trào) tán thành chủ trương Tổng khởi nghĩa, thông qua 10 chính sách Việt Minh, cử Ủy ban Dân tộc Giải phóng Việt Nam do Hồ Chí Minh làm Chủ tịch (tiền thân Chính phủ lâm thời). Chiều 16/8, Võ Nguyên Giáp chỉ huy Giải phóng quân tiến về giải phóng thị xã <strong>Thái Nguyên</strong>.',
-                '<strong>18/8/1945:</strong> 4 tỉnh giành chính quyền ở tỉnh lị sớm nhất: <strong>Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam</strong>.',
-                '<strong>19/8 (Hà Nội), 23/8 (Huế), 25/8 (Sài Gòn):</strong> Đánh chiếm cơ quan đầu não kẻ thù, tác động quyết định đến cả nước.',
-                '<strong>28/8/1945:</strong> 2 tỉnh cuối cùng (Đồng Nai Thượng, Hà Tiên). <strong>30/8/1945:</strong> Vua Bảo Đại thoái vị (chế độ phong kiến sụp đổ, thể hiện tính nhân văn). <strong>2/9/1945:</strong> Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa (nhà nước công nông đầu tiên ở Đông Nam Á).'
+                '<em>Khách quan (Thế giới):</em> Chiến tranh thế giới thứ hai đi đến kết thúc; Mỹ ném 2 quả bom nguyên tử xuống Nhật, Hồng quân Liên Xô tấn công đạo quân Quan Đông → ngày <strong>15/8/1945</strong>, Nhật hoàng tuyên bố đầu hàng Đồng minh không điều kiện.',
+                '<em>Chủ quan (Trong nước):</em> Quân Nhật ở Đông Dương rệu rã như rắn mất đầu, Chính phủ bù nhìn Trần Trọng Kim hoang mang. Đảng Cộng sản Đông Dương đã có <strong>15 năm chuẩn bị chu đáo</strong> về đường lối, lực lượng, căn cứ địa (Khu giải phóng Việt Bắc) và tập dượt quần chúng qua cao trào kháng Nhật cứu nước (3/1945).',
+                '<em>Thời cơ đan xen nguy cơ:</em> Thời cơ tồn tại rất ngắn, từ khi <strong>Nhật đầu hàng Đồng minh (15/8)</strong> đến <strong>trước khi quân Đồng minh vào Đông Dương</strong> giải giáp Nhật. Nguy cơ mới: Quân Đồng minh sắp kéo vào, Pháp mưu toan trở lại, tay sai ngóc đầu dậy → Đảng chủ trương hành động gấp rút theo 3 nguyên tắc: <strong>Tập trung – Thống nhất – Kịp thời</strong>.'
               ]
             },
-            '<strong>Nguyên nhân thắng lợi:</strong> <em>Chủ quan (4 ý):</em> Sự lãnh đạo đúng đắn của Đảng Cộng sản Đông Dương đứng đầu là Hồ Chí Minh (<em>quyết định</em>); truyền thống yêu nước, đoàn kết toàn dân (Mặt trận Việt Minh); sự chủ động linh hoạt của các cấp bộ Đảng; chuẩn bị chu đáo suốt 15 năm (<em>bác bỏ luận điệu "ăn may"</em>). <em>Khách quan:</em> Chiến thắng của Hồng quân Liên Xô và quân Đồng minh chống phát xít.',
-            '<strong>Đặc điểm, Nghệ thuật &amp; So sánh:</strong> Cách mạng giải phóng dân tộc điển hình, có tính dân chủ và tính nhân dân sâu sắc; sử dụng bạo lực cách mạng (<strong>lực lượng chính trị giữ vai trò quyết định</strong>, lực lượng vũ trang làm xung kích hỗ trợ); kết hợp khởi nghĩa ở cả nông thôn và thành thị. <em>Điểm giống Cách mạng tháng Mười Nga (1917):</em> Đưa nhân dân lao động làm chủ đất nước, chịu tác động của chiến tranh thế giới.',
-            '<strong>Ý nghĩa:</strong> Lật đổ Pháp–Nhật và chế độ quân chủ; mở ra kỉ nguyên độc lập, tự do, nhân dân làm chủ; Đảng Cộng sản Đông Dương từ bí mật trở thành đảng cầm quyền; góp phần đánh bại phát xít, chọc thủng khâu yếu nhất hệ thống thuộc địa và cổ vũ phong trào giải phóng dân tộc thế giới.'
+            {
+              html: '<strong>Diễn biến cốt lõi (Tháng 8 – đầu tháng 9/1945):</strong>',
+              sub: [
+                '<strong>13/8/1945:</strong> Trung ương Đảng và Tổng bộ Việt Minh lập Ủy ban Khởi nghĩa toàn quốc, ban bố <strong>Quân lệnh số 1</strong>, chính thức phát lệnh Tổng khởi nghĩa trên cả nước.',
+                '<strong>14–15/8/1945:</strong> Hội nghị toàn quốc của Đảng (Tân Trào) thông qua kế hoạch lãnh đạo toàn dân Tổng khởi nghĩa; nhiều xã, huyện ở đồng bằng sông Hồng, Thanh Hóa, Nghệ An, Hà Tĩnh vận dụng Chỉ thị <em>"Nhật – Pháp bắn nhau và hành động của chúng ta"</em> chủ động khởi nghĩa thắng lợi.',
+                '<strong>16–17/8/1945: Đại hội Quốc dân (Tân Trào)</strong> tán thành chủ trương Tổng khởi nghĩa, thông qua 10 chính sách Việt Minh, cử <strong>Ủy ban Dân tộc Giải phóng Việt Nam</strong> do Hồ Chí Minh làm Chủ tịch (tiền thân Chính phủ lâm thời). Chiều 16/8, Võ Nguyên Giáp chỉ huy Giải phóng quân tiến về giải phóng thị xã <strong>Thái Nguyên</strong>.',
+                '<strong>18/8/1945:</strong> 4 tỉnh giành chính quyền ở tỉnh lị sớm nhất: <strong>Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam</strong>.',
+                '<strong>19/8 (Hà Nội), 23/8 (Huế), 25/8 (Sài Gòn):</strong> Đánh chiếm cơ quan đầu não kẻ thù (tại Hà Nội: chiều 17/8 biến mít tinh của Tổng hội Viên chức thành biểu tình tuần hành; sáng 19/8 mít tinh tại Nhà hát Lớn rồi biểu tình vũ trang chiếm Phủ Khâm sai Bắc Bộ, Sở Mật thám, Sở Cảnh sát, Trại Bảo an binh) → tác động quyết định đến cả nước.',
+                '<strong>28/8/1945:</strong> 2 tỉnh cuối cùng (Đồng Nai Thượng, Hà Tiên). <strong>30/8/1945:</strong> Vua Bảo Đại thoái vị (chế độ quân chủ chuyên chế sụp đổ, thể hiện tư tưởng nhân văn). <strong>2/9/1945:</strong> Chủ tịch Hồ Chí Minh đọc <em>Tuyên ngôn Độc lập</em> tại Quảng trường Ba Đình, khai sinh nước Việt Nam Dân chủ Cộng hòa (nhà nước công nông đầu tiên ở Đông Nam Á).'
+              ]
+            },
+            {
+              html: '<strong>Tính chất, Đặc điểm &amp; Nghệ thuật chỉ đạo (Hay ra câu hỏi vận dụng/đúng-sai):</strong>',
+              sub: [
+                '<em>Tính chất:</em> Cuộc <strong>cách mạng giải phóng dân tộc điển hình</strong> (hoàn thành nhiệm vụ độc lập dân tộc, lập nhà nước của toàn dân); mang <strong>tính dân chủ</strong> (lật đổ phong kiến, đưa nhân dân làm chủ, là bộ phận của lực lượng hòa bình chống phát xít; <em>lưu ý: chưa xóa bỏ hoàn toàn tàn dư phong kiến và chưa thực hiện triệt để "người cày có ruộng"</em>); mang <strong>tính nhân dân sâu sắc</strong> và <strong>tính bạo lực rõ nét</strong> (không phải phương pháp hòa bình, dù diễn ra nhanh chóng, ít đổ máu).',
+                '<em>Lực lượng &amp; Hình thái:</em> Kết hợp <strong>lực lượng chính trị</strong> (đông đảo nhất, giữ vai trò <strong>quyết định</strong> thắng lợi) với <strong>lực lượng vũ trang</strong> (xung kích, hỗ trợ, còn sơ khai). Đi từ khởi nghĩa từng phần lên Tổng khởi nghĩa; kết hợp nông thôn và thành thị (giành chính quyền ở các đô thị lớn có vai trò quyết định).',
+                '<em>So sánh với Cách mạng tháng Mười Nga (1917):</em> Đều đưa nhân dân lao động lên làm chủ đất nước và chịu tác động của chiến tranh thế giới.'
+              ]
+            },
+            {
+              html: '<strong>Nguyên nhân thắng lợi, Ý nghĩa &amp; 4 Bài học kinh nghiệm:</strong>',
+              sub: [
+                '<em>Nguyên nhân chủ quan:</em> (1) Sự lãnh đạo sáng suốt của Đảng Cộng sản Đông Dương đứng đầu là Hồ Chí Minh (quyết định); (2) Truyền thống yêu nước, đoàn kết toàn dân trong Mặt trận Việt Minh; (3) Sự chủ động, linh hoạt của các cấp bộ Đảng; (4) Quá trình chuẩn bị lâu dài, chu đáo suốt 15 năm (<em>bác bỏ hoàn toàn luận điệu xuyên tạc "ăn may, lấp lỗ trống quyền lực"</em>). <em>Khách quan:</em> Chiến thắng của Liên Xô và quân Đồng minh chống phát xít (<em>lưu ý: chưa có sự viện trợ của Liên Xô, Trung Quốc hay các nước XHCN</em>).',
+                '<em>Ý nghĩa:</em> Lật đổ Pháp–Nhật và chế độ quân chủ; mở ra kỉ nguyên độc lập, tự do, nhân dân làm chủ; Đảng từ bí mật trở thành đảng cầm quyền; góp phần đánh bại phát xít, chọc thủng khâu yếu nhất hệ thống thuộc địa, cổ vũ phong trào giải phóng dân tộc thế giới.',
+                '<em>4 bài học kinh nghiệm:</em> (1) Sự lãnh đạo đúng đắn, sáng tạo của Đảng; (2) Xây dựng và phát huy sức mạnh khối đại đoàn kết dân tộc trong Mặt trận thống nhất; (3) Xác định, chủ động tạo và chớp thời cơ; (4) Kết hợp sức mạnh dân tộc với sức mạnh thời đại (<em>sức mạnh thời đại ở đây là chiến thắng phát xít của quân Đồng minh</em>).'
+              ]
+            }
           ]
         }
       ]
@@ -197,12 +255,6 @@
       practiceHref: '#gioi-han/7',
       practiceLabel: 'Luyện Bài 7',
       blocks: [
-        {
-          type: 'list',
-          items: [
-            '<strong>Bối cảnh &amp; Mở đầu:</strong> Sau 2/9/1945, thuận lợi cơ bản là nhân dân làm chủ, có Đảng lãnh đạo; khó khăn "ngàn cân treo sợi tóc" (nạn đói, nạn dốt, tài chính kiệt quệ, giặc ngoại xâm: quân Anh vào Nam vĩ tuyến 16, quân Trung Hoa Dân quốc vào Bắc vĩ tuyến 16, và nội phản). Ta giải quyết khó khăn bằng "Nhường cơm sẻ áo", "Tuần lễ vàng", Nha Bình dân học vụ. Đêm 22 rạng <strong>23/9/1945</strong>, Pháp đánh úp trụ sở UBND Nam Bộ → mở đầu xâm lược lần 2; cả nước dấy lên phong trào "Nam tiến" chi viện. Sau khi nhân nhượng tối đa (<strong>Hiệp định Sơ bộ 6/3/1946</strong> đuổi 20 vạn quân Trung Hoa Dân quốc, <strong>Tạm ước 14/9/1946</strong>), Pháp gửi tối hậu thư (18/12/1946) → đêm <strong>19/12/1946</strong>, Đảng phát động <strong>Toàn quốc kháng chiến</strong> với đường lối: <em>toàn dân, toàn diện, trường kì, tự lực cánh sinh và tranh thủ ủng hộ quốc tế</em>.'
-          ]
-        },
         {
           type: 'table',
           caption: 'Các thắng lợi và mốc chiến lược (1946 – 1954)',
@@ -230,7 +282,85 @@
       title: 'Bài 8. Cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975)',
       practiceHref: '#gioi-han/8',
       practiceLabel: 'Luyện Bài 8',
+      focus: true,
       blocks: [
+        {
+          type: 'list',
+          items: [
+            {
+              html: '<strong>Bối cảnh &amp; Đặc điểm lớn nhất:</strong>',
+              sub: [
+                '<em>Thế giới:</em> Chiến tranh lạnh và đối đầu Đông–Tây diễn ra căng thẳng; quan hệ giữa các nước lớn diễn biến phức tạp; hệ thống XHCN (Liên Xô, Trung Quốc, Đông Âu) lớn mạnh; phong trào giải phóng dân tộc và hòa bình dân chủ phát triển.',
+                '<em>Trong nước:</em> Sau Hiệp định Giơ-ne-vơ (1954), đất nước tạm thời bị chia cắt làm 2 miền với 2 chế độ chính trị khác nhau (Mỹ dựng chính quyền Ngô Đình Diệm, phá hoại tổng tuyển cử, biến miền Nam thành thuộc địa kiểu mới và căn cứ quân sự).',
+                '<em>Đường lối chiến lược (Đại hội III, 9/1960):</em> Một Đảng lãnh đạo đồng thời <strong>2 nhiệm vụ chiến lược</strong> ở 2 miền có quan hệ mật thiết: Cách mạng XHCN ở miền Bắc (vai trò <strong>quyết định nhất</strong> đối với sự phát triển của cách mạng cả nước – hậu phương lớn) và Cách mạng dân tộc dân chủ nhân dân ở miền Nam (vai trò <strong>quyết định trực tiếp</strong> đối với sự nghiệp giải phóng miền Nam).'
+              ]
+            }
+          ]
+        },
+        {
+          type: 'table',
+          caption: 'Diễn biến ở hai miền và mặt trận ngoại giao (1954–1975)',
+          headers: ['Giai đoạn', 'Miền Bắc (Hậu phương lớn)', 'Miền Nam (Tiền tuyến lớn & Mặt trận Ngoại giao)'],
+          rows: [
+            [
+              '<strong>1954 – 1960</strong>',
+              '<strong>1954–1957:</strong> Hoàn thành cải cách ruộng đất (6 đợt giảm tô, 4 đợt CCRĐ → xóa bỏ giai cấp địa chủ, thực hiện "người cày có ruộng"), khôi phục kinh tế, hàn gắn vết thương chiến tranh. <strong>1958–1960:</strong> Cải tạo quan hệ sản xuất (khâu chính: <strong>hợp tác hóa nông nghiệp</strong>), trọng tâm phát triển kinh tế quốc doanh.',
+              '<strong>1954–1958:</strong> Đấu tranh chính trị hòa bình đòi Mỹ–Diệm thi hành Hiệp định Giơ-ne-vơ, giữ gìn lực lượng (từ 1957 kết hợp đấu tranh vũ trang). <strong>Nghị quyết 15 (1/1959):</strong> Quyết định dùng <strong>bạo lực cách mạng</strong> đánh đổ Mỹ–Diệm (chính trị chủ yếu kết hợp vũ trang). <strong>Phong trào Đồng khởi (1959–1960):</strong> Nổ ra lẻ tẻ ở Vĩnh Thạnh (Bình Định), Bác Ái (Ninh Thuận), Trà Bồng (Quảng Ngãi) rồi lan rộng, tiêu biểu ở <strong>Bến Tre</strong>; lập Ủy ban nhân dân tự quản → phá sản "Chiến tranh đơn phương", chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang <strong>thế tiến công</strong>; ra đời <strong>Mặt trận Dân tộc giải phóng miền Nam Việt Nam (20/12/1960)</strong>.'
+            ],
+            [
+              '<strong>1961 – 1965</strong>',
+              'Thực hiện <strong>Kế hoạch Nhà nước 5 năm lần thứ nhất</strong> (bước đầu xây dựng cơ sở vật chất kĩ thuật CNXH: phát triển công–nông nghiệp, củng cố kinh tế quốc doanh) và tăng cường chi viện miền Nam qua đường Hồ Chí Minh (giai đoạn 1964–1965 bộ đội bổ sung tăng hơn 2 lần).',
+              'Hoàn thiện tổ chức: lập Trung ương Cục miền Nam (1/1961), <strong>Quân Giải phóng miền Nam (2/1961)</strong>. Đánh địch trên <strong>3 vùng chiến lược</strong> (rừng núi, nông thôn đồng bằng, đô thị) bằng <strong>3 mũi giáp công</strong> (chính trị, quân sự, binh vận). Đấu tranh chính trị đô thị (Sài Gòn, Huế, Đà Nẵng: tín đồ Phật giáo, "đội quân tóc dài" góp phần lật đổ Ngô Đình Diệm); phá "ấp chiến lược". Quân sự: <strong>Ấp Bắc (2/1/1963)</strong> mở khả năng đánh bại; <strong>Bình Giã (12/1964)</strong> phá sản cơ bản; <strong>An Lão, Ba Gia, Đồng Xoài (1965)</strong> phá sản hoàn toàn "Chiến tranh đặc biệt".'
+            ],
+            [
+              '<strong>1965 – 1968</strong>',
+              'Chống <strong>chiến tranh phá hoại lần 1</strong> của Mỹ (cớ: Sự kiện Vịnh Bắc Bộ 5/8/1964; từ 1965 đánh phá bằng không quân, hải quân nhằm phá tiềm lực, chặn chi viện, uy hiếp tinh thần). Bắn rơi 3.243 máy bay, bắn chìm 143 tàu chiến. Chi viện tăng gấp 10 lần (<em>"Thóc không thiếu một cân, quân không thiếu một người"</em>).',
+              'Chống "Chiến tranh cục bộ" (quân dân cả hai miền trực tiếp đánh Mỹ). Quân sự: thắng mở đầu ở <strong>Núi Thành (5/1965)</strong>, <strong>Vạn Tường (8/1965</strong> – "Ấp Bắc" với quân Mỹ, mở cao trào <em>"Tìm Mỹ mà đánh, lùng ngụy mà diệt"</em>); đánh bại 2 mùa khô (1965–1966: Đông Nam Bộ &amp; Liên khu V; 1966–1967). Chính trị: đòi Mỹ rút quân, đòi tự do dân chủ. Ngoại giao: <strong>1967</strong> nâng thành một mặt trận. <strong>Tổng tiến công Xuân Mậu Thân 1968</strong> (mở màn đêm giao thừa) mở bước ngoặt, buộc Mỹ tuyên bố <strong>"phi Mỹ hóa"</strong>, chấm dứt không điều kiện phá hoại miền Bắc, chấp nhận đàm phán ở Pa-ri.'
+            ],
+            [
+              '<strong>1969 – 1973</strong>',
+              'Chống <strong>chiến tranh phá hoại lần 2</strong> (16/4/1972). Đập tan cuộc tập kích B-52 trong 12 ngày đêm làm nên trận <strong>"Điện Biên Phủ trên không" (18–29/12/1972)</strong> → buộc Mỹ ngừng hẳn phá hoại (15/1/1973) và kí <strong>Hiệp định Pa-ri (27/1/1973)</strong>. Năm 1972 động viên hơn 22 vạn thanh niên chi viện.',
+              'Chính trị: <strong>6/6/1969</strong> lập Chính phủ Cách mạng lâm thời Cộng hòa miền Nam VN; <strong>4/1970</strong> Hội nghị cấp cao 3 nước Đông Dương. Quân sự: đánh bại địch ở Cam-pu-chia (1970), <strong>Lam Sơn 719 – Đường 9 Nam Lào (1971)</strong>, Cánh đồng Chum – Xiêng Khoảng (1972); <strong>Tiến công chiến lược 1972</strong> (hướng chủ yếu Quảng Trị, Tây Nguyên, Đông Nam Bộ) buộc Mỹ <strong>"Mỹ hóa" trở lại</strong>. Ngoại giao: Đàm phán 4 bên (25/1/1969) → <strong>Hiệp định Pa-ri (27/1/1973)</strong> buộc Mỹ rút quân ("Đánh cho Mỹ cút"), làm thay đổi so sánh lực lượng có lợi cho ta.'
+            ],
+            [
+              '<strong>1973 – 1975</strong>',
+              'Đến 1974 cơ bản khôi phục kinh tế (nhiều ngành vượt mức 1964 và 1971). Dốc sức chi viện gần 20 vạn bộ đội (1973–1974) và 57.000 bộ đội (đầu 1975) cho chiến trường miền Nam, Lào, Cam-pu-chia.',
+              'Mỹ giữ lại 2 vạn cố vấn, chính quyền Sài Gòn phá Hiệp định Pa-ri ("tràn ngập lãnh thổ", "bình định – lấn chiếm"). <strong>Nghị quyết 21 (7/1973):</strong> Xác định kẻ thù là Mỹ và tập đoàn Nguyễn Văn Thiệu, tiếp tục con đường <strong>bạo lực cách mạng</strong>. Thắng lợi <strong>Đường 14 – Phước Long (6/1/1975)</strong> (trận trinh sát chiến lược). Bộ Chính trị đề ra kế hoạch giải phóng miền Nam trong 2 năm 1975–1976 (linh hoạt: nếu thời cơ đến lập tức giải phóng trong 1975). <strong>Tổng tiến công Xuân 1975</strong> qua 3 chiến dịch: (1) <strong>Tây Nguyên (4–24/3)</strong> (chọn Tây Nguyên vì vị trí chiến lược, địch sơ hở, cơ sở quần chúng vững; trận then chốt Buôn Ma Thuột → chuyển sang tổng tiến công chiến lược); (2) <strong>Huế – Đà Nẵng (21–29/3)</strong> (26/3 giải phóng Huế, 29/3 giải phóng Đà Nẵng); (3) <strong>Hồ Chí Minh (26–30/4)</strong> (đập tan Phan Rang, Xuân Lộc; phương châm <em>"Thần tốc, táo bạo, bất ngờ, chắc thắng"</em>; 5 cánh quân tiến vào Sài Gòn; 10h45 vào Dinh Độc Lập, 11h30 ngày 30/4 cắm cờ, Dương Văn Minh đầu hàng vô điều kiện). <strong>2/5/1975:</strong> Giải phóng Châu Đốc (tỉnh cuối cùng).'
+            ]
+          ]
+        },
+        {
+          type: 'table',
+          caption: 'So sánh 3 chiến lược của Mỹ',
+          headers: ['So sánh 3 chiến lược của Mỹ', 'Chiến tranh đặc biệt (1961–1965)', 'Chiến tranh cục bộ (1965–1968)', 'Việt Nam hóa chiến tranh (1969–1973)'],
+          rows: [
+            ['<strong>Điểm giống</strong>', 'Đều là <strong>loại hình chiến tranh xâm lược thực dân mới</strong> của Mỹ, nhằm chia cắt lâu dài Việt Nam và biến miền Nam thành thuộc địa kiểu mới.'],
+            [
+              '<strong>Lực lượng chủ yếu</strong>',
+              'Quân đội Sài Gòn + hệ thống cố vấn Mỹ (MACV).',
+              '<strong>Quân viễn chinh Mỹ là chủ yếu</strong> + quân đồng minh + quân Sài Gòn.',
+              'Quân đội Sài Gòn + phối hợp <strong>hỏa lực, không quân, hải quân, hậu cần Mỹ</strong>.'
+            ],
+            [
+              '<strong>Âm mưu &amp; Thủ đoạn</strong>',
+              '"Dùng người Việt đánh người Việt"; lập <strong>"ấp chiến lược"</strong> (xương sống); trực thăng vận, thiết xa vận; kế hoạch Xta-lây Tay-lo.',
+              'Dựa ưu thế quân sự mở hành quân <strong>"tìm diệt" và "bình định"</strong>; đồng thời mở rộng chiến tranh phá hoại miền Bắc lần 1.',
+              '"Dùng người Việt đánh người Việt", "Đông Dương hóa"; Mỹ <strong>thỏa hiệp TQ, hòa hoãn LX (1972)</strong>; phá hoại miền Bắc lần 2.'
+            ],
+            [
+              '<strong>Đòn đánh bại của ta</strong>',
+              'Ấp Bắc (63) → Bình Giã (64) → An Lão, Ba Gia, Đồng Xoài (65).',
+              'Vạn Tường (65) → 2 mùa khô → <strong>Xuân Mậu Thân 1968</strong> ("phi Mỹ hóa").',
+              'Đường 9 Nam Lào (71) → <strong>Tiến công 1972</strong> ("Mỹ hóa" lại) + ĐBP trên không (72).'
+            ]
+          ]
+        },
+        {
+          type: 'paragraph',
+          html: '<strong>Nguyên nhân &amp; Ý nghĩa (1954–1975):</strong> <em>Chủ quan:</em> Sự lãnh đạo đúng đắn, độc lập, tự chủ của Đảng và Hồ Chí Minh (nhân tố hàng đầu); truyền thống yêu nước, chiến đấu dũng cảm của nhân dân 2 miền; hậu phương miền Bắc lớn mạnh. <em>Khách quan:</em> Đoàn kết 3 nước Đông Dương; giúp đỡ của Liên Xô, Trung Quốc, phe XHCN; phong trào phản chiến của nhân dân Mỹ và thế giới. <em>Ý nghĩa:</em> Kết thúc 21 năm chống Mỹ, 30 năm chiến tranh giải phóng dân tộc (1945–1975); hoàn thành cách mạng dân tộc dân chủ nhân dân, thống nhất đất nước; <strong>mở ra kỉ nguyên đất nước độc lập, thống nhất, đi lên CNXH</strong>; là sự kiện có tầm quan trọng quốc tế to lớn và tính thời đại sâu sắc.'
+        }
+      ],
+      recap: [
         {
           type: 'list',
           items: [
@@ -272,16 +402,6 @@
         {
           type: 'paragraph',
           html: '<strong>Ý nghĩa lịch sử (1954–1975):</strong> Kết thúc 21 năm chống Mỹ và 30 năm chiến tranh giải phóng dân tộc (1945–1975); hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước; <strong>mở ra kỉ nguyên đất nước độc lập, thống nhất, đi lên CNXH</strong>; là sự kiện có tầm quan trọng quốc tế to lớn và tính thời đại sâu sắc.'
-        },
-        {
-          type: 'table',
-          caption: 'Tổng kết 1945–1975 · Quy luật chuyển hóa thế và lực (Dùng cho câu hỏi vận dụng)',
-          headers: ['Cuộc cách mạng / kháng chiến', 'Quy luật chuyển hóa thế và lực (Dùng cho câu hỏi vận dụng)'],
-          rows: [
-            ['<strong>Cách mạng tháng Tám (1945)</strong>', 'Chuẩn bị 15 năm (chủ quan) + Nhật đầu hàng (khách quan) → Chớp thời cơ giành chính quyền nhanh, ít đổ máu bằng lực lượng <strong>chính trị quyết định</strong>, vũ trang xung kích.'],
-            ['<strong>Kháng chiến chống Pháp (1945–1954)</strong>', 'Đường lối toàn dân, toàn diện, trường kì → Giam chân (Đô thị 46–47) → Phản công (Việt Bắc 47) → Giành chủ động (Biên giới 50) → Điều địch (Đông–Xuân 53–54) → Quyết chiến (Điện Biên Phủ 54).'],
-            ['<strong>Kháng chiến chống Mỹ (1954–1975)</strong>', 'Bắc xây dựng CNXH (hậu phương lớn) + Nam đánh bại từng chiến lược của Mỹ (Đơn phương → Đặc biệt → Cục bộ → Việt Nam hóa) → Đánh cho "Mỹ cút" (Pa-ri 1973) → Đánh cho "Ngụy nhào" (Xuân 1975).']
-          ]
         }
       ]
     },
@@ -293,15 +413,43 @@
       title: 'Bài 9. Đấu tranh bảo vệ Tổ quốc (từ sau 4/1975 đến nay) & Bài học lịch sử',
       practiceHref: '#gioi-han/9',
       practiceLabel: 'Luyện Bài 9',
+      focus: true,
       blocks: [
         {
           type: 'list',
           items: [
-            '<strong>Bối cảnh sau 4/1975:</strong> <em>Thuận lợi:</em> Đất nước độc lập, thống nhất, đi lên CNXH (điều kiện cơ bản phát huy sức mạnh toàn diện); xu thế hòa hoãn Đông–Tây tiếp diễn. <em>Khó khăn:</em> Hậu quả chiến tranh nặng nề, Mỹ bao vây cấm vận, quan hệ với Trung Quốc và Cam-pu-chia bất ổn.',
-            '<strong>Biên giới Tây Nam (1975–1979):</strong> Tập đoàn diệt chủng Pôn Pốt (Khơ-me Đỏ) xâm phạm đảo Phú Quốc, Thổ Chu, biên giới Hà Tiên đến Tây Ninh (22/12/1978 huy động 19 sư đoàn đánh Tây Ninh). Quân dân ta phản công tự vệ và theo yêu cầu của Mặt trận Đoàn kết dân tộc cứu nước Cam-pu-chia, giúp bạn lật đổ chế độ diệt chủng (giải phóng Phnôm Pênh ngày <strong>7/1/1979</strong>) → <em>làm tròn nghĩa vụ quốc tế</em>.',
-            '<strong>Biên giới phía Bắc (1979–1989):</strong> Ngày <strong>17/2/1979</strong>, Trung Quốc điều 32 sư đoàn tấn công dọc biên giới 6 tỉnh từ Móng Cái (Quảng Ninh) đến Phong Thổ (Lai Châu) với thủ đoạn "đánh nhanh thắng nhanh". Quân dân ta chiến đấu kiên cường, buộc Trung Quốc rút quân (5–18/3/1979). Giai đoạn <strong>1984–1989</strong>, chiến trường ác liệt nhất là <strong>Vị Xuyên</strong> (Hà Giang).',
-            '<strong>Chủ quyền Biển Đông:</strong> Ra Tuyên bố về lãnh hải, vùng tiếp giáp, vùng đặc quyền kinh tế và thềm lục địa (<strong>12/5/1977</strong>); thành lập huyện đảo <strong>Hoàng Sa</strong> (Đà Nẵng) và <strong>Trường Sa</strong> (Khánh Hòa) năm <strong>1982</strong> (năm 2007 lập thị trấn Trường Sa, xã Song Tử Tây, Sinh Tồn); trận chiến anh dũng bảo vệ đảo <strong>Gạc Ma, Cô Lin, Len Đao (1988)</strong>; phê chuẩn Công ước Luật Biển <strong>UNCLOS 1982</strong> (năm <strong>1994</strong>); kí kết <strong>DOC (2002)</strong> giữa ASEAN và Trung Quốc; phản đối Trung Quốc lập TP Tam Sa (2012) và đấu tranh buộc rút giàn khoan <strong>Hải Dương-981 (5–7/2014)</strong>. Chủ trương nhất quán: Giải quyết tranh chấp bằng <strong>biện pháp hòa bình, tuân thủ luật pháp quốc tế</strong>.',
-            '<strong>Tính chất &amp; 4 bài học lịch sử xuyên suốt (1945 – nay):</strong> Tính chất cuộc đấu tranh sau 1975 là <strong>tự vệ, chính nghĩa</strong>. 4 bài học: (1) Phát huy tinh thần yêu nước; (2) <strong>Củng cố, tăng cường khối đại đoàn kết dân tộc</strong> (nguồn sức mạnh, nhân tố quyết định – hiện nay qua Mặt trận Tổ quốc Việt Nam); (3) <strong>Kết hợp sức mạnh dân tộc với sức mạnh thời đại</strong> (sức mạnh dân tộc quyết định); (4) Phát triển, sáng tạo nghệ thuật lãnh đạo và nghệ thuật quân sự (chiến tranh nhân dân, 3 thứ quân, 3 mũi giáp công, phối hợp mặt trận chính diện và sau lưng địch).'
+            {
+              html: '<strong>Bối cảnh lịch sử sau tháng 4/1975:</strong>',
+              sub: [
+                '<em>Thuận lợi:</em> Đất nước hoàn toàn độc lập, thống nhất về mặt nhà nước, đi lên CNXH (<strong>độc lập và thống nhất</strong> là điều kiện cơ bản để phát huy sức mạnh toàn diện bảo vệ Tổ quốc); xu thế hòa hoãn Đông–Tây tiếp diễn.',
+                '<em>Khó khăn:</em> Hậu quả chiến tranh rất nặng nề; bị Mỹ bao vây, cấm vận; quan hệ Việt Nam – Trung Quốc và Việt Nam – Cam-pu-chia có nhiều bất ổn; thế giới còn nhiều xung đột.'
+              ]
+            },
+            {
+              html: '<strong>Diễn biến 3 mặt trận bảo vệ Tổ quốc (Tính chất chung: Tự vệ, chính nghĩa):</strong>',
+              sub: [
+                '<strong>Biên giới Tây Nam (1975–1979):</strong> Từ tháng 5/1975 đến 1978, tập đoàn diệt chủng Pôn Pốt – Iêng Xa-ri – Khiêu Xăm-phon (Khơ-me Đỏ) đánh chiếm đảo Phú Quốc, Thổ Chu, xâm phạm biên giới từ Hà Tiên đến Tây Ninh và sát hại dân thường. Ngày <strong>22/12/1978</strong>, Pôn Pốt huy động 19 sư đoàn tấn công Tây Ninh. Thực hiện quyền tự vệ chính đáng, quân dân ta phản công quét sạch quân xâm lược; đồng thời theo yêu cầu của Mặt trận Đoàn kết dân tộc cứu nước Cam-pu-chia, quân tình nguyện Việt Nam giúp bạn lật đổ chế độ diệt chủng, giải phóng Thủ đô Phnôm Pênh ngày <strong>7/1/1979</strong>.',
+                '<strong>Biên giới phía Bắc (1979–1989):</strong> Ngày <strong>17/2/1979</strong>, Trung Quốc điều 32 sư đoàn tấn công dọc biên giới 6 tỉnh từ <strong>Móng Cái (Quảng Ninh) đến Phong Thổ (Lai Châu)</strong> (chiến đấu quyết liệt ở Cao Bằng, Lạng Sơn, Lào Cai...) với thủ đoạn "đánh nhanh thắng nhanh". Quân dân ta kiên cường đánh trả kết hợp sự phản đối mạnh mẽ của dư luận thế giới buộc Trung Quốc rút quân (<strong>5–18/3/1979</strong>). Tình hình căng thẳng kéo dài đến cuối 1989, đặc biệt ác liệt giai đoạn <strong>1984–1989 tại Vị Xuyên (Hà Giang)</strong>.'
+              ]
+            },
+            {
+              html: '<strong>Chủ quyền quốc gia ở Biển Đông (1975–nay):</strong>',
+              sub: [
+                '<em>Hành động pháp lý &amp; quản lý hành chính:</em> Ra <strong>Tuyên bố 12/5/1977</strong> về lãnh hải, vùng tiếp giáp, vùng đặc quyền kinh tế và thềm lục địa; năm <strong>1982</strong> thành lập huyện đảo <strong>Hoàng Sa</strong> (Đà Nẵng) và <strong>Trường Sa</strong> (Khánh Hòa); năm <strong>1994</strong> là nước thứ 63 phê chuẩn <strong>UNCLOS 1982</strong>; năm <strong>2002</strong> ASEAN và Trung Quốc kí <strong>DOC</strong> (Tuyên bố về ứng xử của các bên ở Biển Đông); năm <strong>2007</strong> lập thị trấn Trường Sa, xã Song Tử Tây, Sinh Tồn; ban hành Luật Biển Việt Nam, Luật Cảnh sát biển Việt Nam; xây dựng bia chủ quyền, phát triển kinh tế–xã hội trên đảo.',
+                '<em>Đấu tranh thực địa &amp; ngoại giao:</em> Năm <strong>1988</strong>, Hải quân nhân dân Việt Nam anh dũng chiến đấu bảo vệ chủ quyền tại <strong>Gạc Ma, Cô Lin, Len Đao</strong> (64 chiến sĩ hi sinh tại Gạc Ma); năm <strong>2012</strong> kiên quyết phản đối Trung Quốc lập trái phép TP Tam Sa; tháng <strong>5–7/2014</strong>, khi Trung Quốc hạ đặt trái phép giàn khoan <strong>Hải Dương-981</strong> trong vùng đặc quyền kinh tế Việt Nam, ta tăng cường lực lượng thực địa kết hợp đấu tranh ngoại giao buộc Trung Quốc rút giàn khoan (16/7/2014).',
+                '<em>Chủ trương nhất quán:</em> Kiên quyết, kiên trì giải quyết tranh chấp bằng <strong>biện pháp hòa bình, tuân thủ luật pháp quốc tế</strong> (<em>không</em> chủ động tấn công vũ trang hay liên minh quân sự).'
+              ]
+            },
+            '<strong>Ý nghĩa lịch sử (sau 4/1975):</strong> <em>Trong nước:</em> Làm thất bại âm mưu xâm lược, chống phá của các thế lực thù địch; bảo vệ vững chắc độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ; tạo điều kiện thuận lợi xây dựng đất nước (vai trò quan trọng đối với sự sinh tồn và phát triển của dân tộc). <em>Quốc tế:</em> Làm tròn nghĩa vụ quốc tế với nhân dân Cam-pu-chia; góp phần bảo vệ hòa bình, ổn định ở Đông Dương và Đông Nam Á.',
+            {
+              html: '<strong>4 Bài học lịch sử xuyên suốt của các cuộc kháng chiến bảo vệ Tổ quốc (1945 – nay):</strong>',
+              sub: [
+                '<strong>1. Phát huy tinh thần yêu nước:</strong> Nguồn sức mạnh tổng hợp (sẵn sàng chiến đấu, hi sinh); hiện nay cần đẩy mạnh giáo dục thế hệ trẻ để tạo động lực xây dựng và bảo vệ đất nước.',
+                '<strong>2. Củng cố, tăng cường khối đại đoàn kết dân tộc:</strong> Nguồn sức mạnh, <strong>nhân tố quyết định thắng lợi</strong>, thể hiện qua hệ thống Mặt trận (Việt Minh, Liên Việt, MTDTGPMNVN, hiện nay là <strong>Mặt trận Tổ quốc Việt Nam</strong>).',
+                '<strong>3. Kết hợp sức mạnh dân tộc với sức mạnh thời đại:</strong> Nhân tố quan trọng (trong đó <em>sức mạnh dân tộc là yếu tố quyết định</em>); phát huy nội lực kết hợp tranh thủ xu thế mới và ủng hộ quốc tế; kết hợp chặt chẽ hai nhiệm vụ xây dựng và bảo vệ Tổ quốc.',
+                '<strong>4. Phát triển, sáng tạo nghệ thuật lãnh đạo và nghệ thuật quân sự:</strong> <em>Nghệ thuật lãnh đạo:</em> Đường lối đúng đắn từng thời kì (vừa kháng chiến vừa kiến quốc; đồng thời 2 nhiệm vụ chiến lược; kết hợp quân sự – chính trị – ngoại giao). <em>Nghệ thuật quân sự:</em> Chiến tranh nhân dân; kết hợp chiến tranh du kích với chính quy; đánh địch bằng 3 mũi giáp công; phối hợp mặt trận chính diện và sau lưng địch; kết hợp 3 thứ quân; tư tưởng chiến lược chủ đạo là <strong>chủ động tiến công địch</strong>.'
+              ]
+            }
           ]
         }
       ]
@@ -349,7 +497,7 @@
     return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }
   function stripHtml(html) {
-    return String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    return String(html || '').replace(/<\/?(strong|em)>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
   }
   function norm(s) {
     return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim();
@@ -360,6 +508,7 @@
       right: '<path d="M9 18l6-6-6-6"/>',
       search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',
       book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
+      download: '<path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>',
       eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>',
       eyeOff: '<path d="M17.9 17.9A10.7 10.7 0 0 1 12 19c-6.4 0-10-7-10-7a18.5 18.5 0 0 1 5.1-5.9M9.9 4.2A9.1 9.1 0 0 1 12 4c6.4 0 10 7 10 7a18.5 18.5 0 0 1-2.2 3.2M1 1l22 22"/>',
       print: '<path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/>'
@@ -367,9 +516,9 @@
     return `<svg class="tt-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p[name] || ''}</svg>`;
   }
 
-  function sectionHay(sec) {
-    let txt = sec.groupTitle + ' ' + sec.title + ' ';
-    for (const b of sec.blocks) {
+  function blockText(blocks) {
+    let txt = '';
+    for (const b of blocks) {
       if (b.type === 'paragraph') txt += stripHtml(b.html) + ' ';
       else if (b.type === 'list') {
         for (const it of b.items) {
@@ -384,7 +533,20 @@
     return norm(txt);
   }
 
-  const HAY_CACHE = new Map(SECTIONS.map(s => [s.id, sectionHay(s)]));
+  const HAY_CACHE = new Map(SECTIONS.map(s => [
+    s.id, norm(s.groupTitle + ' ' + s.title + (s.focus ? ' Trọng tâm ôn kĩ' : '') + ' ' + blockText(s.blocks))
+  ]));
+  const RECAP_CACHE = new Map(SECTIONS.filter(s => s.recap).map(s => [s.id, blockText(s.recap)]));
+
+  function renderRow(row, headers) {
+    // Dòng "Điểm giống" dùng chung một ô cho cả ba chiến lược.
+    const shared = row.length === 2 && headers.length > 2;
+    const cells = row.slice(1).map((cell, i) => {
+      const attr = shared ? `colspan="${headers.length - 1}"` : `data-label="${esc(headers[i + 1])}"`;
+      return `<td ${attr}>${cell}</td>`;
+    });
+    return `<tr><th scope="row">${row[0]}</th>${cells.join('')}</tr>`;
+  }
 
   function renderBlock(b) {
     if (b.type === 'paragraph') {
@@ -401,30 +563,34 @@
       return `<div class="tt-table-wrap" role="region" aria-label="${esc(b.caption || 'Bảng tổng hợp')}">
         <table class="tt-table">
           <thead><tr>${b.headers.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead>
-          <tbody>${b.rows.map(r => `<tr>${r.map((cell, ci) => ci === 0 ? `<th scope="row">${cell}</th>` : `<td>${cell}</td>`).join('')}</tr>`).join('')}</tbody>
+          <tbody>${b.rows.map(row => renderRow(row, b.headers)).join('')}</tbody>
         </table>
       </div>`;
     }
     return '';
   }
 
-  function renderSection(sec, prevGroup) {
+  function renderSection(sec, prevGroup, q) {
     const groupHead = sec.groupTitle !== prevGroup
       ? `<h2 class="tt-group-title">${esc(sec.groupTitle)}</h2>`
       : '';
+    const recap = sec.recap ? `<details class="tt-recap"${q && RECAP_CACHE.get(sec.id).includes(q) ? ' open' : ''}>
+      <summary>Ôn nhanh ${esc(sec.short)} theo 5 giai đoạn</summary>
+      ${sec.recap.map(renderBlock).join('')}
+    </details>` : '';
     return `${groupHead}<article class="tt-section" id="tt-${sec.id}">
       <div class="tt-sec-head">
-        <h3>${esc(sec.title)}</h3>
+        <h3>${esc(sec.title)}${sec.focus ? ' <span class="tt-focus">Trọng tâm ôn kĩ</span>' : ''}</h3>
         <a class="tt-practice-link" href="${sec.practiceHref}">${esc(sec.practiceLabel)} ${ico('right')}</a>
       </div>
-      <div class="tt-sec-content">${sec.blocks.map(renderBlock).join('')}</div>
+      <div class="tt-sec-content">${sec.blocks.map(renderBlock).join('')}${recap}</div>
     </article>`;
   }
 
   function entryCard() {
     return `<a class="tt-entry" href="#trong-tam">
       <span class="tt-emblem">${ico('book')}</span>
-      <span><strong>Cô đọng kiến thức trọng tâm 80/20</strong><small>Bài 1–9 · Bảng so sánh &amp; Ma trận bẫy trắc nghiệm · Có chế độ che từ khóa tự kiểm tra</small></span>
+      <span><strong>Cô đọng kiến thức trọng tâm 80/20</strong><small>Bài 1–9 · Ôn kĩ Bài 4, 6, 8, 9 · Bảng so sánh và bẫy trắc nghiệm · PDF 15 trang</small></span>
       <b>${SECTIONS.length} mục ${ico('right')}</b>
     </a>`;
   }
@@ -441,14 +607,14 @@
   function showGuide(mainEl) {
     const q = norm(ui.search);
     const list = SECTIONS.filter(sec => {
-      if (ui.tab !== 'all' && sec.cat !== ui.tab) return false;
-      if (q && !HAY_CACHE.get(sec.id).includes(q)) return false;
+      if (ui.tab === 'focus' ? !sec.focus : ui.tab !== 'all' && sec.cat !== ui.tab) return false;
+      if (q && !HAY_CACHE.get(sec.id).includes(q) && !RECAP_CACHE.get(sec.id)?.includes(q)) return false;
       return true;
     });
 
     let prevGroup = '';
     const articlesHtml = list.map(sec => {
-      const html = renderSection(sec, prevGroup);
+      const html = renderSection(sec, prevGroup, q);
       prevGroup = sec.groupTitle;
       return html;
     }).join('');
@@ -460,7 +626,7 @@
       <div class="tt-head">
         <a class="tt-back" href="#chu-de">${ico('left')} Tổng quan</a>
         <h1>Cô đọng kiến thức trọng tâm Lịch sử 12</h1>
-        <p class="tt-lead">Chắt lọc 20% kiến thức cốt lõi nhất giúp giải quyết 80% câu hỏi trắc nghiệm cuối học kì I (Chủ đề 1, 2, 3 – từ Bài 1 đến Bài 9 và ma trận bẫy trắc nghiệm).</p>
+        <p class="tt-lead">Ôn cuối học kì I theo nguyên lý Pareto 80/20. Chọn <strong>Ôn kĩ</strong> để tập trung vào Bài 4, 6, 8 và 9 hoặc xem <strong>Bẫy trắc nghiệm</strong> để phân biệt 7 cặp khái niệm dễ nhầm.</p>
       </div>
 
       <section class="tt-controls" aria-label="Lọc và tùy chọn đọc">
@@ -476,6 +642,7 @@
             ${ico(ui.quiz ? 'eyeOff' : 'eye')} <span>${ui.quiz ? 'Hiện từ khóa' : 'Che từ khóa đậm'}</span>
           </button>
           <button type="button" class="tt-btn tt-btn-ghost" id="tt-print">${ico('print')} <span>In bản ôn tập</span></button>
+          <a class="tt-btn tt-btn-ghost" href="./lich-su-12-pareto-80-20.pdf" download>${ico('download')} <span>Tải PDF · 15 trang</span></a>
         </div>
       </section>
 
